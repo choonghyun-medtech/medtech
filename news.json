@@ -1,132 +1,64 @@
 {
  "updated": "2026-12-06T23:57:22Z",
- "source": "네이버 뉴스검색 API(국내, 자동) + medtech/헬스케어/로보틱스 매체 RSS(해외, 자동) · 뉴스클리핑 가이드라인 카테고리 기준 + Google 뉴스 검색(site: 검색 기반, md 가이드라인 방식, 무료)",
+ "source": "네이버 뉴스검색 API(국내, 자동) + medtech/헬스케어/로보틱스 매체 RSS(해외, 자동) · 뉴스클리핑 가이드라인 카테고리 기준 + Google 뉴스 검색(site: 검색 기반, md 가이드라인 방식, 무료) · 요약: Gemini 자동 생성",
  "domestic": [
   {
    "cat": "디지털헬스",
    "items": [
     {
      "co": "루닛",
-     "ctx": "뉴스",
+     "ctx": "해외진출",
      "t": "미국 의료기술주 강세… 루닛·뷰노 의료 AI 사업에도 기회 올까",
      "src": "pinpointnews.co.kr",
      "date": "2026-12-07",
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511478",
-     "desc": "진단·의료 AI 분야에서는 루닛과 뷰노가 관련성이 있다. 의료영상 분석과 환자 상태 모니터링에 AI를 적용하는 사업을 하고 있어 영상진단과 데이터 기반 의료서비스 확대라는 흐름에 연결된다. 씨젠은 분자진단...",
      "tier": 3,
-     "ts": "2026-12-07T07:52:00+09:00"
+     "ts": "2026-12-07T07:52:00+09:00",
+     "summary": "미국 의료기술주 강세 속에 루닛과 뷰노 등 국내 의료 AI 기업들의 사업 확대 기대감이 형성됨."
     },
     {
      "co": "GC메디아이",
-     "ctx": "뉴스",
+     "ctx": "해외진출",
      "t": "미국 의료서비스주 동반 상승…유비케어·비트컴퓨터도 매수 온기 돌까",
      "src": "pinpointnews.co.kr",
      "date": "2026-12-07",
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511468",
-     "desc": "국내 상장사 가운데 유비케어는 병·의원 전자의무기록(EMR)과 의료정보 플랫폼 사업을 영위하고 있어 병원 디지털화와 의료서비스 효율화 흐름에 연결된다. 비트컴퓨터 역시 의료정보시스템과 원격의료 솔루션 사업을...",
      "tier": 3,
-     "ts": "2026-12-07T07:34:00+09:00"
+     "ts": "2026-12-07T07:34:00+09:00",
+     "summary": "미국 의료서비스주 상승에 따라 EMR 및 원격의료 사업을 영위하는 유비케어와 비트컴퓨터에 관심이 쏠림."
     },
     {
      "co": "루닛",
-     "ctx": "뉴스",
+     "ctx": "임상",
      "t": "의약품 개발에 쓰이는 AI 모아보니…검증 기준은 과제",
      "src": "medipana.com",
      "date": "2026-12-07",
      "url": "https://www.medipana.com/news/articleView.html?idxno=423462",
-     "desc": "임상시험 사례인 루닛의 '루닛 스코프(Lunit SCOPE)'는 비소세포폐암 조직 영상에서 EGFR·KRAS 등 유전자 변이를 예측해 분자검사 전 대상자 선별을 돕는 방식이다. 오믹스 데이터를 분석해 적응증과 환자군을 예측하거나...",
      "tier": 3,
-     "ts": "2026-12-07T06:06:00+09:00"
+     "ts": "2026-12-07T06:06:00+09:00",
+     "summary": "루닛 스코프 등 AI 기반 의약품 개발 솔루션이 활용되고 있으나 검증 기준 마련이 과제로 제시됨."
     },
     {
      "co": "메쥬, 스카이랩스",
-     "ctx": "뉴스",
+     "ctx": "주가",
      "t": "제약·바이오 잔혹사…올해 상장한 15곳 중 14곳 공모가 밑돌아",
      "src": "biz.chosun.com",
      "date": "2026-12-07",
      "url": "https://biz.chosun.com/science-chosun/bio/2026/12/07/7M7BP63O3RAGXGXC4DAQJVSOXM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "desc": "엠에스바이오(-39%), 아이엠바이오로직스(-38%), 메쥬(-36%), 스카이랩스(-35%), 코스모로보틱스(-2%) 주가도 공모가를 밑돌고 있다. 반대로 인제니아테라퓨틱스는 공모가보다 주가가 163% 올랐다. 인제니아테라퓨틱스가 기술...",
      "tier": 3,
-     "ts": "2026-12-07T06:02:00+09:00"
+     "ts": "2026-12-07T06:02:00+09:00",
+     "summary": "올해 상장한 15개 제약·바이오 기업 중 메쥬, 스카이랩스 등 14곳의 주가가 공모가를 밑돎."
     },
     {
      "co": "루닛",
-     "ctx": "뉴스",
+     "ctx": "공시",
      "t": "루닛, 삼성자산운용 지분 5.15% 보고",
      "src": "vegannews.co.kr",
      "date": "2026-12-06",
      "url": "https://www.vegannews.co.kr/news/article.html?no=417554",
-     "desc": "루닛(328130) 보통주 383만6367주를 보유해 지분율이 5.15%라고 보고했다. 금융감독원 전자공시시스템(DART)에 지난 4일 제출된 ‘주식등의 대량보유상황보고서(약식)’의 기준일은 11월 27일이다. 보고서에 기재된 루닛...",
      "tier": 3,
-     "ts": "2026-12-06T21:40:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "루닛",
-     "ctx": "뉴스",
-     "t": "미국 의료기술주 강세… 루닛·뷰노 의료 AI 사업에도 기회 올까",
-     "src": "pinpointnews.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511478",
-     "desc": "진단·의료 AI 분야에서는 루닛과 뷰노가 관련성이 있다. 의료영상 분석과 환자 상태 모니터링에 AI를 적용하는 사업을 하고 있어 영상진단과 데이터 기반 의료서비스 확대라는 흐름에 연결된다. 씨젠은 분자진단...",
-     "tier": 3,
-     "ts": "2026-12-07T07:52:00+09:00"
-    },
-    {
-     "co": "GC메디아이",
-     "ctx": "뉴스",
-     "t": "미국 의료서비스주 동반 상승…유비케어·비트컴퓨터도 매수 온기 돌까",
-     "src": "pinpointnews.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511468",
-     "desc": "국내 상장사 가운데 유비케어는 병·의원 전자의무기록(EMR)과 의료정보 플랫폼 사업을 영위하고 있어 병원 디지털화와 의료서비스 효율화 흐름에 연결된다. 비트컴퓨터 역시 의료정보시스템과 원격의료 솔루션 사업을...",
-     "tier": 3,
-     "ts": "2026-12-07T07:34:00+09:00"
-    },
-    {
-     "co": "루닛",
-     "ctx": "뉴스",
-     "t": "의약품 개발에 쓰이는 AI 모아보니…검증 기준은 과제",
-     "src": "medipana.com",
-     "date": "2026-12-07",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423462",
-     "desc": "임상시험 사례인 루닛의 '루닛 스코프(Lunit SCOPE)'는 비소세포폐암 조직 영상에서 EGFR·KRAS 등 유전자 변이를 예측해 분자검사 전 대상자 선별을 돕는 방식이다. 오믹스 데이터를 분석해 적응증과 환자군을 예측하거나...",
-     "tier": 3,
-     "ts": "2026-12-07T06:06:00+09:00"
-    },
-    {
-     "co": "메쥬, 스카이랩스",
-     "ctx": "뉴스",
-     "t": "제약·바이오 잔혹사…올해 상장한 15곳 중 14곳 공모가 밑돌아",
-     "src": "biz.chosun.com",
-     "date": "2026-12-07",
-     "url": "https://biz.chosun.com/science-chosun/bio/2026/12/07/7M7BP63O3RAGXGXC4DAQJVSOXM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "desc": "엠에스바이오(-39%), 아이엠바이오로직스(-38%), 메쥬(-36%), 스카이랩스(-35%), 코스모로보틱스(-2%) 주가도 공모가를 밑돌고 있다. 반대로 인제니아테라퓨틱스는 공모가보다 주가가 163% 올랐다. 인제니아테라퓨틱스가 기술...",
-     "tier": 3,
-     "ts": "2026-12-07T06:02:00+09:00"
-    },
-    {
-     "co": "루닛",
-     "ctx": "뉴스",
-     "t": "루닛, 삼성자산운용 지분 5.15% 보고",
-     "src": "vegannews.co.kr",
-     "date": "2026-12-06",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=417554",
-     "desc": "루닛(328130) 보통주 383만6367주를 보유해 지분율이 5.15%라고 보고했다. 금융감독원 전자공시시스템(DART)에 지난 4일 제출된 ‘주식등의 대량보유상황보고서(약식)’의 기준일은 11월 27일이다. 보고서에 기재된 루닛...",
-     "tier": 3,
-     "ts": "2026-12-06T21:40:00+09:00"
-    },
-    {
-     "co": "루닛",
-     "ctx": "뉴스",
-     "t": "\"허가나면 뭐하나\"…'낮은수가' 울고싶은 의료AI",
-     "src": "newsis.com",
-     "date": "2026-12-06",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896142",
-     "desc": "6일 의료기기 업계에 따르면 한국의료기기산업협회는 루닛, 뷰노, 제이엘케이, 메디웨일, 코어라인소프트 등 의료 AI 기업 61곳과 함께 최근 의료 AI의 건강보험 적용에 관한 산업계 공동성명을 발표했다. 보건복지부가 의료...",
-     "tier": 3,
-     "ts": "2026-12-06T11:01:00+09:00"
+     "ts": "2026-12-06T21:40:00+09:00",
+     "summary": "삼성자산운용이 루닛 보통주 383만여 주를 보유하며 지분율 5.15%를 공시함."
     }
    ]
   },
@@ -135,403 +67,203 @@
    "items": [
     {
      "co": "에이피알",
-     "ctx": "뉴스",
-     "t": "IBK투자증권 \"에이피알, 의료기기 진출…내년 영업익 1조 전망\"",
-     "src": "g-enews.com",
-     "date": "2026-12-07",
-     "url": "https://www.g-enews.com/view.php?ud=20261207083741241844093b5d4e_1",
-     "desc": "IBK투자증권은 7일 에이피알에 대해 미국과 유럽 시장의 매출 확대가 4분기에도 이어지는 가운데 브랜드... 에이피알은 지난달 닥터멜락신 운영사 브랜드501의 지분 87.3%를 3900억원에 인수했다. 내년 1분기부터 연결...",
-     "tier": 3,
-     "ts": "2026-12-07T08:56:00+09:00"
-    },
-    {
-     "co": "에이피알",
-     "ctx": "뉴스",
+     "ctx": "리포트",
      "t": "[모닝 리포트] 한투證 \"7초에 하나씩 팔리는 K뷰티…에이피알·아로마티...",
      "src": "newspim.com",
      "date": "2026-12-07",
      "url": "https://www.newspim.com/news/view/20261207000108",
-     "desc": "관심 종목으로는 에이피알과 코스맥스, 한국콜마, 아로마티카를 제시했다. 미국 최대 화장품 전문... 개별 종목 가운데서는 에이피알의 성장성에 주목했다. 에이피알의 내년 매출 증가율에 대한 시장 전망치는 39.5%로...",
      "tier": 3,
-     "ts": "2026-12-07T08:55:00+09:00"
+     "ts": "2026-12-07T08:55:00+09:00",
+     "summary": "한국투자증권이 에이피알의 해외 성장성을 조명하며 내년 매출 고성장에 주목함."
     },
     {
      "co": "휴젤",
-     "ctx": "뉴스",
+     "ctx": "학회발표",
      "t": "휴젤, 전국 순회 학술행사에 의료진 200명 참석",
      "src": "medipana.com",
      "date": "2026-12-07",
      "url": "https://www.medipana.com/news/articleView.html?idxno=423490",
-     "desc": "휴젤이 지난 5일 대전 행사를 끝으로 국내 의료진 대상 전국 순회 학술 프로그램 'H.E.L.F. ACT in Region'을... 휴젤은 지역 의료진이 자사 제품의 특성과 임상 적용 사례를 접할 수 있도록 순회 프로그램을 마련했다. 올해는...",
      "tier": 3,
-     "ts": "2026-12-07T08:44:00+09:00"
+     "ts": "2026-12-07T08:44:00+09:00",
+     "summary": "휴젤이 국내 의료진 200여 명이 참석한 가운데 전국 순회 학술 프로그램 'H.E.L.F. ACT'를 성공적으로 마침."
     },
     {
      "co": "파마리서치",
-     "ctx": "뉴스",
+     "ctx": "리포트",
      "t": "[모닝 리포트] \"파마리서치, 의료기기 신제품이 실적 성장 촉매…목표가...",
      "src": "newspim.com",
      "date": "2026-12-07",
      "url": "https://www.newspim.com/news/view/20261207000037",
-     "desc": "다올투자증권은 7일 파마리서치에 대해 내년 초 출시 예정인 신제품 '리:이넥스'를 통한 리쥬란 수요 확대가 기대된다며 투자의견 '매수'와 목표주가 '45만원'을 유지했다. 신제품 출시가 기존 주력 제품의 판매 증가로...",
      "tier": 3,
-     "ts": "2026-12-07T08:15:00+09:00"
-    },
-    {
-     "co": "파마리서치",
-     "ctx": "뉴스",
-     "t": "다올투자증권 \"미용 의료기기 신제품 경쟁 본격화…파마리서치 최선호...",
-     "src": "popcornnews.net",
-     "date": "2026-12-07",
-     "url": "http://www.popcornnews.net/news/articleView.html?idxno=142956",
-     "desc": "최선호주로는 신제품 보급이 기존 주력 제품인 리쥬란의 사용량 증가로 이어질 수 있는 파마리서치를 꼽았다. 투자의견은 '매수', 목표주가는 45만 원이다. 박종현 다올투자증권 연구원은 이날 발간한 보고서에서 병원과...",
-     "tier": 3,
-     "ts": "2026-12-07T08:08:00+09:00"
+     "ts": "2026-12-07T08:15:00+09:00",
+     "dups": [
+      {
+       "t": "다올투자증권 \"미용 의료기기 신제품 경쟁 본격화…파마리서치 최선호...",
+       "src": "popcornnews.net",
+       "url": "http://www.popcornnews.net/news/articleView.html?idxno=142956",
+       "date": "2026-12-07"
+      }
+     ],
+     "summary": "다올투자증권이 파마리서치 신제품 출시 효과를 긍정 평가하며 목표주가 45만 원을 유지함."
     },
     {
      "co": "에이피알",
-     "ctx": "뉴스",
+     "ctx": "리포트",
      "t": "에이피알, 해외 매출 고성장에 사업 다각화…재평가 기대-IBK",
      "src": "이데일리",
      "date": "2026-12-07",
      "url": "https://www.edaily.co.kr/News/Read?newsId=01334966645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "desc": "IBK투자증권은 에이피알에 대해 4분기에도 미국과 유럽을 중심으로 높은 외형 성장세가 이어질 것으로... IBK투자증권은 에이피알의 올해 북미 매출액과 유럽 매출액을 각각 1조4148억원, 5401억원으로 추정했다. 조...",
      "tier": 1,
-     "ts": "2026-12-07T08:01:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "에이피알",
-     "ctx": "뉴스",
-     "t": "IBK투자증권 \"에이피알, 의료기기 진출…내년 영업익 1조 전망\"",
-     "src": "g-enews.com",
-     "date": "2026-12-07",
-     "url": "https://www.g-enews.com/view.php?ud=20261207083741241844093b5d4e_1",
-     "desc": "IBK투자증권은 7일 에이피알에 대해 미국과 유럽 시장의 매출 확대가 4분기에도 이어지는 가운데 브랜드... 에이피알은 지난달 닥터멜락신 운영사 브랜드501의 지분 87.3%를 3900억원에 인수했다. 내년 1분기부터 연결...",
-     "tier": 3,
-     "ts": "2026-12-07T08:56:00+09:00"
-    },
-    {
-     "co": "에이피알",
-     "ctx": "뉴스",
-     "t": "[모닝 리포트] 한투證 \"7초에 하나씩 팔리는 K뷰티…에이피알·아로마티...",
-     "src": "newspim.com",
-     "date": "2026-12-07",
-     "url": "https://www.newspim.com/news/view/20261207000108",
-     "desc": "관심 종목으로는 에이피알과 코스맥스, 한국콜마, 아로마티카를 제시했다. 미국 최대 화장품 전문... 개별 종목 가운데서는 에이피알의 성장성에 주목했다. 에이피알의 내년 매출 증가율에 대한 시장 전망치는 39.5%로...",
-     "tier": 3,
-     "ts": "2026-12-07T08:55:00+09:00"
-    },
-    {
-     "co": "에이피알",
-     "ctx": "뉴스",
-     "t": "IBK證 \"에이피알, 미·유럽 성장세에 신사업 가세... 기업가치 재평가 기...",
-     "src": "insight.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.insight.co.kr/news/585038",
-     "desc": "에이피알이 해외 시장에서 입지를 넓히는 동시에 신규 수익원 확보에 나서면서 추가 성장 기대감을 높이고 있다.7일 IBK투자증권은 에이피알에 대해 미국과 유럽을 중심으로 견조한 외형 성장세가 지속되는 가운데...",
-     "tier": 3,
-     "ts": "2026-12-07T08:52:00+09:00"
-    },
-    {
-     "co": "휴젤",
-     "ctx": "뉴스",
-     "t": "휴젤, 전국 순회 학술행사에 의료진 200명 참석",
-     "src": "medipana.com",
-     "date": "2026-12-07",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423490",
-     "desc": "휴젤이 지난 5일 대전 행사를 끝으로 국내 의료진 대상 전국 순회 학술 프로그램 'H.E.L.F. ACT in Region'을... 휴젤은 지역 의료진이 자사 제품의 특성과 임상 적용 사례를 접할 수 있도록 순회 프로그램을 마련했다. 올해는...",
-     "tier": 3,
-     "ts": "2026-12-07T08:44:00+09:00"
-    },
-    {
-     "co": "에이피알",
-     "ctx": "뉴스",
-     "t": "\"에이피알, 목표가 50만…블랙프라이데이 호조\"-IBK",
-     "src": "mt.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.mt.co.kr/stock/2026/12/07/2026120708272544329",
-     "desc": "IBK투자증권이 7일 에이피알에 대한 목표주가를 50만원으로 유지했다. 블랙프라이데이 판매호조가 나타난... 조 연구원은 \"에이피알이 고강도 집속 초음파(HIFU) 의료기기 메디큐브 맥스트리의 국내 공식 출시를 통해...",
-     "tier": 3,
-     "ts": "2026-12-07T08:28:00+09:00"
-    },
-    {
-     "co": "파마리서치",
-     "ctx": "뉴스",
-     "t": "[모닝 리포트] \"파마리서치, 의료기기 신제품이 실적 성장 촉매…목표가...",
-     "src": "newspim.com",
-     "date": "2026-12-07",
-     "url": "https://www.newspim.com/news/view/20261207000037",
-     "desc": "다올투자증권은 7일 파마리서치에 대해 내년 초 출시 예정인 신제품 '리:이넥스'를 통한 리쥬란 수요 확대가 기대된다며 투자의견 '매수'와 목표주가 '45만원'을 유지했다. 신제품 출시가 기존 주력 제품의 판매 증가로...",
-     "tier": 3,
-     "ts": "2026-12-07T08:15:00+09:00"
-    },
-    {
-     "co": "파마리서치",
-     "ctx": "뉴스",
-     "t": "다올투자증권 \"미용 의료기기 신제품 경쟁 본격화…파마리서치 최선호...",
-     "src": "popcornnews.net",
-     "date": "2026-12-07",
-     "url": "http://www.popcornnews.net/news/articleView.html?idxno=142956",
-     "desc": "최선호주로는 신제품 보급이 기존 주력 제품인 리쥬란의 사용량 증가로 이어질 수 있는 파마리서치를 꼽았다. 투자의견은 '매수', 목표주가는 45만 원이다. 박종현 다올투자증권 연구원은 이날 발간한 보고서에서 병원과...",
-     "tier": 3,
-     "ts": "2026-12-07T08:08:00+09:00"
-    },
-    {
-     "co": "에이피알",
-     "ctx": "뉴스",
-     "t": "에이피알, 해외 매출 고성장에 사업 다각화…재평가 기대-IBK",
-     "src": "이데일리",
-     "date": "2026-12-07",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01334966645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "desc": "IBK투자증권은 에이피알에 대해 4분기에도 미국과 유럽을 중심으로 높은 외형 성장세가 이어질 것으로... IBK투자증권은 에이피알의 올해 북미 매출액과 유럽 매출액을 각각 1조4148억원, 5401억원으로 추정했다. 조...",
-     "tier": 1,
-     "ts": "2026-12-07T08:01:00+09:00"
+     "ts": "2026-12-07T08:01:00+09:00",
+     "dups": [
+      {
+       "t": "IBK투자증권 \"에이피알, 의료기기 진출…내년 영업익 1조 전망\"",
+       "src": "g-enews.com",
+       "url": "https://www.g-enews.com/view.php?ud=20261207083741241844093b5d4e_1",
+       "date": "2026-12-07"
+      },
+      {
+       "t": "IBK證 \"에이피알, 미·유럽 성장세에 신사업 가세... 기업가치 재평가 기...",
+       "src": "insight.co.kr",
+       "url": "https://www.insight.co.kr/news/585038",
+       "date": "2026-12-07"
+      },
+      {
+       "t": "\"에이피알, 목표가 50만…블랙프라이데이 호조\"-IBK",
+       "src": "mt.co.kr",
+       "url": "https://www.mt.co.kr/stock/2026/12/07/2026120708272544329",
+       "date": "2026-12-07"
+      }
+     ],
+     "summary": "IBK투자증권이 에이피알의 4분기 해외 매출 고성장 및 사업 다각화에 따른 기업 재평가를 기대함."
     },
     {
      "co": "한스바이오메드",
-     "ctx": "뉴스",
+     "ctx": "실적",
      "t": "‘수십만원 주사’ 불티…스킨부스터에 돈 몰린다 [K시술 머니무브②]",
      "src": "economist.co.kr",
      "date": "2026-12-07",
      "url": "https://economist.co.kr/article/view/ecn202612030006",
-     "desc": "지난해 9월 ‘셀르디엠’을 출시한 한스바이오메드 역시 거래 의료기관 1000곳을 돌파하며 가파르게 성장했다. 이 회사는 최근 결산기(2025년 10월~2026년 9월) 연결 매출 1363억원으로 역대 최대 실적을 기록하고 영업이익...",
      "tier": 3,
-     "ts": "2026-12-07T08:01:00+09:00"
+     "ts": "2026-12-07T08:01:00+09:00",
+     "summary": "한스바이오메드가 스킨부스터 '셀르디엠' 거래처 확대에 힘입어 최근 결산기 역대 최대 실적을 달성함."
     },
     {
      "co": "휴젤",
-     "ctx": "뉴스",
+     "ctx": "실적",
      "t": "1만원대 주저앉은 보톡스·필러… ‘고마진 공식’ 깨진 이유[K시술 머니...",
      "src": "economist.co.kr",
      "date": "2026-12-07",
      "url": "https://economist.co.kr/article/view/ecn202612010028",
-     "desc": "국내 톡신 시장은 2006년 메디톡스의 ‘메디톡신’ 출시 이후 휴젤, 대웅제약 등이 잇달아 제품을 내놓으며... 대표적으로 휴젤은 올해 3분기 누적 매출이 3521억원을 기록하며 전년 동기 대비 15.1% 늘었지만, 누적...",
      "tier": 3,
-     "ts": "2026-12-07T07:01:00+09:00"
-    },
-    {
-     "co": "파마리서치",
-     "ctx": "뉴스",
-     "t": "[단독] 파마리서치, 美 홈뷰티 시장 뚫는다…화장품 이어 내년 고주파 ...",
-     "src": "consumernews.co.kr",
-     "date": "2026-12-07",
-     "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769794",
-     "desc": "파마리서치(대표 손지훈)가 내년 미국 가정용 미용기기 시장에 진출한다. 자회사 메디코슨이 개발한 고주파 미용기기 '리플로라(REFLORA)'를 앞세워 화장품 중심의 현지 사업 영역을 확대한다. 7일 파마리서치에 따르면...",
-     "tier": 3,
-     "ts": "2026-12-07T06:16:00+09:00"
-    },
-    {
-     "co": "클래시스, 휴젤, 파마리서치",
-     "ctx": "뉴스",
-     "t": "성장통 겪은 미용의료기기…파마리서치·클래시스·휴젤의 반격[문대현...",
-     "src": "news1.kr",
-     "date": "2026-12-07",
-     "url": "https://www.news1.kr/bio/healthcare/6376693",
-     "desc": "파마리서치(214450)와 클래시스(214150), 휴젤(145020) 등 주요 기업이 사업 확장 과정에서 수익성 부담을... 클래시스는 해외 유통사 인수로 사업 구조가 바뀌었고, 휴젤은 미국 직판 체제를 구축하면서 인력과 영업 비용이...",
-     "tier": 3,
-     "ts": "2026-12-07T06:00:00+09:00"
+     "ts": "2026-12-07T07:01:00+09:00",
+     "summary": "휴젤이 3분기 누적 매출 성장을 기록했으나 보톡스·필러 시장 경쟁 심화로 수익성 부담에 직면함."
     }
    ]
   },
   {
    "cat": "수술로봇",
-   "items": [],
-   "pool": []
+   "items": []
   },
   {
    "cat": "휴머노이드",
    "items": [
     {
      "co": "레인보우로보틱스, 두산로보틱스, 로보티즈",
-     "ctx": "뉴스",
+     "ctx": "신제품",
      "t": "로봇이 스스로 결제하고 거래한다…두산로보틱스·레인보우로보틱스 눈...",
      "src": "pinpointnews.co.kr",
      "date": "2026-12-07",
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511523",
-     "desc": "국내 상장사 가운데 로봇 하드웨어 분야에서는 두산로보틱스와 레인보우로보틱스, 로보티즈, 뉴로메카 등이 관련 종목으로 거론될 수 있다. 협동로봇과 자율주행 로봇, 로봇 구동 기술을 보유한 기업들이다. 다만 이들...",
      "tier": 3,
-     "ts": "2026-12-07T08:54:00+09:00"
+     "ts": "2026-12-07T08:54:00+09:00",
+     "summary": "두산로보틱스와 레인보우로보틱스 등 로봇 하드웨어 기업들이 결제·거래 기술과 결합하며 주목받음."
     },
     {
      "co": "현대차그룹",
-     "ctx": "뉴스",
+     "ctx": "해외진출",
      "t": "[르포] “로봇이 조립하고, 무인기는 운반하고”..글로벌 마더팩토리, ...",
      "src": "dailycar.co.kr",
      "date": "2026-12-07",
      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63383",
-     "desc": "정의선 현대차그룹 회장이 이곳을 ‘미래 모빌리티 전환의 이정표’라는 말로 표현한 건 신공장의 위상과 자신감을 보여주는 대목이다. 지난 3일 오후 2시, 현대차 울산EV공장. 공장에 들어서면 바닥 내부는 빛이 날...",
      "tier": 3,
-     "ts": "2026-12-07T08:42:00+09:00"
+     "ts": "2026-12-07T08:42:00+09:00",
+     "summary": "현대차그룹 울산EV공장이 로봇 및 무인기 기반 모빌리티 제조 혁신 거점으로 조명받음."
     },
     {
      "co": "레인보우로보틱스",
-     "ctx": "뉴스",
+     "ctx": "투자유치",
      "t": "\"로봇산업, 3~5년 뒤 지금의 AI만큼 커진다\"",
      "src": "이데일리",
      "date": "2026-12-07",
      "url": "https://www.edaily.co.kr/News/Read?newsId=01115206645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "desc": "특히 삼성전자의 레인보우로보틱스 투자와 현대차그룹의 보스턴다이나믹스 인수를 긍정적으로 평가했다. 외부 로봇 기업에 대규모로 투자해 기술과 경험을 확보하고 자체 개발 역량과 결합하는 전략이 효과적이라는...",
      "tier": 1,
-     "ts": "2026-12-07T04:26:00+09:00"
+     "ts": "2026-12-07T04:26:00+09:00",
+     "summary": "삼성전자의 레인보우로보틱스 투자 등 대기업의 로봇 분야 외부 투자 및 오픈 이노베이션 전략이 긍정 평가됨."
     },
     {
      "co": "레인보우로보틱스",
-     "ctx": "뉴스",
+     "ctx": "공시",
      "t": "[단독] ‘미공개 정보 이용 혐의’ 구연경 부부 무죄 확정",
      "src": "sedaily.com",
      "date": "2026-12-06",
      "url": "https://www.sedaily.com/article/20123341?ref=naver",
-     "desc": "당장 서울남부지방공소청이 수사 중인 레인보우로보틱스 임직원 16명은 삼성전자가 2022~2024년 레인보우로보틱스 지분을 인수하는 과정에서 미공개 정보를 이용해 30억~40억 원대의 부당이득을 챙긴 혐의를 받고 있다.",
      "tier": 3,
-     "ts": "2026-12-06T18:17:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "레인보우로보틱스, 두산로보틱스, 로보티즈",
-     "ctx": "뉴스",
-     "t": "로봇이 스스로 결제하고 거래한다…두산로보틱스·레인보우로보틱스 눈...",
-     "src": "pinpointnews.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511523",
-     "desc": "국내 상장사 가운데 로봇 하드웨어 분야에서는 두산로보틱스와 레인보우로보틱스, 로보티즈, 뉴로메카 등이 관련 종목으로 거론될 수 있다. 협동로봇과 자율주행 로봇, 로봇 구동 기술을 보유한 기업들이다. 다만 이들...",
-     "tier": 3,
-     "ts": "2026-12-07T08:54:00+09:00"
-    },
-    {
-     "co": "현대차그룹",
-     "ctx": "뉴스",
-     "t": "[르포] “로봇이 조립하고, 무인기는 운반하고”..글로벌 마더팩토리, ...",
-     "src": "dailycar.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63383",
-     "desc": "정의선 현대차그룹 회장이 이곳을 ‘미래 모빌리티 전환의 이정표’라는 말로 표현한 건 신공장의 위상과 자신감을 보여주는 대목이다. 지난 3일 오후 2시, 현대차 울산EV공장. 공장에 들어서면 바닥 내부는 빛이 날...",
-     "tier": 3,
-     "ts": "2026-12-07T08:42:00+09:00"
-    },
-    {
-     "co": "레인보우로보틱스",
-     "ctx": "뉴스",
-     "t": "\"로봇산업, 3~5년 뒤 지금의 AI만큼 커진다\"",
-     "src": "이데일리",
-     "date": "2026-12-07",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01115206645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "desc": "특히 삼성전자의 레인보우로보틱스 투자와 현대차그룹의 보스턴다이나믹스 인수를 긍정적으로 평가했다. 외부 로봇 기업에 대규모로 투자해 기술과 경험을 확보하고 자체 개발 역량과 결합하는 전략이 효과적이라는...",
-     "tier": 1,
-     "ts": "2026-12-07T04:26:00+09:00"
-    },
-    {
-     "co": "레인보우로보틱스",
-     "ctx": "뉴스",
-     "t": "[단독] ‘미공개 정보 이용 혐의’ 구연경 부부 무죄 확정",
-     "src": "sedaily.com",
-     "date": "2026-12-06",
-     "url": "https://www.sedaily.com/article/20123341?ref=naver",
-     "desc": "당장 서울남부지방공소청이 수사 중인 레인보우로보틱스 임직원 16명은 삼성전자가 2022~2024년 레인보우로보틱스 지분을 인수하는 과정에서 미공개 정보를 이용해 30억~40억 원대의 부당이득을 챙긴 혐의를 받고 있다.",
-     "tier": 3,
-     "ts": "2026-12-06T18:17:00+09:00"
+     "ts": "2026-12-06T18:17:00+09:00",
+     "summary": "삼성전자의 지분 인수 관련 미공개 정보 이용 혐의로 레인보우로보틱스 임직원 16명이 수사를 받고 있음."
     }
    ]
   },
   {
    "cat": "산업용·서비스 로봇",
-   "items": [],
-   "pool": []
+   "items": []
   },
   {
    "cat": "로보틱스 밸류체인",
    "items": [
     {
      "co": "에스피지",
-     "ctx": "뉴스",
+     "ctx": "주가",
      "t": "[주간 코스닥 기관] 로봇주 팔았다…나노신소재·심텍·대주전자재료 집...",
      "src": "pinpointnews.co.kr",
      "date": "2026-12-07",
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511426",
-     "desc": "로보티즈와 레인보우로보틱스, 삼현, 에스피지 등이 기관 순매도 명단에 포함됐다. 로보티즈는 자율주행... 삼현은 모터와 제어기, 감속기 등을 결합한 모션 제어 솔루션을 공급하며, 에스피지는 정밀 감속기와 모터를...",
      "tier": 3,
-     "ts": "2026-12-07T04:10:00+09:00"
+     "ts": "2026-12-07T04:10:00+09:00",
+     "summary": "주간 코스닥 시장에서 기관 투자자들이 에스피지, 레인보우로보틱스 등 로봇 관련주를 순매도함."
     },
     {
      "co": "에스피지",
-     "ctx": "뉴스",
+     "ctx": "공시",
      "t": "삼성자산운용, 에스피지 보유 지분 6.21%로 상승",
      "src": "vegannews.co.kr",
      "date": "2026-12-07",
      "url": "https://www.vegannews.co.kr/news/article.html?no=417670",
-     "desc": "삼성자산운용의 에스피지(058610) 보유비율이 5.03%에서 6.21%로 높아졌다. 삼성자산운용이 지난 4일... 이는 에스피지 의결권 있는 발행주식의 2.67%에 해당한다. ※ 이 기사는 정보 제공을 목적으로 하며, 특정 종목의...",
      "tier": 3,
-     "ts": "2026-12-07T01:28:00+09:00"
+     "ts": "2026-12-07T01:28:00+09:00",
+     "summary": "삼성자산운용의 에스피지 지분율이 장내 매수를 통해 기존 5.03%에서 6.21%로 상승함."
     },
     {
      "co": "로보티즈",
-     "ctx": "뉴스",
+     "ctx": "신제품",
      "t": "테슬라 ‘옵티머스’의 손에 주목해야 하는 이유",
      "src": "weekly.khan.co.kr",
      "date": "2026-12-06",
      "url": "https://weekly.khan.co.kr/article/202612062357001",
-     "desc": "로보티즈 역시 고자유도 로봇 손과 핵심 구동부품 개발에 나서고 있다. 테슬라의 로봇 손 개발이 국내 기업에 위협적인 것은 손 자체의 성능뿐 아니라 대규모 생산설비와 AI 학습 인프라를 동시에 구축하고 있다는...",
      "tier": 3,
-     "ts": "2026-12-06T23:57:00+09:00"
+     "ts": "2026-12-06T23:57:00+09:00",
+     "summary": "테슬라의 옵티머스 개발에 대응해 로보티즈가 고자유도 로봇 손 및 핵심 구동부품 개발에 집중함."
     },
     {
      "co": "로보티즈",
-     "ctx": "뉴스",
+     "ctx": "IR행사",
      "t": "개미들 돈 끌어모아 상장하더니…거래소가 칼 빼드는 이유",
      "src": "wowtv.co.kr",
      "date": "2026-12-06",
      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060024&t=NN",
-     "desc": "투자자들의 관심이 높은 코스닥 시가총액 상위 15개 기업 중에서도 레인보우로보틱스와 로보티즈, 이오테크닉스, 원익IPS, HPSP 등 5곳은 올해 한 차례도 IR 개최 안내를 공시하지 않았다. 거래소는 IR 우수 기업에 해외 IR...",
      "tier": 3,
-     "ts": "2026-12-06T18:00:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "에스피지",
-     "ctx": "뉴스",
-     "t": "[주간 코스닥 기관] 로봇주 팔았다…나노신소재·심텍·대주전자재료 집...",
-     "src": "pinpointnews.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511426",
-     "desc": "로보티즈와 레인보우로보틱스, 삼현, 에스피지 등이 기관 순매도 명단에 포함됐다. 로보티즈는 자율주행... 삼현은 모터와 제어기, 감속기 등을 결합한 모션 제어 솔루션을 공급하며, 에스피지는 정밀 감속기와 모터를...",
-     "tier": 3,
-     "ts": "2026-12-07T04:10:00+09:00"
-    },
-    {
-     "co": "에스피지",
-     "ctx": "뉴스",
-     "t": "삼성자산운용, 에스피지 보유 지분 6.21%로 상승",
-     "src": "vegannews.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=417670",
-     "desc": "삼성자산운용의 에스피지(058610) 보유비율이 5.03%에서 6.21%로 높아졌다. 삼성자산운용이 지난 4일... 이는 에스피지 의결권 있는 발행주식의 2.67%에 해당한다. ※ 이 기사는 정보 제공을 목적으로 하며, 특정 종목의...",
-     "tier": 3,
-     "ts": "2026-12-07T01:28:00+09:00"
-    },
-    {
-     "co": "로보티즈",
-     "ctx": "뉴스",
-     "t": "테슬라 ‘옵티머스’의 손에 주목해야 하는 이유",
-     "src": "weekly.khan.co.kr",
-     "date": "2026-12-06",
-     "url": "https://weekly.khan.co.kr/article/202612062357001",
-     "desc": "로보티즈 역시 고자유도 로봇 손과 핵심 구동부품 개발에 나서고 있다. 테슬라의 로봇 손 개발이 국내 기업에 위협적인 것은 손 자체의 성능뿐 아니라 대규모 생산설비와 AI 학습 인프라를 동시에 구축하고 있다는...",
-     "tier": 3,
-     "ts": "2026-12-06T23:57:00+09:00"
-    },
-    {
-     "co": "로보티즈",
-     "ctx": "뉴스",
-     "t": "개미들 돈 끌어모아 상장하더니…거래소가 칼 빼드는 이유",
-     "src": "wowtv.co.kr",
-     "date": "2026-12-06",
-     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060024&t=NN",
-     "desc": "투자자들의 관심이 높은 코스닥 시가총액 상위 15개 기업 중에서도 레인보우로보틱스와 로보티즈, 이오테크닉스, 원익IPS, HPSP 등 5곳은 올해 한 차례도 IR 개최 안내를 공시하지 않았다. 거래소는 IR 우수 기업에 해외 IR...",
-     "tier": 3,
-     "ts": "2026-12-06T18:00:00+09:00"
+     "ts": "2026-12-06T18:00:00+09:00",
+     "summary": "레인보우로보틱스와 로보티즈 등 코스닥 상위 기업들이 올해 IR 공시를 단 한 차례도 진행하지 않아 지적받음."
     }
    ]
   },
@@ -540,27 +272,14 @@
    "items": [
     {
      "co": "에스디바이오센서, 아이센스",
-     "ctx": "뉴스",
+     "ctx": "공시",
      "t": "[공시] 12월 7일, 코스피 상장사 56개 종목 자사주 매수 신청",
      "src": "newstnt.com",
      "date": "2026-12-06",
      "url": "https://www.newstnt.com/news/articleView.html?idxno=732498",
-     "desc": "장중 △에스디바이오센서(137310) 매수 20,000주, 장중 △크래프톤(259960) 매수 32,000주, 장중 △현대그린푸드(453340) 매수 3,000주, 장중 ◆ 신탁 매매 (38개 종목) △DB하이텍(000990) 매수 30,000주, 장중...",
      "tier": 3,
-     "ts": "2026-12-06T09:02:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "에스디바이오센서, 아이센스",
-     "ctx": "뉴스",
-     "t": "[공시] 12월 7일, 코스피 상장사 56개 종목 자사주 매수 신청",
-     "src": "newstnt.com",
-     "date": "2026-12-06",
-     "url": "https://www.newstnt.com/news/articleView.html?idxno=732498",
-     "desc": "장중 △에스디바이오센서(137310) 매수 20,000주, 장중 △크래프톤(259960) 매수 32,000주, 장중 △현대그린푸드(453340) 매수 3,000주, 장중 ◆ 신탁 매매 (38개 종목) △DB하이텍(000990) 매수 30,000주, 장중...",
-     "tier": 3,
-     "ts": "2026-12-06T09:02:00+09:00"
+     "ts": "2026-12-06T09:02:00+09:00",
+     "summary": "12월 7일 장중 에스디바이오센서 등 주요 상장사들이 자사주 매수 신청을 진행함."
     }
    ]
   },
@@ -569,49 +288,25 @@
    "items": [
     {
      "co": "프로티나",
-     "ctx": "뉴스",
+     "ctx": "실적",
      "t": "[신약개발 AI 바이오 점검] ‘프로티나’ 재무 성적 저조…AI 바이오파운...",
      "src": "dealsite.co.kr",
      "date": "2026-12-07",
      "url": "https://dealsite.co.kr/articles/174113",
-     "desc": "프로티나가 코스닥 상장 2년 차를 맞이해 혹독한 실적 시험대에 올랐다. 상장 당시 증권신고서를 통해 제시했던 추정치와 실제 성적표 사이의 간극이 해를 거듭할수록 벌어지고 있기 때문이다. 이에 프로티나는...",
      "tier": 3,
-     "ts": "2026-12-07T08:04:00+09:00"
+     "ts": "2026-12-07T08:04:00+09:00",
+     "summary": "프로티나가 상장 당시 제시한 실적 추정치 대비 실제 성적표가 미달하며 실적 부담을 겪고 있음."
     },
     {
      "co": "프로티나",
-     "ctx": "뉴스",
+     "ctx": "투자유치",
      "t": "[더벨]아주IB 최용석·김승현 상무, 신기술금융 우수투자 동반 수상",
      "src": "thebell.co.kr",
      "date": "2026-12-07",
      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041500376120105493",
-     "desc": "RNA간섭(RNAi) 신약 개발사 올릭스와 인공지능(AI) 기반 항체 설계 기업 프로티나, 키메라항원수용체 T세포... 지난해 7월 코스닥에 상장한 프로티나의 시리즈B·C 투자에 참여했고 미국 사업 확장 자문과 네트워크...",
      "tier": 3,
-     "ts": "2026-12-07T07:02:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "프로티나",
-     "ctx": "뉴스",
-     "t": "[신약개발 AI 바이오 점검] ‘프로티나’ 재무 성적 저조…AI 바이오파운...",
-     "src": "dealsite.co.kr",
-     "date": "2026-12-07",
-     "url": "https://dealsite.co.kr/articles/174113",
-     "desc": "프로티나가 코스닥 상장 2년 차를 맞이해 혹독한 실적 시험대에 올랐다. 상장 당시 증권신고서를 통해 제시했던 추정치와 실제 성적표 사이의 간극이 해를 거듭할수록 벌어지고 있기 때문이다. 이에 프로티나는...",
-     "tier": 3,
-     "ts": "2026-12-07T08:04:00+09:00"
-    },
-    {
-     "co": "프로티나",
-     "ctx": "뉴스",
-     "t": "[더벨]아주IB 최용석·김승현 상무, 신기술금융 우수투자 동반 수상",
-     "src": "thebell.co.kr",
-     "date": "2026-12-07",
-     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041500376120105493",
-     "desc": "RNA간섭(RNAi) 신약 개발사 올릭스와 인공지능(AI) 기반 항체 설계 기업 프로티나, 키메라항원수용체 T세포... 지난해 7월 코스닥에 상장한 프로티나의 시리즈B·C 투자에 참여했고 미국 사업 확장 자문과 네트워크...",
-     "tier": 3,
-     "ts": "2026-12-07T07:02:00+09:00"
+     "ts": "2026-12-07T07:02:00+09:00",
+     "summary": "아주IB투자 심사역들이 AI 항체 설계 기업 프로티나 등에 대한 우수 투자 성과를 인정받아 동반 수상함."
     }
    ]
   },
@@ -620,56 +315,31 @@
    "items": [
     {
      "co": "넥스트바이오메디컬",
-     "ctx": "뉴스",
+     "ctx": "인허가",
      "t": "넥스트바이오메디컬, '인천 미래혁신기업상' 선정…신성장동력 확보 속...",
      "src": "medipana.com",
      "date": "2026-12-07",
      "url": "https://www.medipana.com/news/articleView.html?idxno=423479",
-     "desc": "넥스트바이오메디컬이 기존 의료기기 사업의 글로벌 시장 확대와 함께 바이오·의료기기 융합 분야로 연구개발 영역을 넓히며 미래 성장동력 확보에 나서고 있다. 넥스트바이오메디컬(대표이사 이돈행)은 인천광역시와...",
      "tier": 3,
-     "ts": "2026-12-07T08:12:00+09:00"
+     "ts": "2026-12-07T08:12:00+09:00",
+     "summary": "넥스트바이오메디컬이 바이오·의료기기 융합 연구성과를 바탕으로 '인천 미래혁신기업상'에 선정됨."
     },
     {
      "co": "시지바이오",
-     "ctx": "뉴스",
+     "ctx": "해외진출",
      "t": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구...",
      "src": "전자신문",
      "date": "2026-12-06",
      "url": "https://www.etnews.com/20261204000168",
-     "desc": "6일 관련업계에 따르면 GC녹십자웰빙·시지바이오·제이브이엠은 각각 메디컬 에스테틱 생산 내재화, 원료·완제품 수직계열화, 중국 현지 거점 가동 등을 통해 원가 경쟁력과 글로벌 시장 대응력을 강화하고 있다....",
      "tier": 1,
-     "ts": "2026-12-06T16:01:00+09:00"
-    }
-   ],
-   "pool": [
-    {
-     "co": "넥스트바이오메디컬",
-     "ctx": "뉴스",
-     "t": "넥스트바이오메디컬, '인천 미래혁신기업상' 선정…신성장동력 확보 속...",
-     "src": "medipana.com",
-     "date": "2026-12-07",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423479",
-     "desc": "넥스트바이오메디컬이 기존 의료기기 사업의 글로벌 시장 확대와 함께 바이오·의료기기 융합 분야로 연구개발 영역을 넓히며 미래 성장동력 확보에 나서고 있다. 넥스트바이오메디컬(대표이사 이돈행)은 인천광역시와...",
-     "tier": 3,
-     "ts": "2026-12-07T08:12:00+09:00"
-    },
-    {
-     "co": "시지바이오",
-     "ctx": "뉴스",
-     "t": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구...",
-     "src": "전자신문",
-     "date": "2026-12-06",
-     "url": "https://www.etnews.com/20261204000168",
-     "desc": "6일 관련업계에 따르면 GC녹십자웰빙·시지바이오·제이브이엠은 각각 메디컬 에스테틱 생산 내재화, 원료·완제품 수직계열화, 중국 현지 거점 가동 등을 통해 원가 경쟁력과 글로벌 시장 대응력을 강화하고 있다....",
-     "tier": 1,
-     "ts": "2026-12-06T16:01:00+09:00"
+     "ts": "2026-12-06T16:01:00+09:00",
+     "summary": "시지바이오 등 헬스케어 기업들이 원가 경쟁력 확보를 위해 생산 시설 내재화 및 해외 거점 구축에 나섬."
     }
    ]
   },
   {
    "cat": "치과",
-   "items": [],
-   "pool": []
+   "items": []
   }
  ],
  "global": [
@@ -677,138 +347,59 @@
    "cat": "의료기기",
    "items": [
     {
-     "co": "Boston Scientific",
-     "ctx": "News",
-     "t": "Boston Scientific Is Down More Than 50% This Year, and $1,000 From Five Years Ago Is Worth Less Than $1,200",
-     "src": "24/7 Wall St.",
-     "tier": 3,
-     "ts": "2026-12-06T21:39:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTnJPV05XZHV0MkxJWnVSRE8tN3NXaDhGeFpscmJyTWVmX3RncTVGMW1ZZjZYVlQ1WDdHblI5amdic0NZRGdseHhfNFg4Qy0tR0VoajRNVHdvZ3BoTVJlWHZQRFJEekFjLXA1OVQ4LWN4M1pIU2xfamtnSWpRNjljaWhyc1N0ZlFaMllfVElPVFFwSFJzX1ZJbFFacDJ1TWdRSU9vcTZURGlRSDhFU1FQbzFCdzJDQ3pVcktWamhrNHNzVVZTRG5qM1ItQUpUNG84YVJlNHR0REN0QWxsNHc?oc=5",
-     "desc": "Boston Scientific Is Down More Than 50% This Year, and $1,000 From Five Years Ago Is Worth Less Than $1,200  24/7 Wall St."
-    },
-    {
      "co": "Stryker",
-     "ctx": "News",
+     "ctx": "기타",
      "t": "Stryker JV quiz bowl wins regular season",
      "src": "Bryan Times",
      "tier": 4,
      "ts": "2026-12-06T19:24:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVJpNXF2Z1FBR01NWXViajNPeU5qcFd3UmI1bEJpODAzSHJreklRNzhiOFAyLXVaLXZxODJpLXE3bnZxTUM4TGYxU2xzZmdHNGdfZ21PVTlQMnQ4Zjd1NFBnRmVjaEtIZG9qZ1RCWUdLS0FiMEJ3Zy1VeTlxeU1GTGpYRXNIQk5VSnVUR0lURTRiZEtIVVdvX1JMdkJVRTZLR2o1YWRqYkZzN004bHI1bEp5dXJ1MWJsMVRLeUx4Q3lLVm5GXzZBUkpR?oc=5",
-     "desc": "Stryker JV quiz bowl wins regular season  Bryan Times"
+     "summary": "스트라이커 지역 학교 퀴즈팀이 정규 시즌에서 우승했음."
     },
     {
      "co": "Stryker",
-     "ctx": "News",
+     "ctx": "기타",
      "t": "Stryker names November students of the month",
      "src": "Bryan Times",
      "tier": 4,
      "ts": "2026-12-06T19:22:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOG5qS2NNdEJGLTFzRHhmbjZnRV91Y0dmR3ZORV8wSnZhNmZ3T3JwUVBPZmNsVTdJX2RHUFVoTFd4ZVc4VGN6UlY0dmFQSVhsWlFYemtqTzhKTFY3LXhfN3dNWWloMjNEQXNLUmNORmJTVTNhZklRVmVrYkZMaFBIUTh2eFdpWFN0WE1wTkMxY3JQbTRQc3BkNTFTdEx6LWQ3TUFPSFZKQ2gtcVV6SDJaNjRMd0MzTm91bVBHb3FNek9hdW9nYVlDaTJRZExhWk0?oc=5",
-     "desc": "Stryker names November students of the month  Bryan Times"
+     "summary": "스트라이커 지역 학교에서 11월 이달의 학생을 선정했음."
     },
     {
      "co": "Boston Scientific",
-     "ctx": "News",
+     "ctx": "인허가",
      "t": "What Boston Scientific (BSX)'s Coronary Device Approval Means For Shareholders",
      "src": "Simply Wall St",
      "tier": 3,
      "ts": "2026-12-06T14:09:20+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVUwdjJuYUF3eGxBZVllcnVEaS1fLXdvQ2VOa2J0akEyWEZ3NTZGSGdmTE0wQ1N3UVlBcFJxNXlENVppQ1EyUXc0Q0NEckc0cGh6aVZDZkZ6T2V1N09OQWEwYjNFWTFkRlBHdlRjRXFhZDZucGJNZHJhVFgtMFRhRmduM0pkYTFvRjgwZDBvb2tkQ1gtd3lzYkZsTVBPbEdaNHNZMV9YU0V1T3FmUjROOVQ3VC1yaE9KOFpybFRVaUtGbXdzbWFlak1fTFhVMDdk0gHWAUFVX3lxTE1Ib0RNZ2VyUW01OFgzbjVPU3djemVLREVPdlNwdVRVNjhyaUFCLXJyVDZLcjc0Mk1ibkFxWW1QNmd3STdWR21BZFJmejZFbTJ1MnFYa0Q2QzVmbnJSdEZrSW1FbzUzZXRhQmhrVG0yWnNWQkN3b0hjeUo5akhRa25oZUltNFFlejVKbWhJU2FzaFVicXQ5eV9FTjNNY0lLcURJenNsSFFFX3hWNHpkNzM2WnM2UmtYYUVySzBkWGNJZDAyUkFLZEFPbmJUbmJjcTRHNlpZYWc?oc=5",
-     "desc": "What Boston Scientific (BSX)'s Coronary Device Approval Means For Shareholders  Simply Wall St"
+     "summary": "보스턴 사이언티픽의 관상동맥 기기 승인이 주주 가치에 미치는 영향을 분석함."
     },
     {
      "co": "Stryker",
-     "ctx": "News",
+     "ctx": "실적전망",
      "t": "What Stryker (SYK) Stock's Lower Sales Outlook Means For Shareholders",
      "src": "Simply Wall St",
      "tier": 3,
      "ts": "2026-12-06T05:14:10+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3JxemdUVTFPUFhBNDFsVWt4cTRaU3g1YjRFZGtBT0U0a29ySVctU19vbXBfaWphaEdSbzhFQjlJVjctTll1Yjc0VjItUzdRZS1Sa0taaHRMeUFWcE9FM0d2SUhpYjl3Q1AxYU9SbG1QeHN4Q3JnTVRZT0dzVTZ1ckEwVEZUcnMxUVRNemhDUzBpOGhGVEZ4UnpqZm9ua3Z1bmlEXzhCX2xSQnliT1Y4ZlpTUzAzT0pTd2R4UWFFOXZaQTTSAcgBQVVfeXFMT1VoeUFJMEMtbDEwdFpicTc3dGN6NDdSYnVHUG9kbU83QVM5MWh0Rzl4RXNiVkdoREQ5Y093Z2hGMzNEejNmenlTSFg0YlFSa2ZqUk1XNFlqLVFlVnJrbWtiSm1zYUt5RUE1bjRldVVyYTF0RFcwYUtVS05hQ0hwdHZOeHdxOW1qWV9RX2NWUDhTRWRRbUlvV3Y1M0hDMUg0MEl5aE5SZXlsY3hlNV9uY0xRN29kcmoxVTROZTdxLWs3Tmk4MXd0d1Y?oc=5",
-     "desc": "What Stryker (SYK) Stock's Lower Sales Outlook Means For Shareholders  Simply Wall St"
+     "summary": "스트라이커의 매출 전망 하향이 주주에게 미칠 영향을 분석함."
     },
     {
      "co": "Dexcom",
-     "ctx": "News",
+     "ctx": "규제",
      "t": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
      "src": "fiercebiotech.com",
      "date": "2026-12-06",
      "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
      "tier": 2,
      "ts": "2026-12-06T04:30:00+00:00",
-     "desc": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott."
-    }
-   ],
-   "pool": [
-    {
-     "co": "Boston Scientific",
-     "ctx": "News",
-     "t": "Boston Scientific Is Down More Than 50% This Year, and $1,000 From Five Years Ago Is Worth Less Than $1,200",
-     "src": "24/7 Wall St.",
-     "tier": 3,
-     "ts": "2026-12-06T21:39:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTnJPV05XZHV0MkxJWnVSRE8tN3NXaDhGeFpscmJyTWVmX3RncTVGMW1ZZjZYVlQ1WDdHblI5amdic0NZRGdseHhfNFg4Qy0tR0VoajRNVHdvZ3BoTVJlWHZQRFJEekFjLXA1OVQ4LWN4M1pIU2xfamtnSWpRNjljaWhyc1N0ZlFaMllfVElPVFFwSFJzX1ZJbFFacDJ1TWdRSU9vcTZURGlRSDhFU1FQbzFCdzJDQ3pVcktWamhrNHNzVVZTRG5qM1ItQUpUNG84YVJlNHR0REN0QWxsNHc?oc=5",
-     "desc": "Boston Scientific Is Down More Than 50% This Year, and $1,000 From Five Years Ago Is Worth Less Than $1,200  24/7 Wall St."
-    },
-    {
-     "co": "Stryker",
-     "ctx": "News",
-     "t": "Stryker JV quiz bowl wins regular season",
-     "src": "Bryan Times",
-     "tier": 4,
-     "ts": "2026-12-06T19:24:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVJpNXF2Z1FBR01NWXViajNPeU5qcFd3UmI1bEJpODAzSHJreklRNzhiOFAyLXVaLXZxODJpLXE3bnZxTUM4TGYxU2xzZmdHNGdfZ21PVTlQMnQ4Zjd1NFBnRmVjaEtIZG9qZ1RCWUdLS0FiMEJ3Zy1VeTlxeU1GTGpYRXNIQk5VSnVUR0lURTRiZEtIVVdvX1JMdkJVRTZLR2o1YWRqYkZzN004bHI1bEp5dXJ1MWJsMVRLeUx4Q3lLVm5GXzZBUkpR?oc=5",
-     "desc": "Stryker JV quiz bowl wins regular season  Bryan Times"
-    },
-    {
-     "co": "Stryker",
-     "ctx": "News",
-     "t": "Stryker names November students of the month",
-     "src": "Bryan Times",
-     "tier": 4,
-     "ts": "2026-12-06T19:22:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOG5qS2NNdEJGLTFzRHhmbjZnRV91Y0dmR3ZORV8wSnZhNmZ3T3JwUVBPZmNsVTdJX2RHUFVoTFd4ZVc4VGN6UlY0dmFQSVhsWlFYemtqTzhKTFY3LXhfN3dNWWloMjNEQXNLUmNORmJTVTNhZklRVmVrYkZMaFBIUTh2eFdpWFN0WE1wTkMxY3JQbTRQc3BkNTFTdEx6LWQ3TUFPSFZKQ2gtcVV6SDJaNjRMd0MzTm91bVBHb3FNek9hdW9nYVlDaTJRZExhWk0?oc=5",
-     "desc": "Stryker names November students of the month  Bryan Times"
-    },
-    {
-     "co": "Boston Scientific",
-     "ctx": "News",
-     "t": "What Boston Scientific (BSX)'s Coronary Device Approval Means For Shareholders",
-     "src": "Simply Wall St",
-     "tier": 3,
-     "ts": "2026-12-06T14:09:20+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVUwdjJuYUF3eGxBZVllcnVEaS1fLXdvQ2VOa2J0akEyWEZ3NTZGSGdmTE0wQ1N3UVlBcFJxNXlENVppQ1EyUXc0Q0NEckc0cGh6aVZDZkZ6T2V1N09OQWEwYjNFWTFkRlBHdlRjRXFhZDZucGJNZHJhVFgtMFRhRmduM0pkYTFvRjgwZDBvb2tkQ1gtd3lzYkZsTVBPbEdaNHNZMV9YU0V1T3FmUjROOVQ3VC1yaE9KOFpybFRVaUtGbXdzbWFlak1fTFhVMDdk0gHWAUFVX3lxTE1Ib0RNZ2VyUW01OFgzbjVPU3djemVLREVPdlNwdVRVNjhyaUFCLXJyVDZLcjc0Mk1ibkFxWW1QNmd3STdWR21BZFJmejZFbTJ1MnFYa0Q2QzVmbnJSdEZrSW1FbzUzZXRhQmhrVG0yWnNWQkN3b0hjeUo5akhRa25oZUltNFFlejVKbWhJU2FzaFVicXQ5eV9FTjNNY0lLcURJenNsSFFFX3hWNHpkNzM2WnM2UmtYYUVySzBkWGNJZDAyUkFLZEFPbmJUbmJjcTRHNlpZYWc?oc=5",
-     "desc": "What Boston Scientific (BSX)'s Coronary Device Approval Means For Shareholders  Simply Wall St"
-    },
-    {
-     "co": "Stryker",
-     "ctx": "News",
-     "t": "What Stryker (SYK) Stock's Lower Sales Outlook Means For Shareholders",
-     "src": "Simply Wall St",
-     "tier": 3,
-     "ts": "2026-12-06T05:14:10+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3JxemdUVTFPUFhBNDFsVWt4cTRaU3g1YjRFZGtBT0U0a29ySVctU19vbXBfaWphaEdSbzhFQjlJVjctTll1Yjc0VjItUzdRZS1Sa0taaHRMeUFWcE9FM0d2SUhpYjl3Q1AxYU9SbG1QeHN4Q3JnTVRZT0dzVTZ1ckEwVEZUcnMxUVRNemhDUzBpOGhGVEZ4UnpqZm9ua3Z1bmlEXzhCX2xSQnliT1Y4ZlpTUzAzT0pTd2R4UWFFOXZaQTTSAcgBQVVfeXFMT1VoeUFJMEMtbDEwdFpicTc3dGN6NDdSYnVHUG9kbU83QVM5MWh0Rzl4RXNiVkdoREQ5Y093Z2hGMzNEejNmenlTSFg0YlFSa2ZqUk1XNFlqLVFlVnJrbWtiSm1zYUt5RUE1bjRldVVyYTF0RFcwYUtVS05hQ0hwdHZOeHdxOW1qWV9RX2NWUDhTRWRRbUlvV3Y1M0hDMUg0MEl5aE5SZXlsY3hlNV9uY0xRN29kcmoxVTROZTdxLWs3Tmk4MXd0d1Y?oc=5",
-     "desc": "What Stryker (SYK) Stock's Lower Sales Outlook Means For Shareholders  Simply Wall St"
-    },
-    {
-     "co": "Dexcom",
-     "ctx": "News",
-     "t": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
-     "src": "fiercebiotech.com",
-     "date": "2026-12-06",
-     "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
-     "tier": 2,
-     "ts": "2026-12-06T04:30:00+00:00",
-     "desc": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott."
+     "summary": "미국 메디케어가 연속혈당측정기 보장 기준 축소를 제안함.\n이에 따라 덱스컴 주가는 15%, 애보트 래버러토리 주가는 4% 하락했음."
     }
    ]
   },
@@ -817,49 +408,14 @@
    "items": [
     {
      "co": "Intuitive Surgical",
-     "ctx": "News",
-     "t": "$1,000 in Intuitive Surgical at Its $9 IPO Is Worth $211K",
-     "src": "FourWeekMBA",
-     "tier": 4,
-     "ts": "2026-12-06T21:20:12+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ19hUFZwQVRKeDBMZ0drN2NzMzVQSU9sQWJDZ2huU3ZnYnJud2FmQ0Z6emhkT1AtTXlzc245WTdDMmtUMThOa21sNHp6a3FUcWdPemJYZ2JjN1g1VjR3SUdwYklJRTFhVkZnckdIWHJ1V2JuSGozVWVkcEF4eGZucThiVzhhTS1G?oc=5",
-     "desc": "$1,000 in Intuitive Surgical at Its $9 IPO Is Worth $211K  FourWeekMBA"
-    },
-    {
-     "co": "Intuitive Surgical",
-     "ctx": "News",
+     "ctx": "리포트",
      "t": "Intuitive Surgical: Da Vinci Paints A Healthy Outlook, Shares Too Cheap (Rating Upgrade)",
      "src": "Seeking Alpha",
      "tier": 3,
      "ts": "2026-12-06T12:39:52+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcUZJRzgtWkxhZi03eURIbDJXTU5tU1EzUmhDY3BUSzROVDV4VDFhWlRwbXNweEV4WUxqNW45UEVQQlBsVV9hMXFGZGdRVUxIN2plQWhmVDd1LUNzRVBlS0w3OUoyVHI4Q2x5cUEyNG9GcFZoVV9qalV2dXlVa3lHWk1sZEJ0aXBWN2lJWnBEanRSbzlja296VjNHRS1BckV4bjRzdmhIa1NLMzVQV2pV?oc=5",
-     "desc": "Intuitive Surgical: Da Vinci Paints A Healthy Outlook, Shares Too Cheap (Rating Upgrade)  Seeking Alpha"
-    }
-   ],
-   "pool": [
-    {
-     "co": "Intuitive Surgical",
-     "ctx": "News",
-     "t": "$1,000 in Intuitive Surgical at Its $9 IPO Is Worth $211K",
-     "src": "FourWeekMBA",
-     "tier": 4,
-     "ts": "2026-12-06T21:20:12+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ19hUFZwQVRKeDBMZ0drN2NzMzVQSU9sQWJDZ2huU3ZnYnJud2FmQ0Z6emhkT1AtTXlzc245WTdDMmtUMThOa21sNHp6a3FUcWdPemJYZ2JjN1g1VjR3SUdwYklJRTFhVkZnckdIWHJ1V2JuSGozVWVkcEF4eGZucThiVzhhTS1G?oc=5",
-     "desc": "$1,000 in Intuitive Surgical at Its $9 IPO Is Worth $211K  FourWeekMBA"
-    },
-    {
-     "co": "Intuitive Surgical",
-     "ctx": "News",
-     "t": "Intuitive Surgical: Da Vinci Paints A Healthy Outlook, Shares Too Cheap (Rating Upgrade)",
-     "src": "Seeking Alpha",
-     "tier": 3,
-     "ts": "2026-12-06T12:39:52+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcUZJRzgtWkxhZi03eURIbDJXTU5tU1EzUmhDY3BUSzROVDV4VDFhWlRwbXNweEV4WUxqNW45UEVQQlBsVV9hMXFGZGdRVUxIN2plQWhmVDd1LUNzRVBlS0w3OUoyVHI4Q2x5cUEyNG9GcFZoVV9qalV2dXlVa3lHWk1sZEJ0aXBWN2lJWnBEanRSbzlja296VjNHRS1BckV4bjRzdmhIa1NLMzVQV2pV?oc=5",
-     "desc": "Intuitive Surgical: Da Vinci Paints A Healthy Outlook, Shares Too Cheap (Rating Upgrade)  Seeking Alpha"
+     "summary": "인튜이티브 서지컬의 다빈치 로봇 수술 시스템 실적 긍정 평가와 함께 투자의견이 상향 조정됨."
     }
    ]
   },
@@ -868,49 +424,25 @@
    "items": [
     {
      "co": "Thermo Fisher",
-     "ctx": "News",
+     "ctx": "인허가",
      "t": "Will Blood Cancer Monitoring Clearance Change Thermo Fisher Stock Narrative",
      "src": "Simply Wall St",
      "tier": 3,
      "ts": "2026-12-06T22:10:29+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUjRRc1BxeURFX3kzXzhYQnJGeWx1UVY2MmY0SEQ0RUh6SkpfYjkyUU1YdXpGY1JjM0xIcmRBOEhLbEZFczFrRmdKUTdKWldIWU9IYnhkT1JJb1R3LXJmbmYyOGNwTm5SMUJWTTJVZW1sS3pUUlg3Z05KWW0wVk1GRm8wZGZoRi1Kdi1wR1lfVEkxeGhETjNzV3VHN2NYb0g5SmFXZFVNNzNTUDVCdzdFUGhnQlVqUFFJQjV3aEpuYWZzV21WamVxUmQ2T1U4LXVQcnVISTVhNkEwc01QWnAyMUlXZW5BSHR1WkHSAe8BQVVfeXFMTnJSSWlrWDB0bkI0MlJFNmxIbHJUT2F1TS1PQUV5NVpKVUxBbVRLRks1SmQ0aGc0bndMNmE3Tng3cEp3bWR6bnFKS2NvX3UyTW0wTlo3MDh1OUNDRW13dUdtamQ1NTI5aWloZEkzZjJtNHdDZXgwX3U4TVdER2liakxpbGVJbFUxeWVVVGx2TGF4N1E3ZWZWVGpObVZHa1g5RU15OXhiMFFpQjMyeGd0SnB1NkNHbTgwU2d4cF9HRnFiLVQ3QjBLVGFaeFQwTzg2d2lDY0RnbnQ2dXNjRDJJLXZkai1lWGRtSmZWUzVUaEU?oc=5",
-     "desc": "Will Blood Cancer Monitoring Clearance Change Thermo Fisher Stock Narrative  Simply Wall St"
+     "summary": "써모 피셔 사이언티픽의 혈액암 모니터링 승인이 주가 흐름을 전환할지 분석함."
     },
     {
      "co": "Abbott",
-     "ctx": "News",
+     "ctx": "사회공헌",
      "t": "Abbott and Big Ten's We Give Blood competition helps save up to 384,369 lives, as Wisconsin claims repeat title",
      "src": "Yahoo Finance",
      "tier": 3,
      "ts": "2026-12-06T01:53:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUcwMXpObHFGd1JiUlBiTHN2ZEFsTEFza2JySFpUck0tUG52MEtDTmtFNTZyWWRpNmhQOTFZVHdmY2o3RnVLeUI1VTJ1RW43MWxlbmYwX0JTZGVyTjIyRl9ySHFUa2hRcGJiMWo1RTZGNGd4MXNNdE5UX3dtY0R1SVFNa183OXVwQnlTbk5aVm5RRzhITFAyTkdn?oc=5",
-     "desc": "Abbott and Big Ten's We Give Blood competition helps save up to 384,369 lives, as Wisconsin claims repeat title  Yahoo Finance"
-    }
-   ],
-   "pool": [
-    {
-     "co": "Thermo Fisher",
-     "ctx": "News",
-     "t": "Will Blood Cancer Monitoring Clearance Change Thermo Fisher Stock Narrative",
-     "src": "Simply Wall St",
-     "tier": 3,
-     "ts": "2026-12-06T22:10:29+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUjRRc1BxeURFX3kzXzhYQnJGeWx1UVY2MmY0SEQ0RUh6SkpfYjkyUU1YdXpGY1JjM0xIcmRBOEhLbEZFczFrRmdKUTdKWldIWU9IYnhkT1JJb1R3LXJmbmYyOGNwTm5SMUJWTTJVZW1sS3pUUlg3Z05KWW0wVk1GRm8wZGZoRi1Kdi1wR1lfVEkxeGhETjNzV3VHN2NYb0g5SmFXZFVNNzNTUDVCdzdFUGhnQlVqUFFJQjV3aEpuYWZzV21WamVxUmQ2T1U4LXVQcnVISTVhNkEwc01QWnAyMUlXZW5BSHR1WkHSAe8BQVVfeXFMTnJSSWlrWDB0bkI0MlJFNmxIbHJUT2F1TS1PQUV5NVpKVUxBbVRLRks1SmQ0aGc0bndMNmE3Tng3cEp3bWR6bnFKS2NvX3UyTW0wTlo3MDh1OUNDRW13dUdtamQ1NTI5aWloZEkzZjJtNHdDZXgwX3U4TVdER2liakxpbGVJbFUxeWVVVGx2TGF4N1E3ZWZWVGpObVZHa1g5RU15OXhiMFFpQjMyeGd0SnB1NkNHbTgwU2d4cF9HRnFiLVQ3QjBLVGFaeFQwTzg2d2lDY0RnbnQ2dXNjRDJJLXZkai1lWGRtSmZWUzVUaEU?oc=5",
-     "desc": "Will Blood Cancer Monitoring Clearance Change Thermo Fisher Stock Narrative  Simply Wall St"
-    },
-    {
-     "co": "Abbott",
-     "ctx": "News",
-     "t": "Abbott and Big Ten's We Give Blood competition helps save up to 384,369 lives, as Wisconsin claims repeat title",
-     "src": "Yahoo Finance",
-     "tier": 3,
-     "ts": "2026-12-06T01:53:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUcwMXpObHFGd1JiUlBiTHN2ZEFsTEFza2JySFpUck0tUG52MEtDTmtFNTZyWWRpNmhQOTFZVHdmY2o3RnVLeUI1VTJ1RW43MWxlbmYwX0JTZGVyTjIyRl9ySHFUa2hRcGJiMWo1RTZGNGd4MXNNdE5UX3dtY0R1SVFNa183OXVwQnlTbk5aVm5RRzhITFAyTkdn?oc=5",
-     "desc": "Abbott and Big Ten's We Give Blood competition helps save up to 384,369 lives, as Wisconsin claims repeat title  Yahoo Finance"
+     "summary": "애보트 래버러토리가 진행한 헌혈 캠페인을 통해 최대 38만 명 이상의 생명을 구하는 데 기여함."
     }
    ]
   },
@@ -919,71 +451,25 @@
    "items": [
     {
      "co": "Tempus AI",
-     "ctx": "News",
+     "ctx": "리포트",
      "t": "Tempus AI: Mr. Market Is Giving Away The Upside For Free (NASDAQ:TEM)",
      "src": "Seeking Alpha",
      "tier": 3,
      "ts": "2026-12-06T13:27:16+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXA3b2pnZVF6eW9Uak9uNU1yVDZYcUtWV2R0ZnhfYTU2OHBsUjZZXzJQWE9vSEJVWVFCR2l6STNTR3NZR1hidnlGMjh6amJIampYUXpENHEtdXp4eTUtREVhTnNfc0ozMHFiX2xkMFpHRUZrZVlCVkNSUldsSTJOS3ZnXzdtLUY3ZkVvT2MyYVVUaGRKd2xDVXVfdw?oc=5",
-     "desc": "Tempus AI: Mr. Market Is Giving Away The Upside For Free (NASDAQ:TEM)  Seeking Alpha"
-    },
-    {
-     "co": "Tempus AI",
-     "ctx": "News",
-     "t": "Tempus AI, Inc. (TEM) stock price, news, quote and history",
-     "src": "Yahoo Finance Australia",
-     "tier": 3,
-     "ts": "2026-12-06T04:07:35+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tQWcxTnF2Zm1BaUdzd0pFbTZvRWZ4UTZ2ZEZRMmxZT0JSazllZDhhWlJvcUd2ZTNlM1BKTzM0UklSWHBINjR0MlNsbl9HdWR6?oc=5",
-     "desc": "Tempus AI, Inc. (TEM) stock price, news, quote and history  Yahoo Finance Australia"
+     "summary": "템퍼스 AI의 주가가 저평가되어 투자 상승 여력이 크다고 분석함."
     },
     {
      "co": "Natera",
-     "ctx": "News",
+     "ctx": "리포트",
      "t": "What Natera Holders Got Right",
      "src": "Simply Wall St",
      "tier": 3,
      "ts": "2026-12-06T02:08:56+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU96Uml1aHZwcW5nUHlaaXhKcE1DMEdrVHpYT0hhWXZ1UHU4SmpfNG5ITC1rNVUxSkJ3S3N1ZW5mWDRYYnkwbEJkMXNVLV9XSXpfWXo0ODBnMGVZb2tfU0xMOVFta3h2NzhZRFk3Nkt2UzZFTEtndEpvVFR4Y3ZFZTFpVC1nVHpPX2MtNG9LaEtESDF1ZVhMcGpuNmlxNk0wWngtTE1sMU0yc1FuUXc?oc=5",
-     "desc": "What Natera Holders Got Right  Simply Wall St"
-    }
-   ],
-   "pool": [
-    {
-     "co": "Tempus AI",
-     "ctx": "News",
-     "t": "Tempus AI: Mr. Market Is Giving Away The Upside For Free (NASDAQ:TEM)",
-     "src": "Seeking Alpha",
-     "tier": 3,
-     "ts": "2026-12-06T13:27:16+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXA3b2pnZVF6eW9Uak9uNU1yVDZYcUtWV2R0ZnhfYTU2OHBsUjZZXzJQWE9vSEJVWVFCR2l6STNTR3NZR1hidnlGMjh6amJIampYUXpENHEtdXp4eTUtREVhTnNfc0ozMHFiX2xkMFpHRUZrZVlCVkNSUldsSTJOS3ZnXzdtLUY3ZkVvT2MyYVVUaGRKd2xDVXVfdw?oc=5",
-     "desc": "Tempus AI: Mr. Market Is Giving Away The Upside For Free (NASDAQ:TEM)  Seeking Alpha"
-    },
-    {
-     "co": "Tempus AI",
-     "ctx": "News",
-     "t": "Tempus AI, Inc. (TEM) stock price, news, quote and history",
-     "src": "Yahoo Finance Australia",
-     "tier": 3,
-     "ts": "2026-12-06T04:07:35+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tQWcxTnF2Zm1BaUdzd0pFbTZvRWZ4UTZ2ZEZRMmxZT0JSazllZDhhWlJvcUd2ZTNlM1BKTzM0UklSWHBINjR0MlNsbl9HdWR6?oc=5",
-     "desc": "Tempus AI, Inc. (TEM) stock price, news, quote and history  Yahoo Finance Australia"
-    },
-    {
-     "co": "Natera",
-     "ctx": "News",
-     "t": "What Natera Holders Got Right",
-     "src": "Simply Wall St",
-     "tier": 3,
-     "ts": "2026-12-06T02:08:56+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU96Uml1aHZwcW5nUHlaaXhKcE1DMEdrVHpYT0hhWXZ1UHU4SmpfNG5ITC1rNVUxSkJ3S3N1ZW5mWDRYYnkwbEJkMXNVLV9XSXpfWXo0ODBnMGVZb2tfU0xMOVFta3h2NzhZRFk3Nkt2UzZFTEtndEpvVFR4Y3ZFZTFpVC1nVHpPX2MtNG9LaEtESDF1ZVhMcGpuNmlxNk0wWngtTE1sMU0yc1FuUXc?oc=5",
-     "desc": "What Natera Holders Got Right  Simply Wall St"
+     "summary": "나테라 주주들의 장기 투자 성과와 전략에 대해 분석함."
     }
    ]
   },
@@ -992,49 +478,14 @@
    "items": [
     {
      "co": "Teladoc",
-     "ctx": "News",
+     "ctx": "공시",
      "t": "Teladoc Executives Sell $59,142 in Stock",
      "src": "Wisevoter",
      "tier": 4,
      "ts": "2026-12-06T03:05:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkg5Q1hIeXJ6TmhxSDJWMm5ncW00VldzTUVKVmx2WktKcEFQUnJGcUIzeUZCNi00VFFfaWh4RlNNc0c5MXNyaFRqV1RtMDlQMkdkQXZrbWw1SkpOeGx1NlFHV2FZMVdJaGNFTUlXVWNxQmNUTFFuRVE3Q0hoN24wUkl3YS1aOEdwYjVqSUJLRWM?oc=5",
-     "desc": "Teladoc Executives Sell $59,142 in Stock  Wisevoter"
-    },
-    {
-     "co": "Hims & Hers",
-     "ctx": "News",
-     "t": "$Hims & Hers Health (HIMS.US)$ so many pennant breakdown recently [Surprise]",
-     "src": "Moomoo",
-     "tier": 4,
-     "ts": "2026-12-06T02:23:18+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3ZTSTFERzB2QkVEVGpuNHk0R3AwTFBMaFdObExUY1llOFhvTjk5QkYzTElGQkJjdFVyUk5JYjAzdFhGSkh1dTJZY3lHNU5LQnR3VFNXZlN5MFhoRTNzUzdiTE1jVVFab1gwcHpjWmhkUHJYYTZ2YUdIXzZFNFgwaU5XQUdWMmlQZk9LNXFLdkdiYzRFTUZfZF9uQ2hlOGQ1OXhaV2tfZWRXYzlvN2dZbmNrZw?oc=5",
-     "desc": "$Hims & Hers Health (HIMS.US)$ so many pennant breakdown recently [Surprise]  Moomoo"
-    }
-   ],
-   "pool": [
-    {
-     "co": "Teladoc",
-     "ctx": "News",
-     "t": "Teladoc Executives Sell $59,142 in Stock",
-     "src": "Wisevoter",
-     "tier": 4,
-     "ts": "2026-12-06T03:05:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkg5Q1hIeXJ6TmhxSDJWMm5ncW00VldzTUVKVmx2WktKcEFQUnJGcUIzeUZCNi00VFFfaWh4RlNNc0c5MXNyaFRqV1RtMDlQMkdkQXZrbWw1SkpOeGx1NlFHV2FZMVdJaGNFTUlXVWNxQmNUTFFuRVE3Q0hoN24wUkl3YS1aOEdwYjVqSUJLRWM?oc=5",
-     "desc": "Teladoc Executives Sell $59,142 in Stock  Wisevoter"
-    },
-    {
-     "co": "Hims & Hers",
-     "ctx": "News",
-     "t": "$Hims & Hers Health (HIMS.US)$ so many pennant breakdown recently [Surprise]",
-     "src": "Moomoo",
-     "tier": 4,
-     "ts": "2026-12-06T02:23:18+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3ZTSTFERzB2QkVEVGpuNHk0R3AwTFBMaFdObExUY1llOFhvTjk5QkYzTElGQkJjdFVyUk5JYjAzdFhGSkh1dTJZY3lHNU5LQnR3VFNXZlN5MFhoRTNzUzdiTE1jVVFab1gwcHpjWmhkUHJYYTZ2YUdIXzZFNFgwaU5XQUdWMmlQZk9LNXFLdkdiYzRFTUZfZF9uQ2hlOGQ1OXhaV2tfZWRXYzlvN2dZbmNrZw?oc=5",
-     "desc": "$Hims & Hers Health (HIMS.US)$ so many pennant breakdown recently [Surprise]  Moomoo"
+     "summary": "텔라닥 헬스 경영진이 약 5만 9,142달러 규모의 자사 주식을 매도했음."
     }
    ]
   },
@@ -1043,27 +494,14 @@
    "items": [
     {
      "co": "UnitedHealth",
-     "ctx": "News",
+     "ctx": "배당",
      "t": "UnitedHealth Group stock: USD 2.32 dividend goes ex on Dec. 7",
      "src": "AD HOC NEWS",
      "tier": 4,
      "ts": "2026-12-06T16:54:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ253Tks1LWFIcTNSN29DaXVveFU1dF9PNm5oZzdWRGJhWnhGLVJSUS1uMnE1RDdXYXBQVTVIdFphQTl3YTVPT3R0NnNJSEgya2tiR1FLbFFkQlZ6amh1S3JvNEN5T1c1ZjFKSERteWFHdHg5NEEwaTZuUVVvT1NiOG5VeVFtWlcxX2tVcnJ4cWhrbklhbW1OVVRrUkNRUEJfaEdUUllpd3FINXFJYldjSDlVTk9QaU9zOXozXy1Zaw?oc=5",
-     "desc": "UnitedHealth Group stock: USD 2.32 dividend goes ex on Dec. 7  AD HOC NEWS"
-    }
-   ],
-   "pool": [
-    {
-     "co": "UnitedHealth",
-     "ctx": "News",
-     "t": "UnitedHealth Group stock: USD 2.32 dividend goes ex on Dec. 7",
-     "src": "AD HOC NEWS",
-     "tier": 4,
-     "ts": "2026-12-06T16:54:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ253Tks1LWFIcTNSN29DaXVveFU1dF9PNm5oZzdWRGJhWnhGLVJSUS1uMnE1RDdXYXBQVTVIdFphQTl3YTVPT3R0NnNJSEgya2tiR1FLbFFkQlZ6amh1S3JvNEN5T1c1ZjFKSERteWFHdHg5NEEwaTZuUVVvT1NiOG5VeVFtWlcxX2tVcnJ4cWhrbklhbW1OVVRrUkNRUEJfaEdUUllpd3FINXFJYldjSDlVTk9QaU9zOXozXy1Zaw?oc=5",
-     "desc": "UnitedHealth Group stock: USD 2.32 dividend goes ex on Dec. 7  AD HOC NEWS"
+     "summary": "유나이티드헬스 그룹이 주당 2.32달러의 배당락일을 12월 7일로 예정함."
     }
    ]
   },
@@ -1072,215 +510,97 @@
    "items": [
     {
      "co": "Straumann",
-     "ctx": "News",
+     "ctx": "인사",
      "t": "Ashley Osgood Steps Into Senior Director Role at Straumann Group",
      "src": "https://hrtoday.in/",
      "tier": 4,
      "ts": "2026-12-06T08:46:35+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2Yxc29aS1pLZl9RUmxSekZ3dEp4eWRGVThKU3NfWWJJUFhVR2NSX3E1UFZhNVNCX1ljMnd2YU5Ccm01SGVmcVVFdHIzQ2pqY0dhTUNvSUJwcDZ2aEhiVVZCS0Z3VU5NVnNUR0paS21CbDZfYjBvOW02MktBcEhuamhQMDdENlFhckdTdA?oc=5",
-     "desc": "Ashley Osgood Steps Into Senior Director Role at Straumann Group  https://hrtoday.in/"
-    }
-   ],
-   "pool": [
-    {
-     "co": "Straumann",
-     "ctx": "News",
-     "t": "Ashley Osgood Steps Into Senior Director Role at Straumann Group",
-     "src": "https://hrtoday.in/",
-     "tier": 4,
-     "ts": "2026-12-06T08:46:35+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2Yxc29aS1pLZl9RUmxSekZ3dEp4eWRGVThKU3NfWWJJUFhVR2NSX3E1UFZhNVNCX1ljMnd2YU5Ccm01SGVmcVVFdHIzQ2pqY0dhTUNvSUJwcDZ2aEhiVVZCS0Z3VU5NVnNUR0paS21CbDZfYjBvOW02MktBcEhuamhQMDdENlFhckdTdA?oc=5",
-     "desc": "Ashley Osgood Steps Into Senior Director Role at Straumann Group  https://hrtoday.in/"
+     "summary": "애슐리 오스굿이 슈트라우만 홀딩의 선임 디렉터로 취임했음."
     }
    ]
   },
   {
    "cat": "미용",
-   "items": [],
-   "pool": []
+   "items": []
   },
   {
    "cat": "휴머노이드",
    "items": [
     {
      "co": "Tesla",
-     "ctx": "News",
-     "t": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
-     "src": "Yahoo Finance",
-     "tier": 3,
-     "ts": "2026-12-06T20:36:38+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9LVngzMWZ5OTd1cEs2RmhGVXBXMDUtakpOUl9IazVQUk5USkhabktLYnFSSGdTTnJUWHdvcVk3YXo2V1BWeVlQU1RRZHFFV1IzRmxHRzlEVzhfSjJ5eHk4MVI3TkQycmRRemI0eFpzd3dqSFVnX18zdmlncGlrX2VnT0tIdFM1cGJXM19XRmI4NWt0bkRBM3kydi1fVHViMGhQUk5aTFE?oc=5",
-     "desc": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?  Yahoo Finance"
-    },
-    {
-     "co": "Agility Robotics",
-     "ctx": "News",
-     "t": "Agility Robotics Digit Aircraft Inspection Programme",
-     "src": "Kalkine India",
-     "tier": 4,
-     "ts": "2026-12-06T13:04:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMjZhZzlqVDdLYWZld2tKeHpvWlRrN3lGZUpPdTA0RWk1QTRyTExpQXc0TXNMMUhQbzFXY1B6SXc0bzdpMU83d1VRTVRKUnQ3Q1VFUUwtMnlQNHZNQ2l6eXRQTko0OEdXVGtBeHRTdDZXTC13djQ4MmZOalNFNWtlOFhLQmN2Y3JVUUt2V211WnRtMkNEbFJOMURDV1JBMEtIVzFZbU5Pdi1hSThJM29EbmV0RVIyM2VFTUtROA?oc=5",
-     "desc": "Agility Robotics Digit Aircraft Inspection Programme  Kalkine India"
-    },
-    {
-     "co": "Tesla",
-     "ctx": "News",
-     "t": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape",
-     "src": "Yahoo Finance",
-     "tier": 3,
-     "ts": "2026-12-06T11:09:09+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEc5M3JEWFdRc3REMUx5dHBOaWdjcjEyMER6ZDgzWFkzZEo3YmMzM2trSWJTaUNNSFZKbUdrWV93RUdwVk1iVTB4MU9lY25rS3NYaWN1YnpyX2d2VkFMVGptSXRtWmZDV3dyS0Rlakhyb0kzbnQ4dl9RdjNzMEs2TGhOODluV1FRcnkzelJsRzRlMHZHRWc?oc=5",
-     "desc": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape  Yahoo Finance"
-    },
-    {
-     "co": "Tesla",
-     "ctx": "News",
-     "t": "Key facts: Optimus outlook; recall petition rejected; merger query unanswered",
-     "src": "TradingView",
-     "tier": 3,
-     "ts": "2026-12-06T08:00:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnZoUmNzSEVpUlZiMmVwQzh3dUJXWGlET1JkdzBEVUl1TE54V204Y0xNZjF3X0kxMF9xTnlYUW54ZTRUSUFNQm5YZ2NjUmlDR0Z2eTk4cy1MRUd4OVVNb2U1Nlk0c1FZU0dIbk5xY0xoLVpFeTFwR1RWVm1kRkFHYW9TUHBaVDhBQlBBcGotUXZYZjBvVmp0Y0FOemFpY2hFYi1NMi1CSUZTenVDVDV4MlZNR0FNTG4yWEYyaFN2WGVyTi0zM2RqXzFscDc2aEVuakE?oc=5",
-     "desc": "Key facts: Optimus outlook; recall petition rejected; merger query unanswered  TradingView"
-    },
-    {
-     "co": "Unitree",
-     "ctx": "News",
-     "t": "Lei Jun's Shunwei Capital Notches 11 IPOs in 2026, Turns CNY 60 Million Bet on Unitree Robotics into Over CNY 15 Billion Paper Gain",
-     "src": "BigGo Finance",
-     "tier": 4,
-     "ts": "2026-12-06T06:05:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1anhNRjUzVlhzUTMzRFktTzB3cUNwUUExZ0x5Vkx6d1pGV1Nfc0hZNm9RSUJkSEJ4YzQ4MkxfVDVhVGRaNmlreTFIYjVYTHdEcnZhMkpXeVFCOHJ3ODBDZE1Gb01LR0dpNmNia0x1OUxjc19nVWc?oc=5",
-     "desc": "Lei Jun's Shunwei Capital Notches 11 IPOs in 2026, Turns CNY 60 Million Bet on Unitree Robotics into Over CNY 15 Billion Paper Gain  BigGo Finance"
-    },
-    {
-     "co": "Agility Robotics",
-     "ctx": "News",
-     "t": "Agility Robotics (AGLT) Stock Analysis Report | Financials & Insights",
-     "src": "Benzinga",
-     "tier": 3,
-     "ts": "2026-12-06T01:06:13+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tMExHeG53b2dVbmMwaTI1ZVNVZEhsSGVkZVE3VEhmYVlFMkpXZVMwV2RwZXU1MTh3N0ZMWS1ldV9ialRzbGQtVTZLdTVXcW1YSm5ZMA?oc=5",
-     "desc": "Agility Robotics (AGLT) Stock Analysis Report | Financials & Insights  Benzinga"
-    }
-   ],
-   "pool": [
-    {
-     "co": "Tesla",
-     "ctx": "News",
+     "ctx": "사업확장",
      "t": "Tesla Robotaxi Austin expansion: suburbs and map",
      "src": "NeoTeo",
      "tier": 4,
      "ts": "2026-12-06T21:40:41+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmxIa1RXMlUtRzc4SmFpYkhiRmxuVUl6R210Wk5xenNKWVFORndJTVpzN2Z0OXpzU3M0ZVpvQlg0ZFJjbTB0VTQwb0xWSS1qVEthdlNJU0dka3hxeVVUd0pXM3RTdWQ3TkVNZmREZ3M5WEpORUlPY2NESWNFZUdHQVhNRUFqYk11UUFnMTI2SjFreWd6NTMxdnZlQ0ZSMDgy?oc=5",
-     "desc": "Tesla Robotaxi Austin expansion: suburbs and map  NeoTeo"
+     "summary": "테슬라가 오스틴 외곽 지역으로 로보택시 운행 서비스 범위를 확장함."
     },
     {
      "co": "Tesla",
-     "ctx": "News",
-     "t": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
-     "src": "CleanTechnica",
-     "tier": 4,
-     "ts": "2026-12-06T21:29:19+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTVFUzFOZHJEMUFGZ3hJVmpLQW1CQ0RHYXgwcXBNSUxSVHI2UkQ2WEhuRHh3RUVGSkNRWGhReFRJSXBrb0N5SHVySlMzMzFmNXR5T0paVmFCNmVJY011cGJtb1N4TjVxQ0V2aWpXMnFwak12Q0RRZ0dGR2xpMldNaE9sRUtMdmxnMENvZ1BkaE5YZG5iRm1BbjhiWFR2Zm9MMGZmZXNib1dBMmxuaEE?oc=5",
-     "desc": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.  CleanTechnica"
-    },
-    {
-     "co": "Tesla",
-     "ctx": "News",
+     "ctx": "사업전망",
      "t": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
      "src": "Yahoo Finance",
      "tier": 3,
      "ts": "2026-12-06T20:36:38+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9LVngzMWZ5OTd1cEs2RmhGVXBXMDUtakpOUl9IazVQUk5USkhabktLYnFSSGdTTnJUWHdvcVk3YXo2V1BWeVlQU1RRZHFFV1IzRmxHRzlEVzhfSjJ5eHk4MVI3TkQycmRRemI0eFpzd3dqSFVnX18zdmlncGlrX2VnT0tIdFM1cGJXM19XRmI4NWt0bkRBM3kydi1fVHViMGhQUk5aTFE?oc=5",
-     "desc": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?  Yahoo Finance"
+     "summary": "테슬라의 로보택시 사업이 대규모 수익 창출원으로 성장할 가능성을 분석함."
     },
     {
      "co": "Agility Robotics",
-     "ctx": "News",
+     "ctx": "신제품",
      "t": "Agility Robotics Digit Aircraft Inspection Programme",
      "src": "Kalkine India",
      "tier": 4,
      "ts": "2026-12-06T13:04:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMjZhZzlqVDdLYWZld2tKeHpvWlRrN3lGZUpPdTA0RWk1QTRyTExpQXc0TXNMMUhQbzFXY1B6SXc0bzdpMU83d1VRTVRKUnQ3Q1VFUUwtMnlQNHZNQ2l6eXRQTko0OEdXVGtBeHRTdDZXTC13djQ4MmZOalNFNWtlOFhLQmN2Y3JVUUt2V211WnRtMkNEbFJOMURDV1JBMEtIVzFZbU5Pdi1hSThJM29EbmV0RVIyM2VFTUtROA?oc=5",
-     "desc": "Agility Robotics Digit Aircraft Inspection Programme  Kalkine India"
+     "summary": "어질리티 로보틱스가 항공기 점검 프로그램에 자율주행 휴머노이드 로봇 디지트를 도입함."
     },
     {
      "co": "Tesla",
-     "ctx": "News",
+     "ctx": "사업계획",
      "t": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape",
      "src": "Yahoo Finance",
      "tier": 3,
      "ts": "2026-12-06T11:09:09+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEc5M3JEWFdRc3REMUx5dHBOaWdjcjEyMER6ZDgzWFkzZEo3YmMzM2trSWJTaUNNSFZKbUdrWV93RUdwVk1iVTB4MU9lY25rS3NYaWN1YnpyX2d2VkFMVGptSXRtWmZDV3dyS0Rlakhyb0kzbnQ4dl9RdjNzMEs2TGhOODluV1FRcnkzelJsRzRlMHZHRWc?oc=5",
-     "desc": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape  Yahoo Finance"
-    },
-    {
-     "co": "Tesla",
-     "ctx": "News",
-     "t": "Key facts: Optimus outlook; recall petition rejected; merger query unanswered",
-     "src": "TradingView",
-     "tier": 3,
-     "ts": "2026-12-06T08:00:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnZoUmNzSEVpUlZiMmVwQzh3dUJXWGlET1JkdzBEVUl1TE54V204Y0xNZjF3X0kxMF9xTnlYUW54ZTRUSUFNQm5YZ2NjUmlDR0Z2eTk4cy1MRUd4OVVNb2U1Nlk0c1FZU0dIbk5xY0xoLVpFeTFwR1RWVm1kRkFHYW9TUHBaVDhBQlBBcGotUXZYZjBvVmp0Y0FOemFpY2hFYi1NMi1CSUZTenVDVDV4MlZNR0FNTG4yWEYyaFN2WGVyTi0zM2RqXzFscDc2aEVuakE?oc=5",
-     "desc": "Key facts: Optimus outlook; recall petition rejected; merger query unanswered  TradingView"
+     "dups": [
+      {
+       "t": "Key facts: Optimus outlook; recall petition rejected; merger query unanswered",
+       "src": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnZoUmNzSEVpUlZiMmVwQzh3dUJXWGlET1JkdzBEVUl1TE54V204Y0xNZjF3X0kxMF9xTnlYUW54ZTRUSUFNQm5YZ2NjUmlDR0Z2eTk4cy1MRUd4OVVNb2U1Nlk0c1FZU0dIbk5xY0xoLVpFeTFwR1RWVm1kRkFHYW9TUHBaVDhBQlBBcGotUXZYZjBvVmp0Y0FOemFpY2hFYi1NMi1CSUZTenVDVDV4MlZNR0FNTG4yWEYyaFN2WGVyTi0zM2RqXzFscDc2aEVuakE?oc=5",
+       "date": "2026-12-06"
+      }
+     ],
+     "summary": "테슬라가 사이버캡 추진 계획과 함께 FSD 및 옵티무스 휴머노이드 로봇의 신규 일정을 발표함."
     },
     {
      "co": "Unitree",
-     "ctx": "News",
+     "ctx": "투자유치",
      "t": "Lei Jun's Shunwei Capital Notches 11 IPOs in 2026, Turns CNY 60 Million Bet on Unitree Robotics into Over CNY 15 Billion Paper Gain",
      "src": "BigGo Finance",
      "tier": 4,
      "ts": "2026-12-06T06:05:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1anhNRjUzVlhzUTMzRFktTzB3cUNwUUExZ0x5Vkx6d1pGV1Nfc0hZNm9RSUJkSEJ4YzQ4MkxfVDVhVGRaNmlreTFIYjVYTHdEcnZhMkpXeVFCOHJ3ODBDZE1Gb01LR0dpNmNia0x1OUxjc19nVWc?oc=5",
-     "desc": "Lei Jun's Shunwei Capital Notches 11 IPOs in 2026, Turns CNY 60 Million Bet on Unitree Robotics into Over CNY 15 Billion Paper Gain  BigGo Finance"
-    },
-    {
-     "co": "UBTECH",
-     "ctx": "News",
-     "t": "The UBTech Walker S3 humanoid robot can work a maximum of 8 hours per shift.",
-     "src": "Vietnam.vn",
-     "tier": 4,
-     "ts": "2026-12-06T03:07:17+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEhseUtfNkVWMU5MMFRpLUFPRl9HSHpsS1YtYjlkOGIzNjVMSWd6QmtzU3JLUlBMMGVOekg1SEwyZUxDaUsya3JlUDA4LVV0X2ZidUxGdm9aNDJhS21uUV9VLVFRZi1wVHVEcl9wdUdTanlZWkptSktOckFDLUtGb1V6MTI0TW5XdmNaN0o0S3o5dw?oc=5",
-     "desc": "The UBTech Walker S3 humanoid robot can work a maximum of 8 hours per shift.  Vietnam.vn"
+     "summary": "순웨이 자본이 유니트리 투자로 150억 위안 이상의 장부상 이익을 기록함."
     },
     {
      "co": "Agility Robotics",
-     "ctx": "News",
-     "t": "Agility Robotics CEO Peggy Johnson to keynote CES 2027 as robotics takes center stage",
-     "src": "roboticsandautomationnews.com",
-     "date": "2026-12-06",
-     "url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
-     "tier": 4,
-     "ts": "2026-12-06T02:13:28+00:00",
-     "desc": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics, will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence. The invitation-only event, scheduled for January 7 in Las Vegas, will bring together policymakers, technology executives, entrepreneurs and media representatives. […]"
-    },
-    {
-     "co": "Agility Robotics",
-     "ctx": "News",
+     "ctx": "리포트",
      "t": "Agility Robotics (AGLT) Stock Analysis Report | Financials & Insights",
      "src": "Benzinga",
      "tier": 3,
      "ts": "2026-12-06T01:06:13+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tMExHeG53b2dVbmMwaTI1ZVNVZEhsSGVkZVE3VEhmYVlFMkpXZVMwV2RwZXU1MTh3N0ZMWS1ldV9ialRzbGQtVTZLdTVXcW1YSm5ZMA?oc=5",
-     "desc": "Agility Robotics (AGLT) Stock Analysis Report | Financials & Insights  Benzinga"
+     "summary": "어질리티 로보틱스의 재무 상태 및 주식 분석 보고서가 발표됨."
     }
    ]
   },
@@ -1289,144 +609,64 @@
    "items": [
     {
      "co": "ABB",
-     "ctx": "News",
+     "ctx": "기타",
      "t": "Guabirá vs ABB: match statistics and data",
      "src": "BetMines",
      "tier": 4,
      "ts": "2026-12-06T20:04:47+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SUE9TamxUSlFJaDU4dU1OUVlJRDRaUUxJT3JsX0ZSMGtIclc2MjRtaDhsTWs0NF9Dd3JMRzhWQmRWVVZxZ0NvT2d3akUyRUF6eXF3NGhRYTZPRnBfLVFSdXJ5YXZpYUhiRkFZU2xB?oc=5",
-     "desc": "Guabirá vs ABB: match statistics and data  BetMines"
+     "summary": "과비라와 ABB 축구 경기 통계 및 데이터를 제공함."
     },
     {
      "co": "Universal Robots",
-     "ctx": "News",
+     "ctx": "공시",
      "t": "Teradyne director Mercedes Johnson sells $40,313 in common stock",
      "src": "Investing.com",
      "tier": 3,
      "ts": "2026-12-06T19:42:54+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaURiZUEteHEwVjlDQ2hEWC1WQ3dqWEVUZnRkY0M2aVFYMzgzc0hxejhyRkFDcnNoUjNib3h0NGQ1aDFubTJHeEVXSTZ0X0hDWWg2ZjJvbkVoTHVLUzVrbmdsUDNXYUpvZGsxb255YkJyTkdrcHUxd3RodmhrTVB1c196NVRVYzdCemd6d2dvM1cxbi1GV0YtMzhNS3lSZmNlNmxpUmx2Z3NPYWxyMWhIUVN0TnpTaGJwRWFPZ3FkRVBGUWs4SEE?oc=5",
-     "desc": "Teradyne director Mercedes Johnson sells $40,313 in common stock  Investing.com"
+     "summary": "유니버설 로봇의 모회사 테라다인의 이사가 4만 313달러 규모의 자사주를 매도했음."
     },
     {
      "co": "ABB",
-     "ctx": "News",
+     "ctx": "리포트",
      "t": "What ABB Holders Got Right",
      "src": "Yahoo Finance",
      "tier": 3,
      "ts": "2026-12-06T11:08:30+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWlfYTluWVJKam5lRW5kaXNVWmpVSEpSYmRTVkNwQll6UnZDQ1ZianNHb2E1cURLTXNROVg2N0VWRV9OZHBvS3hXeEZHTnpQbFRoNUdyUk9XNlN4SW1SZjFUN0daR3Zsc2Y1dUVKdklHTWRnQzltaVJxc1p1MW5zUTZrdFk5SUE?oc=5",
-     "desc": "What ABB Holders Got Right  Yahoo Finance"
+     "summary": "ABB 주주들의 투자 판단 성과 분석 내용이 작성되었음."
     },
     {
      "co": "ABB",
-     "ctx": "News",
+     "ctx": "리포트",
      "t": "ABB Ltd Stock Warning Signs",
      "src": "GuruFocus",
      "tier": 3,
      "ts": "2026-12-06T05:16:00+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZZDdzeVgzMFdXVXVSZTVzRjBGUEpkZnFUZHdSUmJuNWJNSGFlOURDdjJYTzFTTzBJSHE2ZFhKLUpPN0dIVW5nbFZxeFROZzBmbkppRFI2ZlFLYktBbDdHNjkxU2pzbDdmWVB2ajZabFNuQQ?oc=5",
-     "desc": "ABB Ltd Stock Warning Signs  GuruFocus"
+     "summary": "ABB 주가 관련 위험 신호가 제시되었음."
     },
     {
      "co": "KUKA",
-     "ctx": "News",
+     "ctx": "파트너십",
      "t": "Kuka: The project for the advancement of the sport of judo begins to be implemented today!",
      "src": "Bota Sot",
      "tier": 4,
      "ts": "2026-12-06T04:58:27+00:00",
      "date": "2026-12-06",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSWJqVE9RamFIQVhZMEwwUkVwN3M2SmlibUt4OUJtdE10ZzRsbmdCSG1SWFJ6VFFwZExOVGJrR09LMUl3andHMFZYTGc3RU1xcXRHYXA5VV9RZTV2b1Rpdy15cmlrREE3UmNKT2NScUhRS1lKWkYyZGpxUURPUmd2V1FlZHl1NW95Z1g0Rll1MFFrbmZlMFRLVnBmM3BSYmFWS09mTUdEb19ralU5WmxETWtDVlEwNlN5RXhxUkZjM2RnYmc?oc=5",
-     "desc": "Kuka: The project for the advancement of the sport of judo begins to be implemented today!  Bota Sot"
-    }
-   ],
-   "pool": [
-    {
-     "co": "ABB",
-     "ctx": "News",
-     "t": "Guabirá vs ABB: match statistics and data",
-     "src": "BetMines",
-     "tier": 4,
-     "ts": "2026-12-06T20:04:47+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SUE9TamxUSlFJaDU4dU1OUVlJRDRaUUxJT3JsX0ZSMGtIclc2MjRtaDhsTWs0NF9Dd3JMRzhWQmRWVVZxZ0NvT2d3akUyRUF6eXF3NGhRYTZPRnBfLVFSdXJ5YXZpYUhiRkFZU2xB?oc=5",
-     "desc": "Guabirá vs ABB: match statistics and data  BetMines"
-    },
-    {
-     "co": "Universal Robots",
-     "ctx": "News",
-     "t": "Teradyne director Mercedes Johnson sells $40,313 in common stock",
-     "src": "Investing.com",
-     "tier": 3,
-     "ts": "2026-12-06T19:42:54+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaURiZUEteHEwVjlDQ2hEWC1WQ3dqWEVUZnRkY0M2aVFYMzgzc0hxejhyRkFDcnNoUjNib3h0NGQ1aDFubTJHeEVXSTZ0X0hDWWg2ZjJvbkVoTHVLUzVrbmdsUDNXYUpvZGsxb255YkJyTkdrcHUxd3RodmhrTVB1c196NVRVYzdCemd6d2dvM1cxbi1GV0YtMzhNS3lSZmNlNmxpUmx2Z3NPYWxyMWhIUVN0TnpTaGJwRWFPZ3FkRVBGUWs4SEE?oc=5",
-     "desc": "Teradyne director Mercedes Johnson sells $40,313 in common stock  Investing.com"
-    },
-    {
-     "co": "ABB",
-     "ctx": "News",
-     "t": "What ABB Holders Got Right",
-     "src": "Yahoo Finance",
-     "tier": 3,
-     "ts": "2026-12-06T11:08:30+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWlfYTluWVJKam5lRW5kaXNVWmpVSEpSYmRTVkNwQll6UnZDQ1ZianNHb2E1cURLTXNROVg2N0VWRV9OZHBvS3hXeEZHTnpQbFRoNUdyUk9XNlN4SW1SZjFUN0daR3Zsc2Y1dUVKdklHTWRnQzltaVJxc1p1MW5zUTZrdFk5SUE?oc=5",
-     "desc": "What ABB Holders Got Right  Yahoo Finance"
-    },
-    {
-     "co": "ABB",
-     "ctx": "News",
-     "t": "ABB improves water quality monitoring through automation",
-     "src": "Machinery Market",
-     "tier": 4,
-     "ts": "2026-12-06T11:03:56+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2x5bFg2S1V4N2Npbi1nR0hXc3liV3dCc3hMS0JXcjJNYkVFSnE2Z2xFc0F1M01BdUZrc0d3NC0tbVRWM3Y0em9tZm1QNmcyTGdfUGRDYURpR2p6REU5eWh3UW9pVTU1MXdNRjFUYi1nQW84YTZSRlBENVNzaUFkMHpwYWRSVXRPaF9CSlhLcWdRSlJtdHgtZ19RMGhaNkdRdXk4cw?oc=5",
-     "desc": "ABB improves water quality monitoring through automation  Machinery Market"
-    },
-    {
-     "co": "ABB",
-     "ctx": "News",
-     "t": "ABB Ltd Stock Warning Signs",
-     "src": "GuruFocus",
-     "tier": 3,
-     "ts": "2026-12-06T05:16:00+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZZDdzeVgzMFdXVXVSZTVzRjBGUEpkZnFUZHdSUmJuNWJNSGFlOURDdjJYTzFTTzBJSHE2ZFhKLUpPN0dIVW5nbFZxeFROZzBmbkppRFI2ZlFLYktBbDdHNjkxU2pzbDdmWVB2ajZabFNuQQ?oc=5",
-     "desc": "ABB Ltd Stock Warning Signs  GuruFocus"
-    },
-    {
-     "co": "KUKA",
-     "ctx": "News",
-     "t": "Kuka: The project for the advancement of the sport of judo begins to be implemented today!",
-     "src": "Bota Sot",
-     "tier": 4,
-     "ts": "2026-12-06T04:58:27+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSWJqVE9RamFIQVhZMEwwUkVwN3M2SmlibUt4OUJtdE10ZzRsbmdCSG1SWFJ6VFFwZExOVGJrR09LMUl3andHMFZYTGc3RU1xcXRHYXA5VV9RZTV2b1Rpdy15cmlrREE3UmNKT2NScUhRS1lKWkYyZGpxUURPUmd2V1FlZHl1NW95Z1g0Rll1MFFrbmZlMFRLVnBmM3BSYmFWS09mTUdEb19ralU5WmxETWtDVlEwNlN5RXhxUkZjM2RnYmc?oc=5",
-     "desc": "Kuka: The project for the advancement of the sport of judo begins to be implemented today!  Bota Sot"
-    },
-    {
-     "co": "ABB",
-     "ctx": "News",
-     "t": "Game Break Down | 12/5 at ABB",
-     "src": "Henderson Silver Knights",
-     "tier": 4,
-     "ts": "2026-12-06T03:26:59+00:00",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11dDFkcEs5STZadjNhaktWRTkyVXZMWFlMT0lIelo1UVh6bkhPTUdROXBSTGpCZ0xUVTdsRENiXzBFYkFuMllseGM5dXJ6YmZjWjBzdjBvMkJRRlhrM1hZWWVlS05YSy1GNDdTdnFaVU9KbUpKaUE?oc=5",
-     "desc": "Game Break Down | 12/5 at ABB  Henderson Silver Knights"
+     "summary": "쿠카 관련 유도 스포츠 발전 프로젝트가 오늘부터 본격 시행됨."
     }
    ]
   },
   {
    "cat": "로보틱스 밸류체인",
-   "items": [],
-   "pool": []
+   "items": []
   }
  ]
 }
