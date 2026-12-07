@@ -256,6 +256,9 @@ NON_BUSINESS_TITLE_PATTERNS_GLOBAL = [
     # CSR/기념행사/학생 경진대회
     re.compile(r"\bheritage month\b|\brotary\b|\bdonat(e|es|ed|ion)\b|\bjunior innovators\b"
                r"|\bscience fair\b", re.IGNORECASE),
+    # 학교 소식(2026-12-07 추가 — 동명 마을 학교 기사 "Stryker JV quiz bowl", "students of the month")
+    re.compile(r"\bquiz bowl\b|\bstudents? of the (month|week|year)\b|\bstudent council\b"
+               r"|\bhonor roll\b|\bfine arts class\b|\bspelling bee\b", re.IGNORECASE),
     # 시세·데이터 페이지(토큰화 주식, 환율 변환기, 파생/채권 시세표)
     re.compile(r"\btokeni[sz]ed\b|\bxstock\b|\brstock\b|\bmexc\b|\bconvert(er)?\b"
                r"|\bprice today\b|\bbond rates\b|\bbtic\b", re.IGNORECASE),
@@ -327,9 +330,15 @@ COMPANY_NEGATIVE_KEYWORDS = {
     # 인물(Tad/Susan Stryker), 학교, 미 육군 스트라이커 장갑차(General Dynamics)
     # + 캔자스 위치타 "Stryker Sports Complex" 차량 돌진 사고(2026-10-18~) — 지역 방송 기사가 연일 들어와
     #   의료기기 카테고리를 채웠다(사용자 지적, 2026-10-21). 경기장·지명·사고 키워드로 막는다.
+    # + 오하이오주 윌리엄스 카운티의 "Stryker" 마을(2026-12-06 사용자 지적) — 지역지 Bryan Times가
+    #   마을 학교 소식("Stryker JV quiz bowl ...", "Stryker names November students of the month")을
+    #   제목에 마을 이름만 붙여 내서 회사명 매칭에 걸렸다. 10/4 "Stryker student council"·"Stryker 3D
+    #   print"도 같은 유형. 매체명(src)도 검사 대상이라(match_company) 지역 매체명으로 막는다.
     "Stryker": ["tad stryker", "susan stryker", "mary anne stryker", "stryker berglund",
                 "stryker schools", "general dynamics", "dvha", "stryker brigade",
-                "sports complex", "stryker soccer", "soccer tournament", "wichita", "mcpherson", "sedgwick county"],
+                "sports complex", "stryker soccer", "soccer tournament", "wichita", "mcpherson", "sedgwick county",
+                "bryan times", "village reporter", "williams county", "stryker local school",
+                "stryker high school", "stryker elementary", "village of stryker", "stryker, ohio", "stryker, oh"],
     # 호주 통신사(ASX:ABB), 아제르바이잔 은행, 볼리비아 축구팀, 블록딜(ABB=accelerated bookbuild)
     "ABB": ["aussie broadband", "asx:abb", "abb bank", "davr bank", "real oruro",
             "bookrunner", "bookbuild", "han:abb"],
@@ -427,13 +436,16 @@ def match_company(title: str, summary: str, src: str = ""):
     """기사에 해당하는 (회사, 카테고리)를 고른다. 없으면 None.
     scrape_news_global_gsearch.py도 이 함수를 그대로 써서 두 수집 경로의 기준을 맞춘다."""
     haystack = f"{title} {summary}"
+    # 제외 키워드는 매체명까지 함께 본다(2026-12-07) — Google 뉴스 RSS는 desc에 매체명이 빠지는
+    # 경우가 있어, 동명 지역 매체(Stryker 마을 소식의 Bryan Times 등)를 확실히 거르기 위해.
+    negative_hay = f"{haystack} {src}"
     candidates = [
         (company, category)
         for company, category in GLOBAL_COMPANY_CATEGORY.items()
         if (_title_match_ok(company, title, src) if company in TITLE_MATCH_REQUIRED
             else company_mentioned(company, haystack))
         and context_ok(company, haystack)
-        and not has_negative_keyword(company, haystack)
+        and not has_negative_keyword(company, negative_hay)
     ]
     if not candidates:
         return None
