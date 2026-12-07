@@ -249,7 +249,7 @@ RANKING_TITLE_PATTERNS_GLOBAL = [
 # (제목 기준 — Google 뉴스 RSS는 desc가 사실상 제목+매체명이라 제목만 봐도 충분).
 NON_BUSINESS_TITLE_PATTERNS_GLOBAL = [
     # 부고
-    re.compile(r"\bobituary\b|\bdie[sd] at \d+|\bpassed away\b|\bfuneral\b", re.IGNORECASE),
+    re.compile(r"\bobituary\b|\bdie[sd] at \d+|\bpassed away\b|\bfuneral\b|\bin loving memory\b", re.IGNORECASE),
     # 스포츠(동명 학교/선수/경기장 — "Stryker Volleyball", "Dexcom Stadium" 등)
     re.compile(r"\b(volleyball|football|basketball|baseball|softball|rugby|varsity|stadium)\b"
                r"|\blive score\b|\bplayer stats\b|\bstat leader", re.IGNORECASE),
@@ -338,7 +338,9 @@ COMPANY_NEGATIVE_KEYWORDS = {
                 "stryker schools", "general dynamics", "dvha", "stryker brigade",
                 "sports complex", "stryker soccer", "soccer tournament", "wichita", "mcpherson", "sedgwick county",
                 "bryan times", "village reporter", "williams county", "stryker local school",
-                "stryker high school", "stryker elementary", "village of stryker", "stryker, ohio", "stryker, oh"],
+                "stryker high school", "stryker elementary", "village of stryker", "stryker, ohio", "stryker, oh",
+                # 장갑차(2026-09-30 "Bulgaria's Stryker package", "183 new Stryker vehicles"가 들어옴)
+                "stryker package", "stryker vehicle", "stryker armored", "armored vehicle", "u.s. army", "nato"],
     # 호주 통신사(ASX:ABB), 아제르바이잔 은행, 볼리비아 축구팀, 블록딜(ABB=accelerated bookbuild)
     "ABB": ["aussie broadband", "asx:abb", "abb bank", "davr bank", "real oruro",
             "bookrunner", "bookbuild", "han:abb"],
