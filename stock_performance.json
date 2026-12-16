@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:26:04Z",
+ "updated": "2026-12-16T09:38:58Z",
  "fx_to_krw": {
   "USD": 1370,
   "HKD": 175,
@@ -27,8 +27,8 @@
    "market": "CH",
    "country": "기타",
    "currency": "CHF",
-   "market_cap_krw_tril": 476.6,
-   "market_cap_krw_eok": 4765743.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -4.6,
@@ -583,8 +583,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 336.4,
-   "market_cap_krw_eok": 3363757.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.4,
     "d5": -7.2,
@@ -1140,22 +1140,21 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 243.5,
-   "market_cap_krw_eok": 2434926.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.4,
-    "d5": -2.6,
-    "m1": -3.3,
-    "m3": 0.3,
-    "m6": 13.8,
-    "y1": -2.3,
-    "ytd": -16.5
+    "d1": -0.2,
+    "d5": -3.9,
+    "m1": -4.7,
+    "m3": 1.5,
+    "m6": 14.3,
+    "y1": -5.4,
+    "ytd": -16.7
    },
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-12-02",
      "2025-12-03",
      "2025-12-04",
      "2025-12-05",
@@ -1414,10 +1413,10 @@
      "2026-12-09",
      "2026-12-10",
      "2026-12-11",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-15"
     ],
     "close": [
-     126.32,
      125.29,
      125.4,
      125.08,
@@ -1676,7 +1675,8 @@
      105.08,
      103.18,
      104.1,
-     103.67
+     103.67,
+     103.45
     ]
    },
    "foreign_ratio": null,
@@ -1696,8 +1696,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 213.9,
-   "market_cap_krw_eok": 2139043.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.7,
     "d5": -5.8,
@@ -2249,8 +2249,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 39.6,
-   "market_cap_krw_eok": 396138.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.1,
     "d5": -3.2,
@@ -2802,8 +2802,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 41.6,
-   "market_cap_krw_eok": 416097.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.3,
     "d5": -2.6,
@@ -3355,8 +3355,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 12.6,
-   "market_cap_krw_eok": 125514.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.7,
     "d5": -7.0,
@@ -3908,8 +3908,8 @@
    "market": "FR",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 16.8,
-   "market_cap_krw_eok": 167924.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.3,
     "d5": 1.0,
@@ -4461,8 +4461,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 13.8,
-   "market_cap_krw_eok": 137574.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -1.0,
@@ -5014,22 +5014,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 11.9,
-   "market_cap_krw_eok": 119481.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.3,
-    "d5": 0.3,
-    "m1": 6.0,
-    "m3": 13.2,
-    "m6": 53.0,
-    "y1": 39.6,
-    "ytd": 43.7
+    "d1": -0.2,
+    "d5": -0.4,
+    "m1": 2.9,
+    "m3": 16.3,
+    "m6": 49.5,
+    "y1": 41.6,
+    "ytd": 43.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -5288,10 +5287,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     1502.0,
      1497.0,
      1558.5,
      1566.0,
@@ -5550,7 +5549,8 @@
      2236.5,
      2190.5,
      2211.0,
-     2205.0
+     2205.0,
+     2201.0
     ]
    },
    "foreign_ratio": null,
@@ -5567,8 +5567,8 @@
    "market": "IT",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 5.8,
-   "market_cap_krw_eok": 57857.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.6,
     "d5": -3.1,
@@ -6120,8 +6120,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.7,
-   "market_cap_krw_eok": 17191.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.7,
     "d5": -5.6,
@@ -6673,22 +6673,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.2,
-   "market_cap_krw_eok": 12174.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.4,
-    "d5": -7.0,
-    "m1": 6.8,
-    "m3": -17.2,
-    "m6": -16.1,
-    "y1": 9.9,
-    "ytd": 6.5
+    "d1": -2.5,
+    "d5": -6.3,
+    "m1": 6.1,
+    "m3": -16.3,
+    "m6": -14.9,
+    "y1": 5.2,
+    "ytd": 3.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -6947,10 +6946,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     24450.0,
      24800.0,
      25150.0,
      25150.0,
@@ -7209,13 +7208,13 @@
      25900.0,
      25150.0,
      26150.0,
-     26050.0
+     26050.0,
+     25400.0
     ]
    },
-   "foreign_ratio": 25.5,
+   "foreign_ratio": 25.52,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -7474,10 +7473,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     15.75,
      15.88,
      15.98,
      16.01,
@@ -7736,7 +7735,8 @@
      25.73,
      25.53,
      25.5,
-     25.5
+     25.52,
+     25.52
     ]
    },
    "error": null
@@ -7751,22 +7751,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 1.3,
-   "market_cap_krw_eok": 13289.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.6,
-    "d5": 0.6,
-    "m1": -4.3,
-    "m3": -10.8,
-    "m6": -10.6,
-    "y1": -32.2,
-    "ytd": -25.9
+    "d1": -0.8,
+    "d5": -0.3,
+    "m1": -3.0,
+    "m3": -10.9,
+    "m6": -7.8,
+    "y1": -32.3,
+    "ytd": -26.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -8025,10 +8024,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     21.24,
      20.68,
      20.82,
      21.01,
@@ -8287,7 +8286,8 @@
      15.11,
      15.0,
      15.03,
-     14.94
+     14.94,
+     14.82
     ]
    },
    "foreign_ratio": null,
@@ -8304,8 +8304,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.7,
-   "market_cap_krw_eok": 6946.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.1,
     "d5": -16.6,
@@ -8857,22 +8857,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.8,
-   "market_cap_krw_eok": 7643.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.9,
-    "d5": -9.7,
-    "m1": -15.6,
-    "m3": 3.1,
-    "m6": -13.8,
-    "y1": -22.9,
-    "ytd": -30.3
+    "d1": -1.6,
+    "d5": -11.0,
+    "m1": -15.2,
+    "m3": 0.8,
+    "m6": -13.1,
+    "y1": -24.2,
+    "ytd": -31.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -9131,10 +9130,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     9160.0,
      9120.0,
      9410.0,
      9280.0,
@@ -9393,13 +9392,13 @@
      6760.0,
      6240.0,
      6450.0,
-     6330.0
+     6330.0,
+     6230.0
     ]
    },
    "foreign_ratio": 6.33,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -9658,10 +9657,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     6.5,
      6.49,
      6.55,
      6.53,
@@ -9920,6 +9919,7 @@
      6.39,
      6.34,
      6.33,
+     6.33,
      6.33
     ]
    },
@@ -9935,22 +9935,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1817.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.1,
-    "d5": -4.5,
-    "m1": 12.1,
-    "m3": -32.1,
-    "m6": -15.0,
-    "y1": -39.9,
-    "ytd": -44.5
+    "d1": -0.7,
+    "d5": -4.4,
+    "m1": 16.3,
+    "m3": -28.7,
+    "m6": -13.4,
+    "y1": -41.3,
+    "ytd": -44.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -10209,10 +10208,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     12790.0,
      12490.0,
      12920.0,
      12960.0,
@@ -10471,13 +10470,13 @@
      7210.0,
      6830.0,
      7120.0,
-     7040.0
+     7040.0,
+     6990.0
     ]
    },
-   "foreign_ratio": 4.17,
+   "foreign_ratio": 4.12,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -10736,10 +10735,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     7.82,
      7.63,
      7.77,
      7.77,
@@ -10998,7 +10997,8 @@
      3.97,
      3.9,
      4.17,
-     4.17
+     4.12,
+     4.12
     ]
    },
    "error": null
@@ -11013,8 +11013,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2432.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": 1.9,
@@ -11552,7 +11552,7 @@
      11310.0
     ]
    },
-   "foreign_ratio": 6.45,
+   "foreign_ratio": 6.43,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -12076,7 +12076,7 @@
      6.36,
      6.35,
      6.45,
-     6.45
+     6.43
     ]
    },
    "error": null
@@ -12091,8 +12091,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1607.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.5,
     "d5": 1.9,
@@ -12630,7 +12630,7 @@
      5400.0
     ]
    },
-   "foreign_ratio": 4.36,
+   "foreign_ratio": 4.34,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -13154,7 +13154,7 @@
      4.36,
      4.33,
      4.36,
-     4.36
+     4.34
     ]
    },
    "error": null
@@ -13169,22 +13169,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 621.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.3,
-    "d5": -3.8,
-    "m1": 0.7,
-    "m3": -32.0,
-    "m6": -36.6,
-    "y1": -60.1,
-    "ytd": -63.8
+    "d1": -0.9,
+    "d5": -4.7,
+    "m1": 3.6,
+    "m3": -33.0,
+    "m6": -36.3,
+    "y1": -59.9,
+    "ytd": -64.2
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -13443,10 +13442,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     12430.0,
      12520.0,
      12560.0,
      12510.0,
@@ -13705,13 +13704,13 @@
      4465.0,
      4305.0,
      4440.0,
-     4340.0
+     4340.0,
+     4300.0
     ]
    },
-   "foreign_ratio": 0.97,
+   "foreign_ratio": 0.96,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -13970,10 +13969,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     2.24,
      2.22,
      2.24,
      2.27,
@@ -14232,7 +14231,8 @@
      0.98,
      0.97,
      0.97,
-     0.97
+     0.96,
+     0.96
     ]
    },
    "error": null
@@ -14247,22 +14247,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 346.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.9,
-    "d5": -7.0,
-    "m1": 25.0,
-    "m3": -6.8,
-    "m6": -48.0,
-    "y1": -71.3,
-    "ytd": -75.2
+    "d1": -4.5,
+    "d5": -9.6,
+    "m1": 21.3,
+    "m3": -11.0,
+    "m6": -48.5,
+    "y1": -73.5,
+    "ytd": -76.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -14521,10 +14520,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     10750.0,
      10725.0,
      10975.0,
      10825.0,
@@ -14783,13 +14782,13 @@
      2455.0,
      2310.0,
      2375.0,
-     2330.0
+     2330.0,
+     2225.0
     ]
    },
    "foreign_ratio": 0.0,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -15048,10 +15047,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.92,
      1.96,
      2.24,
      2.18,
@@ -15310,6 +15309,7 @@
      0.0,
      0.0,
      0.0,
+     0.0,
      0.0
     ]
    },
@@ -15326,8 +15326,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 59.1,
-   "market_cap_krw_eok": 590883.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.7,
     "d5": -5.2,
@@ -15880,8 +15880,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 67.8,
-   "market_cap_krw_eok": 677973.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.5,
     "d5": -4.6,
@@ -16434,8 +16434,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 43.6,
-   "market_cap_krw_eok": 436411.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 4.9,
     "d5": -2.2,
@@ -16988,8 +16988,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 31.0,
-   "market_cap_krw_eok": 309891.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.8,
     "d5": -0.7,
@@ -17542,8 +17542,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 15.0,
-   "market_cap_krw_eok": 150424.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -11.7,
@@ -18096,8 +18096,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 15.7,
-   "market_cap_krw_eok": 157084.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": null,
     "d5": null,
@@ -18132,8 +18132,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 11.0,
-   "market_cap_krw_eok": 109941.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.1,
     "d5": -2.3,
@@ -18686,8 +18686,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 5.4,
-   "market_cap_krw_eok": 53590.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -11.2,
     "d5": -21.9,
@@ -19240,8 +19240,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 6.7,
-   "market_cap_krw_eok": 66686.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.5,
     "d5": -5.3,
@@ -19794,8 +19794,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.7,
-   "market_cap_krw_eok": 36736.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 5.3,
     "d5": 8.8,
@@ -20348,8 +20348,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.0,
-   "market_cap_krw_eok": 20338.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.2,
     "d5": -21.0,
@@ -20902,8 +20902,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 5.9,
-   "market_cap_krw_eok": 58810.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.4,
     "d5": -3.9,
@@ -21456,22 +21456,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 2.7,
-   "market_cap_krw_eok": 27086.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.5,
-    "d5": -0.2,
-    "m1": -4.9,
-    "m3": -7.5,
-    "m6": -3.8,
-    "y1": -35.7,
+    "d1": -0.1,
+    "d5": 0.9,
+    "m1": -3.7,
+    "m3": -7.6,
+    "m6": -1.6,
+    "y1": -33.5,
     "ytd": -28.2
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -21730,10 +21729,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     47.29,
      45.9,
      46.51,
      46.7,
@@ -21992,7 +21991,8 @@
      34.64,
      34.81,
      34.6,
-     34.08
+     34.08,
+     34.06
     ]
    },
    "foreign_ratio": null,
@@ -22010,8 +22010,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.1,
-   "market_cap_krw_eok": 30595.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.7,
     "d5": -5.2,
@@ -22564,8 +22564,8 @@
    "market": "GB",
    "country": "기타",
    "currency": "GBP",
-   "market_cap_krw_tril": 3.5,
-   "market_cap_krw_eok": 34785.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 3.5,
     "d5": 0.2,
@@ -23118,8 +23118,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.6,
-   "market_cap_krw_eok": 16024.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 6.1,
     "d5": 22.3,
@@ -23672,8 +23672,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.5,
-   "market_cap_krw_eok": 14946.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.6,
     "d5": -5.1,
@@ -24226,8 +24226,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.6,
-   "market_cap_krw_eok": 5573.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.8,
     "d5": -22.2,
@@ -24780,8 +24780,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.7,
-   "market_cap_krw_eok": 7070.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.3,
     "d5": -7.4,
@@ -25334,8 +25334,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2212.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.0,
     "d5": 7.1,
@@ -25873,7 +25873,7 @@
      8900.0
     ]
    },
-   "foreign_ratio": 3.39,
+   "foreign_ratio": 3.41,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -26397,7 +26397,7 @@
      3.32,
      3.29,
      3.39,
-     3.39
+     3.41
     ]
    },
    "error": null
@@ -26413,8 +26413,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1574.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.8,
     "d5": -13.6,
@@ -26967,22 +26967,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 3396.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 4.2,
-    "d5": 29.3,
-    "m1": 76.9,
-    "m3": 122.3,
-    "m6": 26.7,
-    "y1": -25.2,
-    "ytd": -34.9
+    "d1": -8.4,
+    "d5": 18.4,
+    "m1": 68.2,
+    "m3": 112.4,
+    "m6": 20.6,
+    "y1": -31.4,
+    "ytd": -40.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -27241,10 +27240,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     10700.0,
      10520.0,
      11400.0,
      11430.0,
@@ -27503,13 +27502,13 @@
      9160.0,
      10000.0,
      10240.0,
-     10670.0
+     10670.0,
+     9770.0
     ]
    },
-   "foreign_ratio": 7.23,
+   "foreign_ratio": 7.19,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -27768,10 +27767,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     10.05,
      9.96,
      10.15,
      10.11,
@@ -28030,7 +28029,8 @@
      7.57,
      7.49,
      7.23,
-     7.23
+     7.19,
+     7.19
     ]
    },
    "error": null
@@ -28046,22 +28046,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 291.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -5.6,
-    "d5": -6.7,
-    "m1": -7.1,
-    "m3": -28.0,
-    "m6": -55.4,
-    "y1": -77.3,
-    "ytd": -79.7
+    "d1": 3.9,
+    "d5": -3.4,
+    "m1": 2.2,
+    "m3": -25.3,
+    "m6": -51.1,
+    "y1": -77.1,
+    "ytd": -78.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -28320,10 +28319,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     9380.0,
      9210.0,
      9700.0,
      9820.0,
@@ -28582,13 +28581,13 @@
      2170.0,
      2245.0,
      2155.0,
-     2035.0
+     2035.0,
+     2115.0
     ]
    },
-   "foreign_ratio": 5.4,
+   "foreign_ratio": 5.37,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -28847,10 +28846,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.3,
      3.38,
      3.69,
      3.69,
@@ -29109,7 +29108,8 @@
      5.44,
      5.43,
      5.4,
-     5.4
+     5.37,
+     5.37
     ]
    },
    "error": null
@@ -29124,8 +29124,8 @@
    "market": "CH",
    "country": "기타",
    "currency": "CHF",
-   "market_cap_krw_tril": 27.7,
-   "market_cap_krw_eok": 277476.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.8,
     "d5": -0.3,
@@ -29677,8 +29677,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 13.6,
-   "market_cap_krw_eok": 135966.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.5,
     "d5": -9.2,
@@ -30230,8 +30230,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 12.7,
-   "market_cap_krw_eok": 126617.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.1,
     "d5": -2.8,
@@ -30783,8 +30783,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 4.9,
-   "market_cap_krw_eok": 48811.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.9,
     "d5": -7.6,
@@ -31336,22 +31336,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 3.3,
-   "market_cap_krw_eok": 32921.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.7,
-    "d5": 5.9,
-    "m1": 12.7,
-    "m3": 22.4,
+    "d1": -2.4,
+    "d5": 3.8,
+    "m1": 8.4,
+    "m3": 20.6,
     "m6": 29.0,
-    "y1": -11.1,
-    "ytd": -6.4
+    "y1": -13.2,
+    "ytd": -8.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -31610,10 +31609,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     19.7,
      19.2,
      19.46,
      19.68,
@@ -31872,7 +31871,8 @@
      19.05,
      19.28,
      19.5,
-     19.64
+     19.64,
+     19.17
     ]
    },
    "foreign_ratio": null,
@@ -31889,8 +31889,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.0,
-   "market_cap_krw_eok": 20088.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.1,
     "d5": -10.2,
@@ -32442,22 +32442,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 2.5,
-   "market_cap_krw_eok": 25101.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.2,
-    "d5": 10.4,
-    "m1": 4.6,
-    "m3": -8.8,
-    "m6": 19.3,
-    "y1": 20.8,
-    "ytd": 37.2
+    "d1": -2.8,
+    "d5": 7.4,
+    "m1": 5.1,
+    "m3": -6.1,
+    "m6": 13.9,
+    "y1": 16.1,
+    "ytd": 33.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -32716,10 +32715,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     60.45,
      60.9,
      62.2,
      61.5,
@@ -32978,7 +32977,8 @@
      76.85,
      81.55,
      84.6,
-     83.55
+     83.55,
+     81.25
     ]
    },
    "foreign_ratio": null,
@@ -32995,22 +32995,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.1,
-   "market_cap_krw_eok": 11059.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.2,
-    "d5": -3.1,
-    "m1": -5.1,
-    "m3": -9.6,
-    "m6": 17.0,
-    "y1": 30.9,
-    "ytd": 26.0
+    "d1": -0.9,
+    "d5": -4.0,
+    "m1": -6.2,
+    "m3": -10.0,
+    "m6": 13.8,
+    "y1": 11.7,
+    "ytd": 24.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -33269,10 +33268,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     5.09,
      5.21,
      5.11,
      5.12,
@@ -33531,7 +33530,8 @@
      6.9,
      6.9,
      6.915,
-     6.765
+     6.765,
+     6.705
     ]
    },
    "foreign_ratio": null,
@@ -33548,22 +33548,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 3923.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.8,
-    "d5": 1.2,
-    "m1": 17.1,
-    "m3": 22.3,
-    "m6": -1.2,
-    "y1": -0.9,
-    "ytd": -5.2
+    "d1": 0.7,
+    "d5": 5.0,
+    "m1": 15.9,
+    "m3": 22.1,
+    "m6": 1.6,
+    "y1": -2.8,
+    "ytd": -4.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -33822,10 +33821,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     48750.0,
      48750.0,
      50800.0,
      50600.0,
@@ -34084,13 +34083,13 @@
      44700.0,
      43950.0,
      44700.0,
-     45500.0
+     45500.0,
+     45800.0
     ]
    },
-   "foreign_ratio": 10.14,
+   "foreign_ratio": 9.97,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -34349,10 +34348,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     12.72,
      12.64,
      12.68,
      12.66,
@@ -34611,7 +34610,8 @@
      10.04,
      10.19,
      10.14,
-     10.14
+     9.97,
+     9.97
     ]
    },
    "error": null
@@ -34626,22 +34626,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2584.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.9,
-    "d5": -1.1,
-    "m1": 5.8,
-    "m3": -3.2,
-    "m6": -7.5,
-    "y1": -7.9,
-    "ytd": -11.5
+    "d1": -0.3,
+    "d5": -1.0,
+    "m1": 7.0,
+    "m3": -3.3,
+    "m6": -6.9,
+    "y1": -9.6,
+    "ytd": -11.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -34900,10 +34899,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     20100.0,
      20050.0,
      20050.0,
      19850.0,
@@ -35162,13 +35161,13 @@
      17390.0,
      17150.0,
      17560.0,
-     17400.0
+     17400.0,
+     17350.0
     ]
    },
-   "foreign_ratio": 21.3,
+   "foreign_ratio": 21.29,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -35427,10 +35426,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     26.02,
      26.05,
      25.96,
      25.87,
@@ -35689,7 +35688,8 @@
      21.29,
      21.29,
      21.3,
-     21.3
+     21.29,
+     21.29
     ]
    },
    "error": null
@@ -35704,22 +35704,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1177.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 4.1,
-    "d5": 13.9,
-    "m1": 3.5,
-    "m3": -41.2,
-    "m6": -55.6,
-    "y1": -65.8,
-    "ytd": -62.8
+    "d1": 7.8,
+    "d5": 23.0,
+    "m1": 25.6,
+    "m3": -37.3,
+    "m6": -52.5,
+    "y1": -64.6,
+    "ytd": -59.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -35978,10 +35977,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     12700.0,
      13490.0,
      17530.0,
      19480.0,
@@ -36240,13 +36239,13 @@
      9400.0,
      8710.0,
      10110.0,
-     10520.0
+     10520.0,
+     11340.0
     ]
    },
-   "foreign_ratio": 2.51,
+   "foreign_ratio": 2.66,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -36505,10 +36504,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     5.84,
      1.98,
      6.84,
      6.56,
@@ -36767,7 +36766,8 @@
      2.64,
      2.28,
      2.51,
-     2.51
+     2.66,
+     2.66
     ]
    },
    "error": null
@@ -36782,22 +36782,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1190.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.1,
-    "d5": -1.4,
-    "m1": 8.4,
-    "m3": -19.5,
-    "m6": -36.6,
-    "y1": -44.0,
-    "ytd": -47.3
+    "d1": -2.0,
+    "d5": -1.5,
+    "m1": 5.0,
+    "m3": -21.1,
+    "m6": -37.0,
+    "y1": -45.1,
+    "ytd": -48.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -37056,10 +37055,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     16150.0,
      15990.0,
      16180.0,
      16060.0,
@@ -37318,13 +37317,13 @@
      9050.0,
      8700.0,
      8880.0,
-     8870.0
+     8870.0,
+     8690.0
     ]
    },
-   "foreign_ratio": 13.14,
+   "foreign_ratio": 13.04,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -37583,10 +37582,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     14.24,
      14.1,
      14.16,
      14.18,
@@ -37845,7 +37844,8 @@
      13.15,
      13.13,
      13.14,
-     13.14
+     13.04,
+     13.04
     ]
    },
    "error": null
@@ -37860,22 +37860,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 623.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -3.9,
-    "d5": -6.9,
-    "m1": -0.6,
-    "m3": -13.3,
-    "m6": -21.1,
-    "y1": -23.5,
-    "ytd": -41.4
+    "d1": 2.0,
+    "d5": -1.6,
+    "m1": 11.7,
+    "m3": -11.6,
+    "m6": -18.0,
+    "y1": -26.0,
+    "ytd": -40.2
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -38134,10 +38133,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     4275.0,
      4160.0,
      4210.0,
      4190.0,
@@ -38396,13 +38395,13 @@
      4175.0,
      4040.0,
      4145.0,
-     3985.0
+     3985.0,
+     4065.0
     ]
    },
    "foreign_ratio": 0.0,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -38661,10 +38660,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     8.44,
      8.45,
      8.55,
      8.59,
@@ -38923,6 +38922,7 @@
      0.0,
      0.0,
      0.0,
+     0.0,
      0.0
     ]
    },
@@ -38938,8 +38938,8 @@
    "market": "CH",
    "country": "기타",
    "currency": "CHF",
-   "market_cap_krw_tril": 69.4,
-   "market_cap_krw_eok": 693802.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.0,
     "d5": -0.3,
@@ -39491,22 +39491,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 2.6,
-   "market_cap_krw_eok": 25922.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.7,
-    "d5": -1.6,
-    "m1": -3.5,
-    "m3": -32.4,
-    "m6": -15.9,
-    "y1": -41.7,
-    "ytd": -42.5
+    "d1": -2.4,
+    "d5": -2.8,
+    "m1": -5.6,
+    "m3": -33.5,
+    "m6": -15.0,
+    "y1": -46.6,
+    "ytd": -43.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -39765,10 +39764,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     418000.0,
      407500.0,
      420000.0,
      442500.0,
@@ -40027,13 +40026,13 @@
      252000.0,
      240000.0,
      256500.0,
-     249500.0
+     249500.0,
+     243500.0
     ]
    },
-   "foreign_ratio": 18.05,
+   "foreign_ratio": 18.0,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -40292,10 +40291,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     19.63,
      19.61,
      19.78,
      19.84,
@@ -40554,7 +40553,8 @@
      17.85,
      17.93,
      18.05,
-     18.05
+     18.0,
+     18.0
     ]
    },
    "error": null
@@ -40569,8 +40569,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.8,
-   "market_cap_krw_eok": 28130.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 3.3,
     "d5": -2.1,
@@ -41122,8 +41122,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 2.6,
-   "market_cap_krw_eok": 25529.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.5,
     "d5": 3.5,
@@ -41661,7 +41661,7 @@
      209000.0
     ]
    },
-   "foreign_ratio": 59.46,
+   "foreign_ratio": 59.37,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -42185,7 +42185,7 @@
      59.37,
      59.46,
      59.46,
-     59.46
+     59.37
     ]
    },
    "error": null
@@ -42200,8 +42200,8 @@
    "market": "IT",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 2.1,
-   "market_cap_krw_eok": 21457.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.5,
     "d5": 1.6,
@@ -42753,8 +42753,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.7,
-   "market_cap_krw_eok": 16961.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.3,
     "d5": 14.0,
@@ -43292,7 +43292,7 @@
      26000.0
     ]
    },
-   "foreign_ratio": 67.25,
+   "foreign_ratio": 67.15,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -43816,7 +43816,7 @@
      67.8,
      67.7,
      67.25,
-     67.25
+     67.15
     ]
    },
    "error": null
@@ -43832,22 +43832,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.3,
-   "market_cap_krw_eok": 12710.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.3,
-    "d5": -3.7,
-    "m1": 9.2,
-    "m3": -17.8,
-    "m6": -48.8,
-    "y1": -18.1,
-    "ytd": -31.1
+    "d1": -1.4,
+    "d5": -5.3,
+    "m1": 5.7,
+    "m3": -21.9,
+    "m6": -50.8,
+    "y1": -21.5,
+    "ytd": -32.1
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -44106,10 +44105,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     24901.51,
      25868.56,
      26013.62,
      25965.27,
@@ -44368,13 +44367,13 @@
      21500.0,
      20350.0,
      21300.0,
-     20800.0
+     20800.0,
+     20500.0
     ]
    },
-   "foreign_ratio": 20.9,
+   "foreign_ratio": 20.71,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -44633,10 +44632,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.11,
      3.37,
      3.14,
      3.04,
@@ -44895,7 +44894,8 @@
      20.95,
      20.87,
      20.9,
-     20.9
+     20.71,
+     20.71
     ]
    },
    "error": null
@@ -44910,10 +44910,10 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 1.0,
-   "market_cap_krw_eok": 9594.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.0,
+    "d1": -0.0,
     "d5": -2.8,
     "m1": -8.3,
     "m3": -18.3,
@@ -45463,22 +45463,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.3,
-   "market_cap_krw_eok": 12845.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.1,
-    "d5": 7.6,
-    "m1": 23.2,
-    "m3": 42.5,
+    "d1": -4.2,
+    "d5": 3.2,
+    "m1": 9.7,
+    "m3": 37.8,
     "m6": 53.3,
-    "y1": 71.1,
-    "ytd": 66.3
+    "y1": 64.0,
+    "ytd": 59.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -45737,10 +45736,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     17900.0,
      17850.0,
      18240.0,
      18020.0,
@@ -45999,13 +45998,13 @@
      26900.0,
      26100.0,
      28100.0,
-     28400.0
+     28400.0,
+     27200.0
     ]
    },
-   "foreign_ratio": 10.38,
+   "foreign_ratio": 10.06,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -46264,10 +46263,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     14.51,
      14.5,
      14.57,
      14.61,
@@ -46526,7 +46525,8 @@
      10.29,
      9.97,
      10.38,
-     10.38
+     10.06,
+     10.06
     ]
    },
    "error": null
@@ -46541,8 +46541,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.7,
-   "market_cap_krw_eok": 6746.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.1,
     "d5": 6.7,
@@ -47094,8 +47094,8 @@
    "market": "IL",
    "country": "기타",
    "currency": "ILS",
-   "market_cap_krw_tril": 0.5,
-   "market_cap_krw_eok": 5307.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.5,
     "d5": -1.3,
@@ -47647,22 +47647,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.6,
-   "market_cap_krw_eok": 5765.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.2,
-    "d5": 6.6,
-    "m1": 11.7,
-    "m3": 14.2,
-    "m6": -7.8,
-    "y1": -33.1,
-    "ytd": -35.5
+    "d1": -3.9,
+    "d5": 0.5,
+    "m1": 7.8,
+    "m3": 10.2,
+    "m6": -10.4,
+    "y1": -36.8,
+    "ytd": -38.0
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -47921,10 +47920,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     123400.0,
      120400.0,
      121800.0,
      121800.0,
@@ -48183,13 +48182,13 @@
      77400.0,
      75700.0,
      80800.0,
-     79000.0
+     79000.0,
+     75900.0
     ]
    },
-   "foreign_ratio": 13.58,
+   "foreign_ratio": 13.66,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -48448,10 +48447,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     10.11,
      9.94,
      10.09,
      10.13,
@@ -48710,7 +48709,8 @@
      13.45,
      13.45,
      13.58,
-     13.58
+     13.66,
+     13.66
     ]
    },
    "error": null
@@ -48725,8 +48725,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 3547.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.4,
     "d5": 5.9,
@@ -49264,7 +49264,7 @@
      4025.0
     ]
    },
-   "foreign_ratio": 3.97,
+   "foreign_ratio": 4.09,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -49788,7 +49788,7 @@
      4.45,
      4.13,
      3.97,
-     3.97
+     4.09
     ]
    },
    "error": null
@@ -49804,22 +49804,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1715.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -3.8,
-    "d5": -4.5,
-    "m1": -0.6,
-    "m3": -43.3,
-    "m6": -57.6,
-    "y1": -46.1,
-    "ytd": -54.6
+    "d1": -5.2,
+    "d5": -8.9,
+    "m1": -7.5,
+    "m3": -46.0,
+    "m6": -59.9,
+    "y1": -53.3,
+    "ytd": -57.0
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -50078,10 +50077,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     35050.0,
      31100.0,
      28850.0,
      28900.0,
@@ -50340,13 +50339,13 @@
      12500.0,
      12000.0,
      12500.0,
-     12030.0
+     12030.0,
+     11400.0
     ]
    },
-   "foreign_ratio": 9.67,
+   "foreign_ratio": 9.41,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -50605,10 +50604,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     2.24,
      5.53,
      5.13,
      5.01,
@@ -50867,7 +50866,8 @@
      9.5,
      9.45,
      9.67,
-     9.67
+     9.41,
+     9.41
     ]
    },
    "error": null
@@ -50882,8 +50882,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 775.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 12.7,
     "d5": -18.6,
@@ -51418,7 +51418,7 @@
      0.83,
      0.793,
      0.679,
-     0.7654
+     0.765
     ]
    },
    "foreign_ratio": null,
@@ -51435,22 +51435,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1817.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.3,
-    "d5": -1.0,
-    "m1": -1.2,
+    "d1": 0.0,
+    "d5": -0.3,
+    "m1": 0.6,
     "m3": -7.6,
-    "m6": -40.3,
-    "y1": -60.7,
+    "m6": -38.3,
+    "y1": -63.2,
     "ytd": -65.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -51709,10 +51708,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     13020.0,
      12660.0,
      12810.0,
      12750.0,
@@ -51971,13 +51970,13 @@
      4810.0,
      4810.0,
      4815.0,
+     4830.0,
      4830.0
     ]
    },
    "foreign_ratio": 0.74,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -52236,10 +52235,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.47,
      1.6,
      1.6,
      1.64,
@@ -52498,6 +52497,7 @@
      0.74,
      0.74,
      0.74,
+     0.74,
      0.74
     ]
    },
@@ -52513,22 +52513,21 @@
    "market": "HK",
    "country": "기타",
    "currency": "HKD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1337.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 2.5,
-    "d5": -3.5,
-    "m1": -6.6,
-    "m3": -17.6,
-    "m6": -35.9,
-    "y1": -62.4,
-    "ytd": -61.9
+    "d1": 1.5,
+    "d5": -1.5,
+    "m1": -3.2,
+    "m3": -15.1,
+    "m6": -34.1,
+    "y1": -61.8,
+    "ytd": -61.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -52787,10 +52786,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     4.15,
      4.13,
      4.09,
      4.16,
@@ -53049,7 +53048,8 @@
      1.74,
      1.715,
      1.595,
-     1.635
+     1.635,
+     1.66
     ]
    },
    "foreign_ratio": null,
@@ -53066,22 +53066,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1452.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.0,
-    "d5": 12.3,
-    "m1": 34.5,
-    "m3": 20.9,
-    "m6": 5.0,
-    "y1": -4.1,
+    "d1": 0.0,
+    "d5": 4.2,
+    "m1": 35.5,
+    "m3": 20.7,
+    "m6": 7.6,
+    "y1": -7.1,
     "ytd": -13.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -53340,10 +53339,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     8170.0,
      8230.0,
      8390.0,
      8320.0,
@@ -53602,13 +53601,13 @@
      6920.0,
      6730.0,
      7010.0,
+     6940.0,
      6940.0
     ]
    },
    "foreign_ratio": 2.06,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -53867,10 +53866,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.19,
      1.22,
      1.35,
      1.37,
@@ -54129,6 +54128,7 @@
      2.02,
      1.95,
      2.06,
+     2.06,
      2.06
     ]
    },
@@ -54145,8 +54145,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1084.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.4,
     "d5": -0.9,
@@ -54684,7 +54684,7 @@
      5250.0
     ]
    },
-   "foreign_ratio": 3.3,
+   "foreign_ratio": 3.31,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -55208,7 +55208,7 @@
      3.26,
      3.28,
      3.3,
-     3.3
+     3.31
     ]
    },
    "error": null
@@ -55223,8 +55223,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1158.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.4,
     "d5": -9.6,
@@ -55777,22 +55777,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 827.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.3,
-    "d5": -6.7,
-    "m1": -0.3,
-    "m3": -21.8,
-    "m6": -16.2,
-    "y1": -47.0,
-    "ytd": -52.7
+    "d1": -1.5,
+    "d5": -5.7,
+    "m1": -0.6,
+    "m3": -22.1,
+    "m6": -20.7,
+    "y1": -48.3,
+    "ytd": -53.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -56051,10 +56050,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     1349.0,
      1389.0,
      1440.0,
      1567.0,
@@ -56313,13 +56312,13 @@
      1800.0,
      1730.0,
      1757.0,
-     1735.0
+     1735.0,
+     1709.0
     ]
    },
-   "foreign_ratio": 2.31,
+   "foreign_ratio": 2.43,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -56578,10 +56577,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.9,
      3.91,
      3.93,
      4.36,
@@ -56840,7 +56839,8 @@
      2.34,
      2.3,
      2.31,
-     2.31
+     2.43,
+     2.43
     ]
    },
    "error": null
@@ -56855,18 +56855,18 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 436.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -3.2,
-    "d5": 0.0,
-    "m1": -7.7,
-    "m3": -58.4,
-    "m6": -82.2,
+    "d1": -1.5,
+    "d5": -4.9,
+    "m1": -2.1,
+    "m3": -58.2,
+    "m6": -80.7,
     "y1": null,
-    "ytd": -78.5
+    "ytd": -78.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -57045,7 +57045,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      18450.0,
@@ -57223,10 +57224,11 @@
      4210.0,
      3810.0,
      4100.0,
-     3970.0
+     3970.0,
+     3910.0
     ]
    },
-   "foreign_ratio": 5.8,
+   "foreign_ratio": 5.87,
    "foreign_ratio_history": {
     "dates": [
      "2026-03-31",
@@ -57404,7 +57406,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
      1.15,
@@ -57582,7 +57585,8 @@
      5.76,
      5.58,
      5.8,
-     5.8
+     5.87,
+     5.87
     ]
    },
    "error": null
@@ -57597,22 +57601,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 605.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.7,
-    "d5": 0.0,
-    "m1": -12.8,
-    "m3": -26.5,
-    "m6": -31.0,
-    "y1": -30.8,
-    "ytd": -30.8
+    "d1": 6.7,
+    "d5": 7.0,
+    "m1": -3.8,
+    "m3": -21.4,
+    "m6": -25.2,
+    "y1": -26.2,
+    "ytd": -26.2
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -57871,10 +57874,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     5090.0,
      5090.0,
      5090.0,
      5090.0,
@@ -58133,13 +58136,13 @@
      3445.0,
      3385.0,
      3460.0,
-     3520.0
+     3520.0,
+     3755.0
     ]
    },
-   "foreign_ratio": 1.32,
+   "foreign_ratio": 1.33,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -58398,10 +58401,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.02,
      1.02,
      1.02,
      1.02,
@@ -58660,7 +58663,8 @@
      1.31,
      1.32,
      1.32,
-     1.32
+     1.33,
+     1.33
     ]
    },
    "error": null
@@ -58675,8 +58679,8 @@
    "market": "FR",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 378.7,
-   "market_cap_krw_eok": 3787448.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.5,
     "d5": -0.8,
@@ -59228,8 +59232,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 52.5,
-   "market_cap_krw_eok": 525382.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.5,
     "d5": -8.1,
@@ -59781,8 +59785,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 34.5,
-   "market_cap_krw_eok": 344663.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -5.1,
     "d5": -9.5,
@@ -60334,22 +60338,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 11.3,
-   "market_cap_krw_eok": 113250.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.2,
-    "d5": 3.6,
-    "m1": 26.0,
-    "m3": -19.8,
-    "m6": -25.3,
-    "y1": 17.9,
-    "ytd": 29.8
+    "d1": -1.8,
+    "d5": 2.8,
+    "m1": 28.6,
+    "m3": -19.4,
+    "m6": -23.7,
+    "y1": 3.8,
+    "ytd": 27.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -60608,10 +60611,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     247500.0,
      250500.0,
      250000.0,
      266000.0,
@@ -60870,13 +60873,13 @@
      302500.0,
      293500.0,
      303000.0,
-     302500.0
+     302500.0,
+     297000.0
     ]
    },
-   "foreign_ratio": 38.5,
+   "foreign_ratio": 38.34,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -61135,10 +61138,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     27.0,
      27.14,
      27.24,
      27.64,
@@ -61397,7 +61400,8 @@
      38.54,
      38.49,
      38.5,
-     38.5
+     38.34,
+     38.34
     ]
    },
    "error": null
@@ -61412,22 +61416,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 8.3,
-   "market_cap_krw_eok": 82825.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.3,
-    "d5": 0.3,
-    "m1": 9.3,
-    "m3": 1.1,
-    "m6": 27.3,
-    "y1": 18.9,
-    "ytd": 11.6
+    "d1": -1.9,
+    "d5": -3.5,
+    "m1": 6.8,
+    "m3": 0.4,
+    "m6": 29.2,
+    "y1": 9.6,
+    "ytd": 9.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -61686,10 +61689,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     130900.0,
      126400.0,
      127500.0,
      125100.0,
@@ -61948,13 +61951,13 @@
      145000.0,
      142400.0,
      144900.0,
-     141600.0
+     141600.0,
+     138900.0
     ]
    },
-   "foreign_ratio": 26.12,
+   "foreign_ratio": 26.07,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -62213,10 +62216,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     23.14,
      23.23,
      23.19,
      23.07,
@@ -62475,7 +62478,8 @@
      26.16,
      26.16,
      26.12,
-     26.12
+     26.07,
+     26.07
     ]
    },
    "error": null
@@ -62490,8 +62494,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 8.8,
-   "market_cap_krw_eok": 88122.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.8,
     "d5": -11.7,
@@ -63043,22 +63047,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 3.8,
-   "market_cap_krw_eok": 37963.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.0,
-    "d5": 2.6,
-    "m1": 7.6,
-    "m3": -12.6,
-    "m6": -0.2,
-    "y1": -5.9,
-    "ytd": -6.1
+    "d1": -3.0,
+    "d5": -2.2,
+    "m1": 2.1,
+    "m3": -15.6,
+    "m6": -0.8,
+    "y1": -10.2,
+    "ytd": -8.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -63317,10 +63320,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     289000.0,
      282500.0,
      285500.0,
      279500.0,
@@ -63579,13 +63582,13 @@
      251000.0,
      251500.0,
      256000.0,
-     253500.0
+     253500.0,
+     246000.0
     ]
    },
-   "foreign_ratio": 32.4,
+   "foreign_ratio": 32.39,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -63844,10 +63847,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     27.0,
      26.84,
      26.81,
      26.29,
@@ -64106,7 +64109,8 @@
      32.32,
      32.4,
      32.4,
-     32.4
+     32.39,
+     32.39
     ]
    },
    "error": null
@@ -64121,22 +64125,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 3.3,
-   "market_cap_krw_eok": 33283.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.5,
-    "d5": 10.6,
-    "m1": 31.3,
-    "m3": 0.0,
-    "m6": 67.7,
-    "y1": 118.6,
-    "ytd": 115.6
+    "d1": -2.0,
+    "d5": 3.1,
+    "m1": 25.0,
+    "m3": -1.5,
+    "m6": 65.5,
+    "y1": 108.1,
+    "ytd": 111.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -64395,10 +64398,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     66700.0,
      65300.0,
      65800.0,
      65800.0,
@@ -64657,13 +64660,13 @@
      140100.0,
      136300.0,
      140300.0,
-     141000.0
+     141000.0,
+     138200.0
     ]
    },
-   "foreign_ratio": 41.06,
+   "foreign_ratio": 40.88,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -64922,10 +64925,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     36.67,
      36.84,
      36.93,
      36.53,
@@ -65184,7 +65187,8 @@
      41.07,
      41.05,
      41.06,
-     41.06
+     40.88,
+     40.88
     ]
    },
    "error": null
@@ -65199,22 +65203,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 4.0,
-   "market_cap_krw_eok": 40290.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.7,
-    "d5": 11.1,
-    "m1": 24.6,
-    "m3": 34.0,
-    "m6": 108.5,
-    "y1": 92.7,
-    "ytd": 99.4
+    "d1": -1.8,
+    "d5": 5.0,
+    "m1": 19.1,
+    "m3": 30.8,
+    "m6": 110.1,
+    "y1": 80.6,
+    "ytd": 95.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -65473,10 +65476,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     165600.0,
      161200.0,
      163100.0,
      161500.0,
@@ -65735,13 +65738,13 @@
      342500.0,
      339500.0,
      349000.0,
-     355000.0
+     355000.0,
+     348500.0
     ]
    },
-   "foreign_ratio": 33.34,
+   "foreign_ratio": 33.04,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -66000,10 +66003,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     33.18,
      33.23,
      33.27,
      33.36,
@@ -66262,7 +66265,8 @@
      33.44,
      33.39,
      33.34,
-     33.34
+     33.04,
+     33.04
     ]
    },
    "error": null
@@ -66277,22 +66281,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 4116.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.7,
-    "d5": -0.2,
-    "m1": 16.6,
-    "m3": 1.1,
-    "m6": -2.8,
-    "y1": -23.7,
-    "ytd": -33.2
+    "d1": 2.1,
+    "d5": 2.6,
+    "m1": 22.5,
+    "m3": 5.1,
+    "m6": 2.1,
+    "y1": -24.5,
+    "ytd": -31.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -66551,10 +66554,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     19970.0,
      19450.0,
      20050.0,
      19810.0,
@@ -66813,13 +66816,13 @@
      12080.0,
      12130.0,
      12530.0,
-     12320.0
+     12320.0,
+     12580.0
     ]
    },
-   "foreign_ratio": 8.74,
+   "foreign_ratio": 8.81,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -67078,10 +67081,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     13.02,
      13.02,
      13.15,
      13.05,
@@ -67340,7 +67343,8 @@
      8.61,
      8.72,
      8.74,
-     8.74
+     8.81,
+     8.81
     ]
    },
    "error": null
@@ -67355,22 +67359,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2579.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 2.2,
-    "d5": 3.6,
-    "m1": -29.2,
-    "m3": -35.2,
-    "m6": -26.8,
-    "y1": -26.5,
-    "ytd": -31.1
+    "d1": -2.1,
+    "d5": 5.6,
+    "m1": -13.0,
+    "m3": -35.0,
+    "m6": -27.2,
+    "y1": -27.8,
+    "ytd": -32.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -67629,10 +67632,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     800.0,
      787.0,
      795.0,
      793.0,
@@ -67891,7 +67894,8 @@
      485.0,
      487.0,
      510.0,
-     521.0
+     521.0,
+     510.0
     ]
    },
    "foreign_ratio": null,
@@ -67908,8 +67912,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 3467.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": 44.0,
@@ -68461,22 +68465,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2186.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.9,
-    "d5": -0.9,
-    "m1": 4.3,
-    "m3": -17.9,
-    "m6": -25.8,
-    "y1": -7.2,
-    "ytd": -19.9
+    "d1": -1.8,
+    "d5": -3.5,
+    "m1": 5.4,
+    "m3": -17.2,
+    "m6": -22.6,
+    "y1": -14.3,
+    "ytd": -21.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -68735,10 +68738,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     9760.0,
      9290.0,
      9350.0,
      9260.0,
@@ -68997,13 +69000,13 @@
      8910.0,
      8610.0,
      8840.0,
-     8760.0
+     8760.0,
+     8600.0
     ]
    },
-   "foreign_ratio": 9.25,
+   "foreign_ratio": 9.26,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -69262,10 +69265,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     11.09,
      11.09,
      10.98,
      11.2,
@@ -69524,7 +69527,8 @@
      9.2,
      9.19,
      9.25,
-     9.25
+     9.26,
+     9.26
     ]
    },
    "error": null
@@ -69539,22 +69543,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2913.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.6,
-    "d5": 4.5,
-    "m1": 29.2,
-    "m3": 11.8,
-    "m6": 28.3,
-    "y1": 29.3,
-    "ytd": 12.8
+    "d1": -4.0,
+    "d5": 1.9,
+    "m1": 25.1,
+    "m3": 7.9,
+    "m6": 28.9,
+    "y1": 21.1,
+    "ytd": 8.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -69813,10 +69816,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     14840.0,
      14310.0,
      14250.0,
      14390.0,
@@ -70075,13 +70078,13 @@
      17010.0,
      17690.0,
      18050.0,
-     17770.0
+     17770.0,
+     17060.0
     ]
    },
-   "foreign_ratio": 4.83,
+   "foreign_ratio": 4.33,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -70340,10 +70343,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     0.35,
      0.34,
      0.34,
      0.37,
@@ -70602,7 +70605,8 @@
      4.52,
      4.26,
      4.83,
-     4.83
+     4.33,
+     4.33
     ]
    },
    "error": null
@@ -70617,22 +70621,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2002.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.1,
-    "d5": 0.7,
-    "m1": 8.5,
-    "m3": -6.9,
-    "m6": 5.3,
-    "y1": -11.6,
-    "ytd": -20.3
+    "d1": -2.5,
+    "d5": -2.2,
+    "m1": 5.8,
+    "m3": -10.4,
+    "m6": 2.0,
+    "y1": -15.6,
+    "ytd": -22.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -70891,10 +70894,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     13390.0,
      13030.0,
      13100.0,
      13140.0,
@@ -71153,13 +71156,13 @@
      11080.0,
      11200.0,
      11320.0,
-     11080.0
+     11080.0,
+     10800.0
     ]
    },
-   "foreign_ratio": 3.39,
+   "foreign_ratio": 3.36,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -71418,10 +71421,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.45,
      1.41,
      1.43,
      1.44,
@@ -71680,7 +71683,8 @@
      3.46,
      3.34,
      3.39,
-     3.39
+     3.36,
+     3.36
     ]
    },
    "error": null
@@ -71695,22 +71699,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1506.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.3,
-    "d5": 0.3,
-    "m1": 0.0,
-    "m3": 0.4,
-    "m6": -9.1,
-    "y1": -38.9,
-    "ytd": -39.7
+    "d1": -1.2,
+    "d5": -0.2,
+    "m1": 6.2,
+    "m3": 0.8,
+    "m6": -10.6,
+    "y1": -42.0,
+    "ytd": -40.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -71969,10 +71972,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     14570.0,
      13940.0,
      14230.0,
      14630.0,
@@ -72231,13 +72234,13 @@
      8940.0,
      8920.0,
      9000.0,
-     9030.0
+     9030.0,
+     8920.0
     ]
    },
-   "foreign_ratio": 5.27,
+   "foreign_ratio": 5.25,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -72496,10 +72499,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     8.73,
      8.58,
      8.61,
      8.55,
@@ -72758,7 +72761,8 @@
      5.35,
      5.25,
      5.27,
-     5.27
+     5.25,
+     5.25
     ]
    },
    "error": null
@@ -72773,8 +72777,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1089.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.8,
     "d5": -1.6,
@@ -73851,22 +73855,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 502.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.3,
-    "d5": -0.4,
-    "m1": -5.4,
-    "m3": -32.6,
-    "m6": -43.7,
-    "y1": -66.2,
-    "ytd": -67.6
+    "d1": -0.6,
+    "d5": -1.6,
+    "m1": 4.4,
+    "m3": -32.4,
+    "m6": -43.4,
+    "y1": -66.1,
+    "ytd": -67.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -74125,10 +74128,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     4515.0,
      4535.0,
      4555.0,
      4575.0,
@@ -74387,13 +74390,13 @@
      1764.0,
      1716.0,
      1725.0,
-     1731.0
+     1731.0,
+     1720.0
     ]
    },
-   "foreign_ratio": 5.81,
+   "foreign_ratio": 5.79,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -74652,10 +74655,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.25,
      3.26,
      3.43,
      4.11,
@@ -74914,7 +74917,8 @@
      5.86,
      5.82,
      5.81,
-     5.81
+     5.79,
+     5.79
     ]
    },
    "error": null
@@ -74931,8 +74935,8 @@
    "market": "DE",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 75.2,
-   "market_cap_krw_eok": 751887.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.2,
     "d5": -2.0,
@@ -75484,22 +75488,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 36.7,
-   "market_cap_krw_eok": 366820.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.1,
-    "d5": -2.4,
-    "m1": 1.2,
-    "m3": 6.0,
-    "m6": 13.2,
-    "y1": 4.6,
-    "ytd": 3.4
+    "d1": -1.4,
+    "d5": -4.5,
+    "m1": -0.9,
+    "m3": 7.2,
+    "m6": 8.8,
+    "y1": 4.0,
+    "ytd": 2.0
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -75758,10 +75761,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     4382.0,
      4450.0,
      4484.0,
      4497.0,
@@ -76020,7 +76023,8 @@
      5061.0,
      4909.0,
      4946.0,
-     4891.0
+     4891.0,
+     4824.0
     ]
    },
    "foreign_ratio": null,
@@ -76037,8 +76041,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 47.0,
-   "market_cap_krw_eok": 470270.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.8,
     "d5": -8.2,
@@ -76590,22 +76594,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 42.8,
-   "market_cap_krw_eok": 427697.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.4,
-    "d5": -1.3,
-    "m1": 0.8,
-    "m3": 9.3,
-    "m6": 28.5,
-    "y1": -7.7,
-    "ytd": -6.9
+    "d1": -0.8,
+    "d5": -1.1,
+    "m1": -0.6,
+    "m3": 8.9,
+    "m6": 29.3,
+    "y1": -7.9,
+    "ytd": -7.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -76864,10 +76867,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     198.85,
      195.11,
      193.0,
      193.88,
@@ -77126,7 +77129,8 @@
      184.98,
      187.09,
      185.02,
-     185.76
+     185.76,
+     184.31
     ]
    },
    "foreign_ratio": null,
@@ -77143,8 +77147,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 40.5,
-   "market_cap_krw_eok": 404549.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.9,
     "d5": -2.4,
@@ -77697,22 +77701,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 42.4,
-   "market_cap_krw_eok": 424239.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.4,
-    "d5": 2.7,
-    "m1": 9.0,
-    "m3": 19.0,
-    "m6": 17.8,
-    "y1": 18.9,
-    "ytd": 15.9
+    "d1": -1.0,
+    "d5": 0.2,
+    "m1": 7.5,
+    "m3": 20.5,
+    "m6": 12.2,
+    "y1": 20.4,
+    "ytd": 14.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -77971,10 +77974,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     3210.0,
      3228.0,
      3306.0,
      3315.0,
@@ -78233,7 +78236,8 @@
      3925.0,
      3833.0,
      3956.0,
-     3941.0
+     3941.0,
+     3903.0
     ]
    },
    "foreign_ratio": null,
@@ -78250,8 +78254,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 37.4,
-   "market_cap_krw_eok": 374075.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.5,
     "d5": -4.9,
@@ -78803,22 +78807,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 18.6,
-   "market_cap_krw_eok": 185559.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.9,
-    "d5": 3.1,
-    "m1": 0.1,
-    "m3": 9.1,
-    "m6": 3.7,
-    "y1": -13.4,
-    "ytd": -10.8
+    "d1": 0.1,
+    "d5": 2.3,
+    "m1": 0.8,
+    "m3": 10.6,
+    "m6": 6.3,
+    "y1": -11.7,
+    "ytd": -10.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -79077,10 +79080,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     130.69,
      133.5,
      134.7,
      133.69,
@@ -79339,7 +79342,8 @@
      115.81,
      119.41,
      119.52,
-     118.5
+     118.5,
+     118.66
     ]
    },
    "foreign_ratio": null,
@@ -79356,22 +79360,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 12.4,
-   "market_cap_krw_eok": 123728.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.0,
-    "d5": -2.1,
-    "m1": 4.4,
-    "m3": 23.8,
-    "m6": 21.4,
-    "y1": 11.7,
-    "ytd": 13.2
+    "d1": 2.2,
+    "d5": -0.3,
+    "m1": 9.6,
+    "m3": 26.4,
+    "m6": 20.0,
+    "y1": 14.2,
+    "ytd": 15.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -79630,10 +79633,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     4322.0,
      4305.0,
      4358.0,
      4464.0,
@@ -79892,7 +79895,8 @@
      4846.0,
      4685.0,
      4758.0,
-     4760.0
+     4760.0,
+     4864.0
     ]
    },
    "foreign_ratio": null,
@@ -79909,8 +79913,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 9.1,
-   "market_cap_krw_eok": 91463.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.1,
     "d5": -0.1,
@@ -80463,8 +80467,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 7.0,
-   "market_cap_krw_eok": 69544.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -4.6,
     "d5": -10.6,
@@ -81016,8 +81020,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.1,
-   "market_cap_krw_eok": 20849.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.7,
     "d5": -6.9,
@@ -81569,22 +81573,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 2.5,
-   "market_cap_krw_eok": 24893.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.9,
-    "d5": -1.1,
-    "m1": -3.9,
-    "m3": -15.2,
-    "m6": -6.4,
-    "y1": -21.1,
-    "ytd": -19.1
+    "d1": -0.7,
+    "d5": -2.1,
+    "m1": -3.2,
+    "m3": -10.8,
+    "m6": -10.2,
+    "y1": -20.0,
+    "ytd": -19.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -81843,10 +81846,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     597.3,
      606.5,
      619.1,
      621.1,
@@ -82105,7 +82108,8 @@
      570.6,
      549.1,
      563.2,
-     558.4
+     558.4,
+     554.3
     ]
    },
    "foreign_ratio": null,
@@ -82122,8 +82126,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.1,
-   "market_cap_krw_eok": 10675.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.5,
     "d5": -0.2,
@@ -82675,22 +82679,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2534.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 2.7,
-    "d5": 1.6,
-    "m1": 0.7,
-    "m3": 5.8,
-    "m6": 3.5,
-    "y1": 43.7,
-    "ytd": 43.5
+    "d1": -1.4,
+    "d5": 2.0,
+    "m1": 0.2,
+    "m3": 5.3,
+    "m6": 7.9,
+    "y1": 38.9,
+    "ytd": 41.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -82949,10 +82952,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     19140.0,
      19000.0,
      19280.0,
      19220.0,
@@ -83211,13 +83214,13 @@
      27500.0,
      27100.0,
      27500.0,
-     28250.0
+     28250.0,
+     27850.0
     ]
    },
-   "foreign_ratio": 31.82,
+   "foreign_ratio": 31.8,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -83476,10 +83479,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     28.0,
      28.04,
      28.11,
      28.1,
@@ -83738,7 +83741,8 @@
      31.85,
      31.82,
      31.82,
-     31.82
+     31.8,
+     31.8
     ]
    },
    "error": null
@@ -83753,8 +83757,8 @@
    "market": "BE",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 727.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.6,
     "d5": -3.5,
@@ -84306,8 +84310,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 239.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -5.6,
     "d5": -2.1,
@@ -84859,8 +84863,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1644.4,
-   "market_cap_krw_eok": 16443576.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.2,
     "d5": -5.4,
@@ -85412,8 +85416,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 240.7,
-   "market_cap_krw_eok": 2406778.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.0,
     "d5": -2.1,
@@ -85966,8 +85970,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 39.2,
-   "market_cap_krw_eok": 392199.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.0,
     "d5": -1.7,
@@ -86520,8 +86524,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 13.4,
-   "market_cap_krw_eok": 134146.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.8,
     "d5": 2.6,
@@ -87073,22 +87077,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 1.9,
-   "market_cap_krw_eok": 18790.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.5,
-    "d5": 3.0,
-    "m1": -2.1,
-    "m3": 10.9,
+    "d1": -1.7,
+    "d5": 4.4,
+    "m1": -2.0,
+    "m3": 10.5,
     "m6": 17.6,
-    "y1": -5.5,
-    "ytd": 0.2
+    "y1": -5.6,
+    "ytd": -1.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -87347,10 +87350,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     18.11,
      17.74,
      17.84,
      17.78,
@@ -87609,7 +87612,8 @@
      17.11,
      18.06,
      17.85,
-     17.76
+     17.76,
+     17.45
     ]
    },
    "foreign_ratio": null,
@@ -87627,8 +87631,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.5,
-   "market_cap_krw_eok": 15337.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.9,
     "d5": -5.6,
@@ -88181,8 +88185,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.8,
-   "market_cap_krw_eok": 18010.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 11.1,
     "d5": 28.8,
@@ -88735,8 +88739,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.8,
-   "market_cap_krw_eok": 7820.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.4,
     "d5": -13.7,
@@ -89288,22 +89292,21 @@
    "market": "TW",
    "country": "기타",
    "currency": "TWD",
-   "market_cap_krw_tril": 0.5,
-   "market_cap_krw_eok": 5188.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.4,
-    "d5": -1.7,
-    "m1": -7.2,
-    "m3": -6.4,
-    "m6": 1.8,
-    "y1": 1.0,
-    "ytd": 5.2
+    "d1": 0.4,
+    "d5": -1.3,
+    "m1": -6.4,
+    "m3": -6.8,
+    "m6": 2.3,
+    "y1": 2.7,
+    "ytd": 5.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -89562,10 +89565,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     110.77,
      111.22,
      113.49,
      112.13,
@@ -89824,7 +89827,8 @@
      119.5,
      118.5,
      117.0,
-     116.5
+     116.5,
+     117.0
     ]
    },
    "foreign_ratio": null,
@@ -89842,22 +89846,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 0.7,
-   "market_cap_krw_eok": 7430.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.1,
+    "d1": 0.0,
     "d5": 0.0,
-    "m1": -1.5,
-    "m3": 0.3,
-    "m6": -9.0,
-    "y1": -11.8,
+    "m1": -0.8,
+    "m3": 0.0,
+    "m6": -10.2,
+    "y1": -11.4,
     "ytd": -14.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -90116,10 +90119,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     6.68,
      6.66,
      6.79,
      6.43,
@@ -90378,6 +90381,7 @@
      6.6,
      6.6,
      6.605,
+     6.6,
      6.6
     ]
    },
@@ -90396,22 +90400,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 4128.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.0,
-    "d5": 4.4,
-    "m1": 45.7,
-    "m3": -14.5,
-    "m6": -54.9,
-    "y1": -62.2,
-    "ytd": -62.1
+    "d1": -3.2,
+    "d5": 3.9,
+    "m1": 44.6,
+    "m3": -17.2,
+    "m6": -55.4,
+    "y1": -64.7,
+    "ytd": -63.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -90670,10 +90673,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     61700.0,
      68100.0,
      75500.0,
      73400.0,
@@ -90932,13 +90935,13 @@
      22650.0,
      21500.0,
      23600.0,
-     23600.0
+     23600.0,
+     22850.0
     ]
    },
-   "foreign_ratio": 5.28,
+   "foreign_ratio": 5.13,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -91197,10 +91200,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.83,
      1.62,
      2.17,
      1.61,
@@ -91459,7 +91462,8 @@
      5.02,
      4.92,
      5.28,
-     5.28
+     5.13,
+     5.13
     ]
    },
    "error": null
@@ -91475,22 +91479,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 3962.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.9,
-    "d5": 1.2,
-    "m1": 8.8,
-    "m3": -20.2,
-    "m6": -16.8,
-    "y1": -9.2,
-    "ytd": -16.5
+    "d1": -4.8,
+    "d5": -4.3,
+    "m1": 4.1,
+    "m3": -25.8,
+    "m6": -23.6,
+    "y1": -17.0,
+    "ytd": -20.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -91749,10 +91752,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     16770.0,
      16530.0,
      17010.0,
      16920.0,
@@ -92011,13 +92014,13 @@
      13280.0,
      13050.0,
      13280.0,
-     13400.0
+     13400.0,
+     12760.0
     ]
    },
-   "foreign_ratio": 24.72,
+   "foreign_ratio": 24.74,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -92276,10 +92279,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     24.79,
      24.8,
      24.92,
      24.93,
@@ -92538,7 +92541,8 @@
      24.74,
      24.7,
      24.72,
-     24.72
+     24.74,
+     24.74
     ]
    },
    "error": null
@@ -92556,8 +92560,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 843.2,
-   "market_cap_krw_eok": 8432035.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.5,
     "d5": -4.5,
@@ -93109,8 +93113,8 @@
    "market": "FR",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 116.9,
-   "market_cap_krw_eok": 1168624.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.7,
     "d5": -2.8,
@@ -93662,22 +93666,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 73.4,
-   "market_cap_krw_eok": 734244.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.5,
+    "d1": -1.7,
     "d5": -2.2,
-    "m1": 3.2,
-    "m3": 2.3,
-    "m6": -6.2,
-    "y1": -1.5,
-    "ytd": 2.3
+    "m1": 3.7,
+    "m3": 0.5,
+    "m6": -11.8,
+    "y1": -2.6,
+    "ytd": 0.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -93936,10 +93939,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     22800.0,
      23075.0,
      23110.0,
      23165.0,
@@ -94198,7 +94201,8 @@
      24890.0,
      24625.0,
      25055.0,
-     24685.0
+     24685.0,
+     24260.0
     ]
    },
    "foreign_ratio": null,
@@ -94215,8 +94219,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 47.7,
-   "market_cap_krw_eok": 476696.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.5,
     "d5": -3.0,
@@ -94768,8 +94772,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 14.9,
-   "market_cap_krw_eok": 149349.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.6,
     "d5": -2.9,
@@ -95304,7 +95308,7 @@
      60.52,
      60.74,
      59.77,
-     58.22
+     58.23
     ]
    },
    "foreign_ratio": null,
@@ -95321,8 +95325,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 21.2,
-   "market_cap_krw_eok": 211986.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.0,
     "d5": -1.5,
@@ -95874,8 +95878,8 @@
    "market": "DE",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 4.4,
-   "market_cap_krw_eok": 43811.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.6,
     "d5": 0.2,
@@ -96427,8 +96431,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 4.4,
-   "market_cap_krw_eok": 44096.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.5,
     "d5": -2.7,
@@ -96980,8 +96984,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.6,
-   "market_cap_krw_eok": 16499.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.0,
     "d5": -5.3,
@@ -97533,8 +97537,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.0,
-   "market_cap_krw_eok": 10302.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.4,
     "d5": 7.0,
@@ -98086,22 +98090,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 1564.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 3.4,
-    "d5": 4.9,
-    "m1": 7.4,
-    "m3": -4.1,
-    "m6": -25.3,
-    "y1": -9.5,
-    "ytd": -15.2
+    "d1": 2.7,
+    "d5": 7.4,
+    "m1": 11.0,
+    "m3": -3.6,
+    "m6": -20.7,
+    "y1": -8.8,
+    "ytd": -12.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -98360,10 +98363,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     15350.0,
      15620.0,
      15600.0,
      16340.0,
@@ -98622,13 +98625,13 @@
      13220.0,
      12820.0,
      13260.0,
-     13710.0
+     13710.0,
+     14080.0
     ]
    },
-   "foreign_ratio": 3.53,
+   "foreign_ratio": 3.56,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -98887,10 +98890,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     12.01,
      11.84,
      11.69,
      11.28,
@@ -99149,7 +99152,8 @@
      3.52,
      3.49,
      3.53,
-     3.53
+     3.56,
+     3.56
     ]
    },
    "error": null
@@ -99164,22 +99168,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 620.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.0,
-    "d5": 0.7,
-    "m1": -9.0,
-    "m3": -14.7,
-    "m6": -15.3,
-    "y1": -28.5,
-    "ytd": -35.9
+    "d1": -1.9,
+    "d5": -2.0,
+    "m1": -10.0,
+    "m3": -16.7,
+    "m6": -16.4,
+    "y1": -30.8,
+    "ytd": -37.1
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -99438,10 +99441,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     8000.0,
      7970.0,
      8070.0,
      8060.0,
@@ -99700,13 +99703,13 @@
      5860.0,
      5800.0,
      5880.0,
-     5880.0
+     5880.0,
+     5770.0
     ]
    },
-   "foreign_ratio": 2.86,
+   "foreign_ratio": 2.83,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -99965,10 +99968,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.75,
      3.74,
      3.89,
      3.91,
@@ -100227,7 +100230,8 @@
      2.86,
      2.85,
      2.86,
-     2.86
+     2.83,
+     2.83
     ]
    },
    "error": null
@@ -100243,8 +100247,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 158.4,
-   "market_cap_krw_eok": 1584056.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.0,
     "d5": 0.6,
@@ -100796,8 +100800,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 90.7,
-   "market_cap_krw_eok": 906507.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.1,
     "d5": 3.6,
@@ -101349,8 +101353,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 82.4,
-   "market_cap_krw_eok": 824065.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.8,
     "d5": -2.3,
@@ -101902,8 +101906,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 75.8,
-   "market_cap_krw_eok": 757529.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.1,
     "d5": -4.9,
@@ -103008,22 +103012,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 34.2,
-   "market_cap_krw_eok": 341752.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.7,
-    "d5": 2.9,
-    "m1": 7.2,
-    "m3": 5.8,
-    "m6": 14.5,
-    "y1": 19.5,
-    "ytd": 13.8
+    "d1": -1.1,
+    "d5": 1.9,
+    "m1": 3.4,
+    "m3": 7.2,
+    "m6": 11.6,
+    "y1": 18.3,
+    "ytd": 12.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -103282,10 +103285,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     2336.5,
      2389.0,
      2460.0,
      2431.0,
@@ -103544,7 +103547,8 @@
      2485.5,
      2464.5,
      2531.0,
-     2574.0
+     2574.0,
+     2544.5
     ]
    },
    "foreign_ratio": null,
@@ -103561,8 +103565,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 20.1,
-   "market_cap_krw_eok": 201430.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.5,
     "d5": -1.5,
@@ -104114,22 +104118,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 18.9,
-   "market_cap_krw_eok": 188539.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.2,
-    "d5": -0.9,
-    "m1": 11.0,
-    "m3": -4.4,
-    "m6": 9.2,
-    "y1": 2.9,
-    "ytd": -3.1
+    "d1": 0.6,
+    "d5": -1.1,
+    "m1": 10.7,
+    "m3": -1.7,
+    "m6": 7.1,
+    "y1": 5.5,
+    "ytd": -2.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -104388,10 +104391,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     1991.0,
      1993.0,
      2071.5,
      2090.5,
@@ -104650,7 +104653,8 @@
      1964.0,
      1960.0,
      1974.5,
-     1971.0
+     1971.0,
+     1983.0
     ]
    },
    "foreign_ratio": null,
@@ -104667,8 +104671,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 18.2,
-   "market_cap_krw_eok": 181586.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.7,
     "d5": -2.4,
@@ -105220,22 +105224,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 10.0,
-   "market_cap_krw_eok": 99552.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.3,
-    "d5": -0.4,
-    "m1": 9.4,
-    "m3": 18.4,
-    "m6": 14.8,
+    "d1": -1.1,
+    "d5": -0.6,
+    "m1": -1.3,
+    "m3": 20.5,
+    "m6": 13.6,
     "y1": 47.7,
-    "ytd": 40.5
+    "ytd": 39.0
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -105494,10 +105497,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     2714.5,
      2686.0,
      2893.0,
      2921.0,
@@ -105756,7 +105759,8 @@
      4185.0,
      4072.0,
      4180.0,
-     4169.0
+     4169.0,
+     4125.0
     ]
    },
    "foreign_ratio": null,
@@ -105773,8 +105777,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 8.9,
-   "market_cap_krw_eok": 88969.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.9,
     "d5": -1.6,
@@ -106326,8 +106330,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 7.3,
-   "market_cap_krw_eok": 73272.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.1,
     "d5": -1.4,
@@ -106880,8 +106884,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 5.9,
-   "market_cap_krw_eok": 59138.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": 0.3,
@@ -107085,8 +107089,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 5.1,
-   "market_cap_krw_eok": 51479.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.2,
     "d5": 3.2,
@@ -107638,22 +107642,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 4.1,
-   "market_cap_krw_eok": 41084.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.1,
-    "d5": 2.4,
-    "m1": -2.4,
-    "m3": -0.1,
-    "m6": -5.3,
-    "y1": -38.4,
-    "ytd": -38.2
+    "d1": -0.9,
+    "d5": 3.6,
+    "m1": -3.6,
+    "m3": -0.3,
+    "m6": -4.4,
+    "y1": -39.0,
+    "ytd": -38.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -107912,10 +107915,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     16.05,
      15.51,
      15.73,
      15.8,
@@ -108174,7 +108177,8 @@
      11.85,
      11.76,
      11.74,
-     11.73
+     11.73,
+     11.63
     ]
    },
    "foreign_ratio": null,
@@ -108191,22 +108195,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 2.8,
-   "market_cap_krw_eok": 27750.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 5.6,
-    "d5": 13.5,
-    "m1": 9.0,
-    "m3": 13.9,
-    "m6": 8.7,
-    "y1": -30.3,
-    "ytd": -29.2
+    "d1": -3.5,
+    "d5": 8.2,
+    "m1": 5.3,
+    "m3": 11.8,
+    "m6": 1.5,
+    "y1": -33.3,
+    "ytd": -31.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -108465,10 +108468,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     5.65,
      5.53,
      5.55,
      5.57,
@@ -108727,7 +108730,8 @@
      3.26,
      3.275,
      3.385,
-     3.575
+     3.575,
+     3.45
     ]
    },
    "foreign_ratio": null,
@@ -108744,22 +108748,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 2.5,
-   "market_cap_krw_eok": 24620.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.1,
-    "d5": 5.7,
-    "m1": 8.1,
-    "m3": 1.1,
-    "m6": -13.2,
-    "y1": 2.7,
-    "ytd": -0.2
+    "d1": -1.3,
+    "d5": 3.2,
+    "m1": 3.2,
+    "m3": 0.8,
+    "m6": -15.4,
+    "y1": 1.7,
+    "ytd": -1.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -109018,10 +109021,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     1480.5,
      1473.0,
      1489.0,
      1508.0,
@@ -109280,7 +109283,8 @@
      1435.5,
      1437.5,
      1485.0,
-     1486.5
+     1486.5,
+     1467.5
     ]
    },
    "foreign_ratio": null,
@@ -109297,8 +109301,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 2.0,
-   "market_cap_krw_eok": 20335.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.0,
     "d5": 0.0,
@@ -109850,22 +109854,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.3,
-   "market_cap_krw_eok": 13288.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.2,
-    "d5": 2.0,
-    "m1": -8.3,
-    "m3": -18.7,
-    "m6": -9.9,
-    "y1": -17.6,
+    "d1": 0.0,
+    "d5": 3.8,
+    "m1": -7.2,
+    "m3": -20.8,
+    "m6": -9.5,
+    "y1": -16.7,
     "ytd": -7.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -110124,10 +110127,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     31.5,
      29.9,
      30.02,
      29.96,
@@ -110386,6 +110389,7 @@
      26.0,
      26.0,
      26.94,
+     27.0,
      27.0
     ]
    },
@@ -110403,22 +110407,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.3,
-   "market_cap_krw_eok": 12976.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.6,
-    "d5": 12.3,
-    "m1": 17.4,
-    "m3": 24.8,
-    "m6": 1.5,
-    "y1": -6.4,
-    "ytd": 6.6
+    "d1": 0.3,
+    "d5": 10.5,
+    "m1": 16.6,
+    "m3": 22.0,
+    "m6": 4.3,
+    "y1": -6.6,
+    "ytd": 7.0
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -110677,10 +110680,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     1.83,
      1.84,
      1.92,
      1.85,
@@ -110939,7 +110942,8 @@
      1.715,
      1.715,
      1.695,
-     1.685
+     1.685,
+     1.69
     ]
    },
    "foreign_ratio": null,
@@ -110956,22 +110960,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 4237.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.5,
-    "d5": 2.8,
-    "m1": -0.8,
-    "m3": -24.3,
-    "m6": -15.6,
-    "y1": -47.8,
-    "ytd": -40.8
+    "d1": -1.2,
+    "d5": 2.9,
+    "m1": -3.2,
+    "m3": -25.1,
+    "m6": -18.6,
+    "y1": -45.8,
+    "ytd": -41.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -111230,10 +111233,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     5.31,
      5.38,
      5.34,
      5.21,
@@ -111492,7 +111495,8 @@
      3.6,
      3.525,
      3.64,
-     3.62
+     3.62,
+     3.575
     ]
    },
    "foreign_ratio": null,
@@ -111509,8 +111513,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 3442.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.4,
     "d5": 6.5,
@@ -112062,8 +112066,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2851.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.0,
     "d5": 0.0,
@@ -112615,22 +112619,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2497.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.8,
-    "d5": -6.4,
-    "m1": 26.7,
-    "m3": -1.0,
-    "m6": -28.0,
-    "y1": -57.8,
-    "ytd": -63.4
+    "d1": -5.5,
+    "d5": -3.7,
+    "m1": 21.5,
+    "m3": -6.2,
+    "m6": -40.1,
+    "y1": -61.9,
+    "ytd": -65.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -112889,10 +112892,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     71200.0,
      70400.0,
      76700.0,
      82800.0,
@@ -113151,13 +113154,13 @@
      30350.0,
      29200.0,
      29900.0,
-     30150.0
+     30150.0,
+     28500.0
     ]
    },
-   "foreign_ratio": 3.41,
+   "foreign_ratio": 3.98,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -113416,10 +113419,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.67,
      3.54,
      4.09,
      5.04,
@@ -113678,7 +113681,8 @@
      2.59,
      2.95,
      3.41,
-     3.41
+     3.98,
+     3.98
     ]
    },
    "error": null
@@ -113693,22 +113697,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1252.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.8,
-    "d5": 2.0,
-    "m1": 19.1,
+    "d1": 0.0,
+    "d5": 2.8,
+    "m1": 33.2,
     "m3": -24.1,
-    "m6": -17.7,
-    "y1": -42.5,
+    "m6": -17.6,
+    "y1": -46.5,
     "ytd": -44.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -113967,10 +113970,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     6180.0,
      6090.0,
      6270.0,
      6490.0,
@@ -114229,13 +114232,13 @@
      3725.0,
      3600.0,
      3800.0,
+     3870.0,
      3870.0
     ]
    },
-   "foreign_ratio": 6.82,
+   "foreign_ratio": 6.77,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -114494,10 +114497,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     6.08,
      6.08,
      6.12,
      6.21,
@@ -114756,7 +114759,8 @@
      6.86,
      6.77,
      6.82,
-     6.82
+     6.77,
+     6.77
     ]
    },
    "error": null
@@ -114771,22 +114775,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 613.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.0,
-    "d5": 0.6,
-    "m1": -19.2,
-    "m3": -31.6,
-    "m6": -31.6,
-    "y1": -74.2,
+    "d5": 0.0,
+    "m1": -17.5,
+    "m3": -34.7,
+    "m6": -31.0,
+    "y1": -73.2,
     "ytd": -67.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -115045,10 +115048,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     2.28,
      2.4,
      2.43,
      2.45,
@@ -115307,6 +115310,7 @@
      0.78,
      0.795,
      0.8,
+     0.8,
      0.8
     ]
    },
@@ -115324,8 +115328,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 724.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.4,
     "d5": -11.9,
@@ -115878,8 +115882,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 153.1,
-   "market_cap_krw_eok": 1530687.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -4.0,
@@ -116432,8 +116436,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 27.1,
-   "market_cap_krw_eok": 271386.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.6,
     "d5": -2.5,
@@ -116986,8 +116990,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 14.1,
-   "market_cap_krw_eok": 141359.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.1,
     "d5": 3.4,
@@ -117540,8 +117544,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 18.2,
-   "market_cap_krw_eok": 181968.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.7,
     "d5": 1.6,
@@ -118093,8 +118097,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.4,
-   "market_cap_krw_eok": 13813.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.6,
     "d5": -0.1,
@@ -118646,22 +118650,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.0,
-   "market_cap_krw_eok": 9575.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.6,
-    "d5": 4.3,
-    "m1": 9.7,
-    "m3": 5.1,
-    "m6": -9.2,
-    "y1": -15.7,
-    "ytd": -10.4
+    "d1": -0.9,
+    "d5": 3.5,
+    "m1": 9.8,
+    "m3": 4.6,
+    "m6": -8.9,
+    "y1": -17.0,
+    "ytd": -11.2
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -118920,10 +118923,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     5.59,
      5.59,
      5.56,
      5.68,
@@ -119182,7 +119185,8 @@
      5.0,
      5.025,
      5.215,
-     5.185
+     5.185,
+     5.14
     ]
    },
    "foreign_ratio": null,
@@ -119199,8 +119203,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 3551.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.3,
     "d5": -4.9,
@@ -119753,8 +119757,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 190.8,
-   "market_cap_krw_eok": 1908108.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.1,
     "d5": -5.1,
@@ -120306,8 +120310,8 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 3.8,
-   "market_cap_krw_eok": 38226.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.0,
     "d5": 0.0,
@@ -120859,18 +120863,18 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.7,
-   "market_cap_krw_eok": 16602.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.3,
-    "d5": -1.0,
-    "m1": -6.9,
-    "m3": -31.4,
-    "m6": -42.7,
-    "y1": -65.1,
-    "ytd": -56.7
+    "d1": -1.9,
+    "d5": 5.7,
+    "m1": -5.4,
+    "m3": -35.0,
+    "m6": -41.6,
+    "y1": -63.6,
+    "ytd": -57.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -121105,7 +121109,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      56.6,
@@ -121339,7 +121344,8 @@
      23.88,
      24.76,
      24.42,
-     24.5
+     24.5,
+     24.04
     ]
    },
    "foreign_ratio": null,
@@ -121357,22 +121363,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.7,
-   "market_cap_krw_eok": 17085.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.8,
-    "d5": 1.0,
-    "m1": 6.4,
-    "m3": -7.7,
-    "m6": -26.1,
-    "y1": -13.8,
-    "ytd": -7.7
+    "d1": 1.4,
+    "d5": 8.5,
+    "m1": 12.4,
+    "m3": -7.1,
+    "m6": -19.0,
+    "y1": -12.6,
+    "ytd": -6.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -121631,10 +121636,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     18890.0,
      19100.0,
      19200.0,
      19490.0,
@@ -121893,13 +121898,13 @@
      24750.0,
      23850.0,
      24850.0,
-     25050.0
+     25050.0,
+     25400.0
     ]
    },
-   "foreign_ratio": 29.51,
+   "foreign_ratio": 29.39,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -122158,10 +122163,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     16.58,
      16.28,
      16.28,
      16.2,
@@ -122420,7 +122425,8 @@
      29.51,
      29.43,
      29.51,
-     29.51
+     29.39,
+     29.39
     ]
    },
    "error": null
@@ -122435,22 +122441,21 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 1.1,
-   "market_cap_krw_eok": 10510.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.4,
-    "d5": -6.3,
-    "m1": -15.0,
-    "m3": -20.0,
-    "m6": -29.6,
-    "y1": -48.3,
-    "ytd": -29.4
+    "d1": 0.8,
+    "d5": -2.4,
+    "m1": -9.3,
+    "m3": -21.4,
+    "m6": -28.6,
+    "y1": -46.6,
+    "ytd": -28.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-20",
      "2025-11-21",
      "2025-11-24",
      "2025-11-25",
@@ -122709,10 +122714,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     16.53,
      15.83,
      15.71,
      15.89,
@@ -122971,7 +122976,8 @@
      12.17,
      11.6,
      11.81,
-     11.86
+     11.86,
+     11.96
     ]
    },
    "foreign_ratio": null,
@@ -122988,8 +122994,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.3,
-   "market_cap_krw_eok": 23316.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.1,
     "d5": 10.3,
@@ -123541,18 +123547,18 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.2,
-   "market_cap_krw_eok": 11832.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 6.5,
-    "d5": -1.5,
-    "m1": 47.1,
-    "m3": 30.0,
-    "m6": -5.2,
-    "y1": -18.1,
-    "ytd": -12.4
+    "d1": -7.6,
+    "d5": -10.4,
+    "m1": 34.1,
+    "m3": 22.5,
+    "m6": -5.1,
+    "y1": -26.6,
+    "ytd": -19.1
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -123793,7 +123799,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      49600.0,
@@ -124033,10 +124040,11 @@
      48700.0,
      41850.0,
      44000.0,
-     46850.0
+     46850.0,
+     43300.0
     ]
    },
-   "foreign_ratio": 3.26,
+   "foreign_ratio": 3.31,
    "foreign_ratio_history": {
     "dates": [
      "2025-12-24",
@@ -124276,7 +124284,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
      0.21,
@@ -124516,7 +124525,8 @@
      3.31,
      3.19,
      3.26,
-     3.26
+     3.31,
+     3.31
     ]
    },
    "error": null
@@ -124531,8 +124541,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 3574.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.7,
     "d5": 1.6,
@@ -125084,22 +125094,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2925.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.4,
-    "d5": -3.0,
-    "m1": 10.8,
-    "m3": -12.4,
-    "m6": -37.1,
-    "y1": -58.4,
-    "ytd": -47.9
+    "d1": -4.2,
+    "d5": -7.6,
+    "m1": 9.3,
+    "m3": -14.8,
+    "m6": -37.7,
+    "y1": -63.6,
+    "ytd": -50.1
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -125358,10 +125367,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     10120.0,
      10090.0,
      10070.0,
      10180.0,
@@ -125620,13 +125629,13 @@
      7220.0,
      7000.0,
      6990.0,
-     7090.0
+     7090.0,
+     6790.0
     ]
    },
-   "foreign_ratio": 7.43,
+   "foreign_ratio": 7.5,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -125885,10 +125894,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.76,
      1.71,
      1.77,
      1.85,
@@ -126147,7 +126156,8 @@
      7.86,
      7.66,
      7.43,
-     7.43
+     7.5,
+     7.5
     ]
    },
    "error": null
@@ -126162,8 +126172,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1133.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.2,
     "d5": -2.4,
@@ -126715,8 +126725,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 436.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 3.2,
     "d5": 3.2,
@@ -127268,22 +127278,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1208.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.8,
-    "d5": 10.1,
-    "m1": 36.1,
-    "m3": 32.8,
-    "m6": 10.7,
-    "y1": -21.5,
-    "ytd": -23.8
+    "d1": -0.7,
+    "d5": 4.7,
+    "m1": 35.2,
+    "m3": 29.1,
+    "m6": 14.5,
+    "y1": -21.1,
+    "ytd": -24.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -127542,10 +127551,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     14050.0,
      14240.0,
      15220.0,
      15460.0,
@@ -127804,13 +127813,13 @@
      13260.0,
      12840.0,
      13470.0,
-     13710.0
+     13710.0,
+     13610.0
     ]
    },
-   "foreign_ratio": 3.4,
+   "foreign_ratio": 3.49,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -128069,10 +128078,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     2.69,
      2.81,
      3.11,
      3.36,
@@ -128331,7 +128340,8 @@
      3.39,
      3.33,
      3.4,
-     3.4
+     3.49,
+     3.49
     ]
    },
    "error": null
@@ -128346,8 +128356,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.6,
-   "market_cap_krw_eok": 35554.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.5,
     "d5": 21.1,
@@ -128809,22 +128819,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 6.4,
-   "market_cap_krw_eok": 64496.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 8.3,
-    "d5": 15.0,
-    "m1": 2.5,
-    "m3": -10.5,
-    "m6": -38.7,
-    "y1": -49.9,
-    "ytd": -44.9
+    "d1": -1.9,
+    "d5": 13.8,
+    "m1": 6.0,
+    "m3": -9.2,
+    "m6": -39.3,
+    "y1": -50.1,
+    "ytd": -46.0
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -129083,10 +129092,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     111.1,
      108.9,
      113.0,
      114.0,
@@ -129345,7 +129354,8 @@
      62.85,
      63.1,
      66.6,
-     72.15
+     72.15,
+     70.8
     ]
    },
    "foreign_ratio": null,
@@ -129362,18 +129372,18 @@
    "market": "CN",
    "country": "중국",
    "currency": "CNY",
-   "market_cap_krw_tril": 56.3,
-   "market_cap_krw_eok": 563251.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 0.9,
-    "d5": -0.8,
-    "m1": 4.1,
-    "m3": 38.2,
+    "d1": 4.0,
+    "d5": 6.4,
+    "m1": 23.0,
+    "m3": 42.1,
     "m6": null,
     "y1": null,
-    "ytd": -13.3
+    "ytd": -9.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -129455,7 +129465,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      845.0,
@@ -129536,7 +129547,8 @@
      726.88,
      736.0,
      726.3,
-     732.94
+     732.94,
+     762.3
     ]
    },
    "foreign_ratio": null,
@@ -129553,22 +129565,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 4.2,
-   "market_cap_krw_eok": 42399.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.4,
-    "d5": 2.3,
-    "m1": 24.8,
-    "m3": 1.8,
-    "m6": -15.9,
-    "y1": 12.9,
-    "ytd": 7.2
+    "d1": -6.1,
+    "d5": -4.4,
+    "m1": 28.4,
+    "m3": -12.4,
+    "m6": -15.3,
+    "y1": 10.6,
+    "ytd": 0.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -129827,10 +129838,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     206500.0,
      195000.0,
      202000.0,
      212500.0,
@@ -130089,13 +130100,13 @@
      282000.0,
      289500.0,
      285000.0,
-     289000.0
+     289000.0,
+     271500.0
     ]
    },
-   "foreign_ratio": 7.24,
+   "foreign_ratio": 7.0,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -130354,10 +130365,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     5.1,
      4.41,
      4.97,
      5.53,
@@ -130616,7 +130627,8 @@
      7.79,
      8.14,
      7.24,
-     7.24
+     7.0,
+     7.0
     ]
    },
    "error": null
@@ -130631,22 +130643,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 11.8,
-   "market_cap_krw_eok": 118145.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 8.0,
-    "d5": 17.3,
-    "m1": 69.9,
-    "m3": 40.6,
-    "m6": -14.7,
-    "y1": 18.5,
-    "ytd": 23.4
+    "d1": -8.0,
+    "d5": 5.9,
+    "m1": 65.2,
+    "m3": 25.7,
+    "m6": -16.2,
+    "y1": 11.8,
+    "ytd": 13.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -130905,10 +130916,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     366000.0,
      361500.0,
      373500.0,
      383500.0,
@@ -131167,13 +131178,13 @@
      550000.0,
      551000.0,
      564000.0,
-     609000.0
+     609000.0,
+     560000.0
     ]
    },
-   "foreign_ratio": 5.5,
+   "foreign_ratio": 5.93,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -131432,10 +131443,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     6.24,
      6.22,
      6.35,
      6.34,
@@ -131694,7 +131705,8 @@
      5.44,
      5.46,
      5.5,
-     5.5
+     5.93,
+     5.93
     ]
    },
    "error": null
@@ -131709,22 +131721,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 2.6,
-   "market_cap_krw_eok": 25747.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 7.2,
-    "d5": 14.0,
-    "m1": 65.9,
-    "m3": 27.2,
-    "m6": 4.1,
-    "y1": 4.8,
-    "ytd": 40.4
+    "d1": -5.5,
+    "d5": 7.1,
+    "m1": 61.8,
+    "m3": 17.6,
+    "m6": 5.8,
+    "y1": 3.8,
+    "ytd": 32.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -131983,10 +131994,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     46100.0,
      47250.0,
      44700.0,
      49950.0,
@@ -132245,13 +132256,13 @@
      109200.0,
      109200.0,
      108300.0,
-     116100.0
+     116100.0,
+     109700.0
     ]
    },
-   "foreign_ratio": 4.48,
+   "foreign_ratio": 4.88,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -132510,10 +132521,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     4.54,
      5.15,
      4.43,
      3.63,
@@ -132772,7 +132783,8 @@
      5.43,
      5.0,
      4.48,
-     4.48
+     4.88,
+     4.88
     ]
    },
    "error": null
@@ -132787,8 +132799,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 45.7,
-   "market_cap_krw_eok": 457431.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.9,
     "d5": -0.8,
@@ -133340,22 +133352,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 20.5,
-   "market_cap_krw_eok": 204847.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.1,
-    "d5": 4.6,
-    "m1": -11.1,
-    "m3": 5.9,
-    "m6": 0.7,
-    "y1": -42.5,
-    "ytd": -34.9
+    "d1": -1.2,
+    "d5": 6.1,
+    "m1": -12.0,
+    "m3": 4.4,
+    "m6": -1.9,
+    "y1": -43.7,
+    "ytd": -35.7
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -133614,10 +133625,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     61.8,
      62.0,
      61.1,
      63.5,
@@ -133876,7 +133887,8 @@
      35.66,
      36.26,
      36.74,
-     36.7
+     36.7,
+     36.26
     ]
    },
    "foreign_ratio": null,
@@ -133921,22 +133933,21 @@
    "market": "JP",
    "country": "일본",
    "currency": "JPY",
-   "market_cap_krw_tril": 10.8,
-   "market_cap_krw_eok": 108062.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 2.0,
-    "d5": 4.4,
-    "m1": -1.4,
-    "m3": 0.9,
-    "m6": 16.3,
-    "y1": -12.2,
-    "ytd": -12.8
+    "d1": -2.3,
+    "d5": -0.9,
+    "m1": -3.1,
+    "m3": 3.6,
+    "m6": 14.7,
+    "y1": -12.9,
+    "ytd": -14.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-19",
      "2025-11-20",
      "2025-11-21",
      "2025-11-25",
@@ -134195,10 +134206,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     2515.5,
      2465.0,
      2635.0,
      2582.5,
@@ -134457,7 +134468,8 @@
      1791.5,
      1761.5,
      1771.0,
-     1806.5
+     1806.5,
+     1764.5
     ]
    },
    "foreign_ratio": null,
@@ -134474,8 +134486,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 13.3,
-   "market_cap_krw_eok": 133264.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.8,
     "d5": -2.4,
@@ -135027,8 +135039,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.9,
-   "market_cap_krw_eok": 38665.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.1,
     "d5": -15.4,
@@ -135581,8 +135593,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 7.9,
-   "market_cap_krw_eok": 79480.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.6,
     "d5": 5.3,
@@ -136008,22 +136020,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 7.7,
-   "market_cap_krw_eok": 77419.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.2,
-    "d5": 1.3,
-    "m1": -6.5,
-    "m3": -9.0,
-    "m6": -21.6,
-    "y1": -58.8,
-    "ytd": -47.5
+    "d1": 0.4,
+    "d5": 2.6,
+    "m1": -4.9,
+    "m3": -9.1,
+    "m6": -20.7,
+    "y1": -59.2,
+    "ytd": -47.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -136282,10 +136293,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     6.1,
      5.76,
      5.57,
      5.51,
@@ -136544,7 +136555,8 @@
      2.71,
      2.73,
      2.74,
-     2.735
+     2.735,
+     2.745
     ]
    },
    "foreign_ratio": null,
@@ -136561,8 +136573,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 6.9,
-   "market_cap_krw_eok": 69244.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.1,
     "d5": -6.1,
@@ -137114,8 +137126,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 5.0,
-   "market_cap_krw_eok": 50281.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.3,
     "d5": -7.9,
@@ -137667,8 +137679,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 5.2,
-   "market_cap_krw_eok": 52458.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.3,
     "d5": 7.8,
@@ -138220,8 +138232,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.3,
-   "market_cap_krw_eok": 22830.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.9,
     "d5": -2.4,
@@ -138773,22 +138785,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 1.8,
-   "market_cap_krw_eok": 17845.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.4,
-    "d5": -1.2,
-    "m1": -9.6,
-    "m3": -21.5,
-    "m6": -44.6,
-    "y1": -68.9,
-    "ytd": -67.1
+    "d1": -2.5,
+    "d5": -0.6,
+    "m1": -9.0,
+    "m3": -23.7,
+    "m6": -45.8,
+    "y1": -69.3,
+    "ytd": -67.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -139047,10 +139058,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     15.29,
      15.01,
      14.71,
      14.89,
@@ -139309,7 +139320,8 @@
      4.765,
      4.82,
      4.865,
-     4.795
+     4.795,
+     4.675
     ]
    },
    "foreign_ratio": null,
@@ -139326,8 +139338,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.9,
-   "market_cap_krw_eok": 8966.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.2,
     "d5": -14.6,
@@ -139879,8 +139891,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.9,
-   "market_cap_krw_eok": 8633.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -7.1,
     "d5": -10.3,
@@ -140432,8 +140444,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 1.9,
-   "market_cap_krw_eok": 19430.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 3.3,
     "d5": -3.5,
@@ -140985,8 +140997,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.7,
-   "market_cap_krw_eok": 7113.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 13.9,
     "d5": 1.2,
@@ -141524,7 +141536,7 @@
      18550.0
     ]
    },
-   "foreign_ratio": 4.19,
+   "foreign_ratio": 4.47,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -142048,7 +142060,7 @@
      3.83,
      3.74,
      4.19,
-     4.19
+     4.47
     ]
    },
    "error": null
@@ -142063,8 +142075,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.9,
-   "market_cap_krw_eok": 9132.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.3,
     "d5": -8.9,
@@ -142616,22 +142628,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.6,
-   "market_cap_krw_eok": 5972.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.1,
+    "d1": -2.0,
     "d5": -2.5,
-    "m1": 9.9,
-    "m3": -24.1,
-    "m6": 4.4,
-    "y1": 50.2,
-    "ytd": 35.7
+    "m1": 10.4,
+    "m3": -25.8,
+    "m6": 9.0,
+    "y1": 46.9,
+    "ytd": 32.9
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -142890,10 +142901,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     28300.0,
      28100.0,
      28750.0,
      29000.0,
@@ -143152,13 +143163,13 @@
      44800.0,
      42900.0,
      45250.0,
-     44300.0
+     44300.0,
+     43400.0
     ]
    },
-   "foreign_ratio": 33.19,
+   "foreign_ratio": 33.18,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -143417,10 +143428,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     37.95,
      37.95,
      38.05,
      38.03,
@@ -143679,7 +143690,8 @@
      33.13,
      33.15,
      33.19,
-     33.19
+     33.18,
+     33.18
     ]
    },
    "error": null
@@ -143694,8 +143706,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 1.4,
-   "market_cap_krw_eok": 13722.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 10.2,
     "d5": 18.2,
@@ -144233,7 +144245,7 @@
      18430.0
     ]
    },
-   "foreign_ratio": 7.11,
+   "foreign_ratio": 8.18,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -144757,7 +144769,7 @@
      7.94,
      7.14,
      7.11,
-     7.11
+     8.18
     ]
    },
    "error": null
@@ -144772,18 +144784,18 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1377.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 3.5,
-    "d5": 14.9,
-    "m1": 2.8,
-    "m3": -75.3,
+    "d1": -4.6,
+    "d5": 11.1,
+    "m1": 1.9,
+    "m3": -76.9,
     "m6": null,
     "y1": null,
-    "ytd": -68.8
+    "ytd": -70.2
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -144855,7 +144867,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      23500.0,
@@ -144926,10 +144939,11 @@
      6440.0,
      6100.0,
      7090.0,
-     7340.0
+     7340.0,
+     7000.0
     ]
    },
-   "foreign_ratio": 5.8,
+   "foreign_ratio": 5.66,
    "foreign_ratio_history": {
     "dates": [
      "2026-09-04",
@@ -145000,7 +145014,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
      0.16,
@@ -145071,7 +145086,8 @@
      5.24,
      5.07,
      5.8,
-     5.8
+     5.66,
+     5.66
     ]
    },
    "error": null
@@ -145086,8 +145102,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2680.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 4.2,
     "d5": 4.9,
@@ -145639,8 +145655,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1325.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.3,
     "d5": -8.0,
@@ -146192,8 +146208,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2231.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.0,
     "d5": 7.0,
@@ -146745,18 +146761,18 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1481.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 2.2,
-    "d5": 7.3,
-    "m1": 3.7,
-    "m3": 17.9,
-    "m6": -30.8,
+    "d1": 3.5,
+    "d5": 9.8,
+    "m1": 12.0,
+    "m3": 21.4,
+    "m6": -31.5,
     "y1": null,
-    "ytd": -61.7
+    "ytd": -60.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -146938,7 +146954,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      39000.0,
@@ -147119,10 +147136,11 @@
      15190.0,
      14000.0,
      14630.0,
-     14950.0
+     14950.0,
+     15480.0
     ]
    },
-   "foreign_ratio": 2.55,
+   "foreign_ratio": 2.75,
    "foreign_ratio_history": {
     "dates": [
      "2026-03-26",
@@ -147303,7 +147321,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
      0.9,
@@ -147484,7 +147503,8 @@
      2.75,
      2.28,
      2.55,
-     2.55
+     2.75,
+     2.75
     ]
    },
    "error": null
@@ -147499,22 +147519,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 811.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 4.7,
-    "d5": 8.1,
-    "m1": 37.8,
-    "m3": -4.0,
+    "d1": -3.9,
+    "d5": 6.7,
+    "m1": 37.6,
+    "m3": -9.9,
     "m6": -50.0,
-    "y1": -69.9,
-    "ytd": -70.3
+    "y1": -69.8,
+    "ytd": -71.5
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -147773,10 +147792,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     20750.0,
      20200.0,
      20900.0,
      21150.0,
@@ -148035,13 +148054,13 @@
      6030.0,
      5770.0,
      6350.0,
-     6650.0
+     6650.0,
+     6390.0
     ]
    },
-   "foreign_ratio": 5.83,
+   "foreign_ratio": 5.79,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -148300,10 +148319,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     0.86,
      0.66,
      0.6,
      0.68,
@@ -148562,7 +148581,8 @@
      5.64,
      5.65,
      5.83,
-     5.83
+     5.79,
+     5.79
     ]
    },
    "error": null
@@ -148577,22 +148597,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.1,
-   "market_cap_krw_eok": 1030.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 4.7,
-    "d5": 7.3,
-    "m1": 44.3,
-    "m3": 42.9,
-    "m6": -12.5,
-    "y1": -62.8,
-    "ytd": -68.7
+    "d1": -5.0,
+    "d5": 1.7,
+    "m1": 32.4,
+    "m3": 38.4,
+    "m6": -16.3,
+    "y1": -65.1,
+    "ytd": -70.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -148851,10 +148870,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     22200.0,
      23100.0,
      23250.0,
      23550.0,
@@ -149113,13 +149132,13 @@
      7100.0,
      6650.0,
      7030.0,
-     7360.0
+     7360.0,
+     6990.0
     ]
    },
-   "foreign_ratio": 5.24,
+   "foreign_ratio": 5.1,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -149378,10 +149397,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     0.63,
      0.47,
      0.48,
      0.57,
@@ -149640,7 +149659,8 @@
      4.94,
      4.84,
      5.24,
-     5.24
+     5.1,
+     5.1
     ]
    },
    "error": null
@@ -149655,22 +149675,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 370.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -0.2,
-    "d5": -2.1,
-    "m1": -1.2,
-    "m3": -14.7,
-    "m6": -27.0,
-    "y1": -47.4,
-    "ytd": -51.4
+    "d1": 1.2,
+    "d5": 0.5,
+    "m1": 1.0,
+    "m3": -16.4,
+    "m6": -35.2,
+    "y1": -49.3,
+    "ytd": -50.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -149929,10 +149948,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     3415.0,
      3335.0,
      3450.0,
      3470.0,
@@ -150191,13 +150210,13 @@
      2105.0,
      2065.0,
      2070.0,
-     2065.0
+     2065.0,
+     2090.0
     ]
    },
-   "foreign_ratio": 4.43,
+   "foreign_ratio": 4.48,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -150456,10 +150475,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.88,
      3.8,
      4.22,
      4.23,
@@ -150718,7 +150737,8 @@
      4.41,
      4.41,
      4.43,
-     4.43
+     4.48,
+     4.48
     ]
    },
    "error": null
@@ -150735,8 +150755,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 22.5,
-   "market_cap_krw_eok": 224737.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -5.2,
@@ -151290,8 +151310,8 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.8,
-   "market_cap_krw_eok": 8449.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 5.2,
     "d5": 11.9,
@@ -151829,7 +151849,7 @@
      49000.0
     ]
    },
-   "foreign_ratio": 6.22,
+   "foreign_ratio": 6.28,
    "foreign_ratio_history": {
     "dates": [
      "2025-11-24",
@@ -152353,7 +152373,7 @@
      6.14,
      6.16,
      6.22,
-     6.22
+     6.28
     ]
    },
    "error": null
@@ -152370,22 +152390,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.4,
-   "market_cap_krw_eok": 4191.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 5.1,
-    "d5": 9.1,
-    "m1": 25.9,
-    "m3": 8.7,
-    "m6": -26.1,
-    "y1": -28.3,
-    "ytd": -36.9
+    "d1": -5.1,
+    "d5": 7.1,
+    "m1": 28.8,
+    "m3": 3.7,
+    "m6": -26.0,
+    "y1": -33.4,
+    "ytd": -40.1
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -152644,10 +152663,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     39950.0,
      43150.0,
      42900.0,
      42400.0,
@@ -152906,13 +152925,13 @@
      27000.0,
      25450.0,
      29600.0,
-     31100.0
+     31100.0,
+     29500.0
     ]
    },
-   "foreign_ratio": 3.66,
+   "foreign_ratio": 3.14,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -153171,10 +153190,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     3.23,
      3.29,
      2.98,
      3.01,
@@ -153433,7 +153452,8 @@
      3.34,
      3.34,
      3.66,
-     3.66
+     3.14,
+     3.14
     ]
    },
    "error": null
@@ -153450,22 +153470,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.3,
-   "market_cap_krw_eok": 2874.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 3.2,
-    "d5": 28.6,
-    "m1": 57.9,
-    "m3": 128.1,
-    "m6": 24.4,
-    "y1": -27.1,
-    "ytd": -26.0
+    "d1": -3.8,
+    "d5": 23.0,
+    "m1": 52.9,
+    "m3": 116.6,
+    "m6": 25.9,
+    "y1": -35.4,
+    "ytd": -28.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -153724,10 +153743,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     34400.0,
      35350.0,
      38000.0,
      33900.0,
@@ -153986,13 +154005,13 @@
      15100.0,
      16140.0,
      18260.0,
-     18840.0
+     18840.0,
+     18130.0
     ]
    },
-   "foreign_ratio": 5.75,
+   "foreign_ratio": 5.64,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -154251,10 +154270,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.2,
      1.42,
      1.77,
      1.32,
@@ -154513,7 +154532,8 @@
      6.13,
      6.14,
      5.75,
-     5.75
+     5.64,
+     5.64
     ]
    },
    "error": null
@@ -154529,8 +154549,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 9.5,
-   "market_cap_krw_eok": 94656.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 3.1,
     "d5": -11.3,
@@ -155083,22 +155103,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 97.0,
-   "market_cap_krw_eok": 970334.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.2,
-    "d5": -10.1,
-    "m1": -3.6,
-    "m3": -4.3,
-    "m6": 50.6,
-    "y1": 60.1,
-    "ytd": 80.9
+    "d1": 3.8,
+    "d5": -0.5,
+    "m1": -1.6,
+    "m3": 0.5,
+    "m6": 62.4,
+    "y1": 66.1,
+    "ytd": 87.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -155357,10 +155376,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     108.7,
      105.2,
      101.2,
      102.2,
@@ -155619,7 +155638,8 @@
      184.8,
      184.2,
      184.9,
-     182.7
+     182.7,
+     189.7
     ]
    },
    "foreign_ratio": null,
@@ -155638,8 +155658,8 @@
    "market": "DE",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 101.1,
-   "market_cap_krw_eok": 1011032.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.3,
     "d5": -4.6,
@@ -156191,22 +156211,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 69.2,
-   "market_cap_krw_eok": 691993.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -6.2,
-    "d5": 4.5,
-    "m1": 0.1,
-    "m3": -1.0,
-    "m6": 5.6,
-    "y1": -23.9,
-    "ytd": -15.3
+    "d1": -1.8,
+    "d5": -2.1,
+    "m1": -1.0,
+    "m3": -3.6,
+    "m6": 4.5,
+    "y1": -21.3,
+    "ytd": -16.8
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -156465,10 +156484,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     1789000.0,
      1627000.0,
      1651000.0,
      1646000.0,
@@ -156727,13 +156746,13 @@
      1460000.0,
      1447000.0,
      1520000.0,
-     1425000.0
+     1425000.0,
+     1400000.0
     ]
    },
-   "foreign_ratio": 12.52,
+   "foreign_ratio": 12.45,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -156992,10 +157011,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     4.17,
      4.07,
      4.19,
      12.76,
@@ -157254,7 +157273,8 @@
      12.51,
      12.52,
      12.52,
-     12.52
+     12.45,
+     12.45
     ]
    },
    "error": null
@@ -157269,8 +157289,8 @@
    "market": "CH",
    "country": "기타",
    "currency": "CHF",
-   "market_cap_krw_tril": 75.7,
-   "market_cap_krw_eok": 757008.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.8,
     "d5": -0.7,
@@ -157823,8 +157843,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 57.8,
-   "market_cap_krw_eok": 578234.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.2,
     "d5": -3.7,
@@ -158376,22 +158396,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 31.8,
-   "market_cap_krw_eok": 317677.8,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -1.8,
-    "d5": -7.5,
-    "m1": -5.6,
-    "m3": -7.2,
-    "m6": 45.2,
-    "y1": 12.2,
-    "ytd": 35.5
+    "d1": 5.6,
+    "d5": 1.7,
+    "m1": 0.6,
+    "m3": -0.9,
+    "m6": 55.5,
+    "y1": 21.8,
+    "ytd": 43.1
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -158650,10 +158669,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     31.94,
      31.3,
      31.16,
      31.72,
@@ -158912,7 +158931,8 @@
      45.72,
      45.06,
      44.9,
-     44.1
+     44.1,
+     46.56
     ]
    },
    "foreign_ratio": null,
@@ -158931,8 +158951,8 @@
    "market": "DE",
    "country": "기타",
    "currency": "EUR",
-   "market_cap_krw_tril": 24.1,
-   "market_cap_krw_eok": 240861.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -6.4,
@@ -159485,8 +159505,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 23.1,
-   "market_cap_krw_eok": 231191.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.9,
     "d5": -4.4,
@@ -160039,8 +160059,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 21.1,
-   "market_cap_krw_eok": 210871.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.1,
     "d5": -6.0,
@@ -160593,8 +160613,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 20.2,
-   "market_cap_krw_eok": 202469.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.9,
     "d5": -5.2,
@@ -161146,22 +161166,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 11.6,
-   "market_cap_krw_eok": 116453.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -4.3,
-    "d5": -8.7,
-    "m1": -4.3,
-    "m3": -8.8,
-    "m6": 141.6,
-    "y1": 119.4,
-    "ytd": 128.1
+    "d1": 8.4,
+    "d5": 7.1,
+    "m1": 6.8,
+    "m3": -2.2,
+    "m6": 173.9,
+    "y1": 142.5,
+    "ytd": 147.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -161420,10 +161439,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     15.17,
      15.02,
      14.91,
      15.21,
@@ -161682,7 +161701,8 @@
      29.6,
      28.28,
      30.5,
-     29.18
+     29.18,
+     31.64
     ]
    },
    "foreign_ratio": null,
@@ -161700,22 +161720,21 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 4.4,
-   "market_cap_krw_eok": 43997.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -2.0,
-    "d5": -0.9,
-    "m1": -16.7,
-    "m3": -29.9,
-    "m6": -0.3,
-    "y1": -42.7,
-    "ytd": -30.7
+    "d1": 1.6,
+    "d5": 3.0,
+    "m1": -15.0,
+    "m3": -27.8,
+    "m6": -2.1,
+    "y1": -39.7,
+    "ytd": -29.6
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-26",
      "2025-11-27",
      "2025-11-28",
      "2025-12-01",
@@ -161974,10 +161993,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     40.32,
      39.5,
      39.4,
      39.3,
@@ -162236,7 +162255,8 @@
      29.2,
      28.92,
      30.0,
-     29.4
+     29.4,
+     29.88
     ]
    },
    "foreign_ratio": null,
@@ -162254,8 +162274,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 414.6,
-   "market_cap_krw_eok": 4146176.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.6,
     "d5": -6.6,
@@ -162807,8 +162827,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 136.5,
-   "market_cap_krw_eok": 1364967.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.3,
     "d5": -6.5,
@@ -163360,8 +163380,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 105.5,
-   "market_cap_krw_eok": 1054635.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.4,
     "d5": -7.0,
@@ -163913,8 +163933,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 90.1,
-   "market_cap_krw_eok": 900799.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.3,
     "d5": -6.8,
@@ -164466,8 +164486,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 68.6,
-   "market_cap_krw_eok": 686187.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 2.0,
     "d5": -1.0,
@@ -165020,8 +165040,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 39.9,
-   "market_cap_krw_eok": 399349.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.0,
     "d5": -4.3,
@@ -165573,8 +165593,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 15.3,
-   "market_cap_krw_eok": 152968.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 4.5,
     "d5": 2.8,
@@ -166127,8 +166147,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 10.8,
-   "market_cap_krw_eok": 107662.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.5,
     "d5": -5.6,
@@ -166680,8 +166700,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.7,
-   "market_cap_krw_eok": 27433.9,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.5,
     "d5": -4.1,
@@ -167233,8 +167253,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.5,
-   "market_cap_krw_eok": 35384.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.9,
     "d5": -6.4,
@@ -167786,8 +167806,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 134.6,
-   "market_cap_krw_eok": 1345860.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.9,
     "d5": 0.7,
@@ -168339,8 +168359,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 30.8,
-   "market_cap_krw_eok": 308298.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.4,
     "d5": 2.6,
@@ -168892,8 +168912,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 16.8,
-   "market_cap_krw_eok": 168292.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.7,
     "d5": -7.9,
@@ -169445,8 +169465,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 14.3,
-   "market_cap_krw_eok": 142952.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 1.7,
     "d5": 3.5,
@@ -169998,8 +170018,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 15.2,
-   "market_cap_krw_eok": 152388.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.2,
     "d5": -1.5,
@@ -170551,8 +170571,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 7.6,
-   "market_cap_krw_eok": 76355.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.2,
     "d5": -0.1,
@@ -171104,8 +171124,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.2,
-   "market_cap_krw_eok": 31901.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -4.3,
     "d5": 0.7,
@@ -171657,8 +171677,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 4.3,
-   "market_cap_krw_eok": 42527.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.8,
     "d5": -6.5,
@@ -172210,8 +172230,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 4.7,
-   "market_cap_krw_eok": 46666.3,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.8,
     "d5": 1.0,
@@ -172763,8 +172783,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 3.0,
-   "market_cap_krw_eok": 30236.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.0,
     "d5": -5.3,
@@ -173316,8 +173336,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 4.6,
-   "market_cap_krw_eok": 46046.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.1,
     "d5": -0.9,
@@ -173869,8 +173889,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.2,
-   "market_cap_krw_eok": 22347.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.5,
     "d5": -3.9,
@@ -174422,8 +174442,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.2,
-   "market_cap_krw_eok": 2357.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.4,
     "d5": 11.9,
@@ -174975,8 +174995,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.5,
-   "market_cap_krw_eok": 4571.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -13.4,
     "d5": -18.7,
@@ -175528,8 +175548,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 4.7,
-   "market_cap_krw_eok": 47207.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.5,
     "d5": -6.6,
@@ -176081,8 +176101,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 6.9,
-   "market_cap_krw_eok": 69049.2,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 16.5,
     "d5": 27.9,
@@ -176634,8 +176654,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.3,
-   "market_cap_krw_eok": 23317.6,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 0.1,
     "d5": -7.1,
@@ -177187,8 +177207,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 2.3,
-   "market_cap_krw_eok": 22973.0,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -2.9,
     "d5": -13.8,
@@ -177740,18 +177760,18 @@
    "market": "HK",
    "country": "중국",
    "currency": "HKD",
-   "market_cap_krw_tril": 3.3,
-   "market_cap_krw_eok": 33204.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": -3.4,
-    "d5": -3.5,
-    "m1": -9.0,
-    "m3": -40.0,
-    "m6": -9.5,
-    "y1": -48.3,
-    "ytd": -13.9
+    "d1": 4.1,
+    "d5": 3.0,
+    "m1": -1.4,
+    "m3": -33.3,
+    "m6": 0.8,
+    "y1": -40.5,
+    "ytd": -10.4
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
@@ -177992,7 +178012,8 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
      29.98,
@@ -178232,7 +178253,8 @@
      32.84,
      32.62,
      33.5,
-     32.36
+     32.36,
+     33.68
     ]
    },
    "foreign_ratio": null,
@@ -178249,8 +178271,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 268.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.8,
     "d5": -6.0,
@@ -178802,22 +178824,21 @@
    "market": "KR",
    "country": "대한민국",
    "currency": "KRW",
-   "market_cap_krw_tril": 0.8,
-   "market_cap_krw_eok": 8351.1,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
-    "d1": 1.1,
-    "d5": 18.6,
-    "m1": 41.9,
-    "m3": 162.9,
-    "m6": 100.5,
-    "y1": -0.9,
-    "ytd": -25.9
+    "d1": -3.2,
+    "d5": 5.1,
+    "m1": 46.2,
+    "m3": 149.3,
+    "m6": 93.4,
+    "y1": -6.7,
+    "ytd": -28.3
    },
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "price_source": "yfinance",
    "price_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -179076,10 +179097,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "close": [
-     66500.0,
      69800.0,
      80000.0,
      76200.0,
@@ -179338,13 +179359,13 @@
      71700.0,
      67500.0,
      74400.0,
-     75200.0
+     75200.0,
+     72800.0
     ]
    },
-   "foreign_ratio": 3.8,
+   "foreign_ratio": 3.19,
    "foreign_ratio_history": {
     "dates": [
-     "2025-11-24",
      "2025-11-25",
      "2025-11-26",
      "2025-11-27",
@@ -179603,10 +179624,10 @@
      "2026-12-10",
      "2026-12-11",
      "2026-12-14",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
     "values": [
-     1.22,
      1.58,
      3.88,
      3.0,
@@ -179865,7 +179886,8 @@
      3.89,
      4.03,
      3.8,
-     3.8
+     3.19,
+     3.19
     ]
    },
    "error": null
@@ -179880,8 +179902,8 @@
    "market": "SE",
    "country": "기타",
    "currency": "SEK",
-   "market_cap_krw_tril": 3.1,
-   "market_cap_krw_eok": 30590.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -0.3,
     "d5": -2.0,
@@ -180433,8 +180455,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 2.0,
-   "market_cap_krw_eok": 19701.5,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -1.0,
     "d5": -0.6,
@@ -180986,8 +181008,8 @@
    "market": "US",
    "country": "기타(미국)",
    "currency": "USD",
-   "market_cap_krw_tril": 1.5,
-   "market_cap_krw_eok": 15392.4,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": -3.2,
     "d5": 2.3,
@@ -181539,8 +181561,8 @@
    "market": "US",
    "country": "미국",
    "currency": "USD",
-   "market_cap_krw_tril": 0.0,
-   "market_cap_krw_eok": 174.7,
+   "market_cap_krw_tril": null,
+   "market_cap_krw_eok": null,
    "returns": {
     "d1": 13.9,
     "d5": 3.7,
