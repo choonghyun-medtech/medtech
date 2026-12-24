@@ -66,7 +66,7 @@ from company_names import glossary_text, normalize_text
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 MAX_QUARTERS_PER_TICKER = 8
 
-# SEC EDGAR 공시 대상 22개사(캘린더 18개사 + 컨콜 전용 4개사) — https://www.sec.gov/files/company_tickers.json로 확인한
+# SEC EDGAR 공시 대상 23개사(캘린더 18개사 + 컨콜 전용 5개사) — https://www.sec.gov/files/company_tickers.json로 확인한
 # CIK(10자리 0 패딩). form은 대부분 "8-K"(미국 국내 상장사), InMode만 "6-K"(외국민간발행인).
 EDGAR_SOURCES = {
     "SYK":  {"name": "Stryker",              "cik": "0000310764", "form": "8-K"},
@@ -95,6 +95,9 @@ EDGAR_SOURCES = {
     # 분기 표기가 회계연도 기준(예: 11월 발표 = FY2026 4분기) — MDT처럼 TIKR 제목도 같은 기준이라 그대로 맞는다.
     "HNGE": {"name": "Hinge Health",          "cik": "0001673743", "form": "8-K"},
     "TWST": {"name": "Twist Bioscience",      "cik": "0001581280", "form": "8-K"},
+    # 2026-12-24: 컨콜 전용 추가(캘린더에는 넣지 않음). data.sec.gov submissions로 사명 "GRAIL, Inc."·
+    # 티커 GRAL·12월 결산·분기마다 8-K(2.02) 실적 공시 이력 확인.
+    "GRAL": {"name": "GRAIL",                 "cik": "0001699031", "form": "8-K"},
 }
 
 # SEC는 자동화 요청(특히 data.sec.gov)에 "이름 연락처이메일" 형식의 식별 가능한
