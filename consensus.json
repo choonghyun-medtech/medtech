@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:36:48Z",
+ "updated": "2026-12-29T03:29:30Z",
  "count": 271,
  "ok_count": 270,
  "stocks": [
@@ -14,8 +14,8 @@
    "target_price_high": 500.0,
    "target_price_low": 250.0,
    "analyst_count": 21,
-   "per_fwd": 18.645128,
-   "eps_fwd": 22.01111,
+   "per_fwd": 18.559431,
+   "eps_fwd": 22.21512,
    "earnings": {
     "annual": [
      {
@@ -78,7 +78,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -92,8 +92,8 @@
    "target_price_high": 850.0,
    "target_price_low": 590.0,
    "analyst_count": 28,
-   "per_fwd": 26.209509,
-   "eps_fwd": 27.78648,
+   "per_fwd": 26.175938,
+   "eps_fwd": 27.78315,
    "earnings": {
     "annual": [
      {
@@ -188,7 +188,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -202,7 +202,7 @@
    "target_price_high": 130.0,
    "target_price_low": 100.0,
    "analyst_count": 27,
-   "per_fwd": 18.213207,
+   "per_fwd": 18.127224,
    "eps_fwd": 5.93141,
    "earnings": {
     "annual": [
@@ -298,7 +298,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -312,7 +312,7 @@
    "target_price_high": 310.0,
    "target_price_low": 220.0,
    "analyst_count": 23,
-   "per_fwd": 25.707138,
+   "per_fwd": 25.665276,
    "eps_fwd": 9.31609,
    "earnings": {
     "annual": [
@@ -408,7 +408,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -422,8 +422,8 @@
    "target_price_high": 310.0,
    "target_price_low": 235.0,
    "analyst_count": 16,
-   "per_fwd": 22.6308,
-   "eps_fwd": 11.98411,
+   "per_fwd": 22.646568,
+   "eps_fwd": 11.98504,
    "earnings": {
     "annual": [
      {
@@ -518,7 +518,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -532,8 +532,8 @@
    "target_price_high": 450.0,
    "target_price_low": 347.0,
    "analyst_count": 17,
-   "per_fwd": 19.45397,
-   "eps_fwd": 19.59857,
+   "per_fwd": 19.517324,
+   "eps_fwd": 19.60361,
    "earnings": {
     "annual": [
      {
@@ -628,7 +628,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -642,7 +642,7 @@
    "target_price_high": 450.0,
    "target_price_low": 280.0,
    "analyst_count": 4,
-   "per_fwd": 34.921406,
+   "per_fwd": 35.184383,
    "eps_fwd": 10.115,
    "earnings": {
     "annual": [
@@ -738,7 +738,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -752,8 +752,8 @@
    "target_price_high": 106.0,
    "target_price_low": 84.0,
    "analyst_count": 13,
-   "per_fwd": 20.6528,
-   "eps_fwd": 4.67249,
+   "per_fwd": 20.882431,
+   "eps_fwd": 4.63787,
    "earnings": {
     "annual": [
      {
@@ -816,7 +816,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -830,7 +830,7 @@
    "target_price_high": 53.0,
    "target_price_low": 40.0,
    "analyst_count": 11,
-   "per_fwd": 18.284918,
+   "per_fwd": 18.176302,
    "eps_fwd": 2.66996,
    "earnings": {
     "annual": [
@@ -926,7 +926,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -934,13 +934,13 @@
    "name": "시스멕스",
    "market": "JP",
    "source": "yfinance",
-   "opinion": "none",
-   "opinion_score": null,
-   "target_price": 2331.5386,
+   "opinion": "buy",
+   "opinion_score": 2.08333,
+   "target_price": 2309.1667,
    "target_price_high": 3300.0,
    "target_price_low": 1500.0,
-   "analyst_count": 13,
-   "per_fwd": 21.16547,
+   "analyst_count": 12,
+   "per_fwd": 21.037968,
    "eps_fwd": 105.88,
    "earnings": {
     "annual": [
@@ -971,18 +971,18 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 552567551470.0,
+      "revenue": 552514847430.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 68.68506
+      "eps": 68.13824
      },
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 577450258740.0,
+      "revenue": 577504446960.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 83.79292
+      "eps": 82.57566
      }
     ],
     "quarterly": [
@@ -1021,7 +1021,7 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 138207375000.0,
+      "revenue": 138022714290.0,
       "operating_income": null,
       "net_income": null,
       "eps": 20.14485
@@ -1029,14 +1029,14 @@
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 144362812500.0,
+      "revenue": 144857500000.0,
       "operating_income": null,
       "net_income": null,
       "eps": 18.00136
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1050,7 +1050,7 @@
    "target_price_high": 105.0,
    "target_price_low": 55.0,
    "analyst_count": 14,
-   "per_fwd": 18.357954,
+   "per_fwd": 18.380964,
    "eps_fwd": 4.3458,
    "earnings": {
     "annual": [
@@ -1130,7 +1130,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1144,7 +1144,7 @@
    "target_price_high": 8.5,
    "target_price_low": 2.25,
    "analyst_count": 5,
-   "per_fwd": -4.895522,
+   "per_fwd": -4.8358207,
    "eps_fwd": -0.335,
    "earnings": {
     "annual": [
@@ -1240,7 +1240,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1374,7 +1374,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1388,7 +1388,7 @@
    "target_price_high": 29.0,
    "target_price_low": 21.62,
    "analyst_count": 2,
-   "per_fwd": 12.704348,
+   "per_fwd": 12.730435,
    "eps_fwd": 1.15,
    "earnings": {
     "annual": [
@@ -1484,7 +1484,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1498,8 +1498,8 @@
    "target_price_high": 20.0,
    "target_price_low": 8.0,
    "analyst_count": 3,
-   "per_fwd": 6.400608,
-   "eps_fwd": 1.3155,
+   "per_fwd": 11.339284,
+   "eps_fwd": 0.70463,
    "earnings": {
     "annual": [
      {
@@ -1594,7 +1594,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1680,7 +1680,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1766,7 +1766,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1852,7 +1852,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -1938,7 +1938,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2024,7 +2024,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2110,7 +2110,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2124,8 +2124,8 @@
    "target_price_high": 480.0,
    "target_price_low": 280.0,
    "analyst_count": 23,
-   "per_fwd": -660.3623,
-   "eps_fwd": -0.47533,
+   "per_fwd": -565.7837,
+   "eps_fwd": -0.54436,
    "earnings": {
     "annual": [
      {
@@ -2220,7 +2220,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2234,7 +2234,7 @@
    "target_price_high": 225.0,
    "target_price_low": 167.0,
    "analyst_count": 21,
-   "per_fwd": 24.57949,
+   "per_fwd": 24.511858,
    "eps_fwd": 7.54084,
    "earnings": {
     "annual": [
@@ -2330,7 +2330,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2344,8 +2344,8 @@
    "target_price_high": 310.0,
    "target_price_low": 165.0,
    "analyst_count": 21,
-   "per_fwd": 37.648045,
-   "eps_fwd": 6.18226,
+   "per_fwd": 37.876778,
+   "eps_fwd": 6.18268,
    "earnings": {
     "annual": [
      {
@@ -2440,7 +2440,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2454,7 +2454,7 @@
    "target_price_high": 240.0,
    "target_price_low": 105.0,
    "analyst_count": 26,
-   "per_fwd": -571.5095,
+   "per_fwd": -567.38116,
    "eps_fwd": -0.30884,
    "earnings": {
     "annual": [
@@ -2550,7 +2550,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2564,7 +2564,7 @@
    "target_price_high": 120.0,
    "target_price_low": 63.0,
    "analyst_count": 19,
-   "per_fwd": 7158.0645,
+   "per_fwd": 7074.194,
    "eps_fwd": 0.0093,
    "earnings": {
     "annual": [
@@ -2660,7 +2660,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2770,7 +2770,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2784,8 +2784,8 @@
    "target_price_high": 80.0,
    "target_price_low": 50.0,
    "analyst_count": 15,
-   "per_fwd": 279.5563,
-   "eps_fwd": 0.25333,
+   "per_fwd": 816.7763,
+   "eps_fwd": 0.08667,
    "earnings": {
     "annual": [
      {
@@ -2880,7 +2880,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -2894,7 +2894,7 @@
    "target_price_high": 155.0,
    "target_price_low": 100.0,
    "analyst_count": 9,
-   "per_fwd": -11.201132,
+   "per_fwd": -10.963205,
    "eps_fwd": -8.06972,
    "earnings": {
     "annual": [
@@ -2990,7 +2990,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3004,7 +3004,7 @@
    "target_price_high": 36.0,
    "target_price_low": 30.0,
    "analyst_count": 7,
-   "per_fwd": -681.3799,
+   "per_fwd": -676.8802,
    "eps_fwd": -0.04667,
    "earnings": {
     "annual": [
@@ -3100,7 +3100,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3114,8 +3114,8 @@
    "target_price_high": 60.0,
    "target_price_low": 27.0,
    "analyst_count": 10,
-   "per_fwd": 22.34565,
-   "eps_fwd": 1.55556,
+   "per_fwd": 22.586271,
+   "eps_fwd": 1.50224,
    "earnings": {
     "annual": [
      {
@@ -3210,7 +3210,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3224,7 +3224,7 @@
    "target_price_high": 90.0,
    "target_price_low": 65.0,
    "analyst_count": 7,
-   "per_fwd": 45.687767,
+   "per_fwd": 44.253166,
    "eps_fwd": 1.185,
    "earnings": {
     "annual": [
@@ -3320,7 +3320,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3334,8 +3334,8 @@
    "target_price_high": 110.0,
    "target_price_low": 90.0,
    "analyst_count": 9,
-   "per_fwd": 53.743088,
-   "eps_fwd": 1.5375,
+   "per_fwd": 52.363712,
+   "eps_fwd": 1.55222,
    "earnings": {
     "annual": [
      {
@@ -3430,7 +3430,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3444,7 +3444,7 @@
    "target_price_high": 51.14,
    "target_price_low": 51.14,
    "analyst_count": 1,
-   "per_fwd": 221.4375,
+   "per_fwd": 225.625,
    "eps_fwd": 0.16,
    "earnings": {
     "annual": [
@@ -3540,7 +3540,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3554,7 +3554,7 @@
    "target_price_high": 35.0,
    "target_price_low": 20.0,
    "analyst_count": 12,
-   "per_fwd": 59.03987,
+   "per_fwd": 58.55594,
    "eps_fwd": 0.30996,
    "earnings": {
     "annual": [
@@ -3650,7 +3650,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3728,7 +3728,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3742,7 +3742,7 @@
    "target_price_high": 21.0,
    "target_price_low": 17.0,
    "analyst_count": 5,
-   "per_fwd": -4.132,
+   "per_fwd": -4.124,
    "eps_fwd": -2.5,
    "earnings": {
     "annual": [
@@ -3822,7 +3822,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3836,7 +3836,7 @@
    "target_price_high": 60.0,
    "target_price_low": 40.0,
    "analyst_count": 10,
-   "per_fwd": -53.421055,
+   "per_fwd": -52.47689,
    "eps_fwd": -0.65667,
    "earnings": {
     "annual": [
@@ -3932,7 +3932,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -3946,8 +3946,8 @@
    "target_price_high": 3.0,
    "target_price_low": 1.5,
    "analyst_count": 7,
-   "per_fwd": -4.179416,
-   "eps_fwd": -0.40197,
+   "per_fwd": -4.43459,
+   "eps_fwd": -0.40139,
    "earnings": {
     "annual": [
      {
@@ -4042,7 +4042,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4056,8 +4056,8 @@
    "target_price_high": 8.0,
    "target_price_low": 4.25,
    "analyst_count": 8,
-   "per_fwd": -8.558906,
-   "eps_fwd": -0.67532,
+   "per_fwd": -8.061021,
+   "eps_fwd": -0.69222,
    "earnings": {
     "annual": [
      {
@@ -4122,8 +4122,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 190700000.0,
-      "operating_income": -38900000.0,
-      "net_income": -43200000.0,
+      "operating_income": null,
+      "net_income": null,
       "eps": -0.46
      },
      {
@@ -4152,7 +4152,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4238,7 +4238,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4252,7 +4252,7 @@
    "target_price_high": 4.0,
    "target_price_low": 3.0,
    "analyst_count": 3,
-   "per_fwd": -1.8897058,
+   "per_fwd": -1.8088236,
    "eps_fwd": -1.36,
    "earnings": {
     "annual": [
@@ -4348,7 +4348,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4450,7 +4450,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4536,7 +4536,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4550,7 +4550,7 @@
    "target_price_high": 143.0,
    "target_price_low": 90.0,
    "analyst_count": 19,
-   "per_fwd": 30.216633,
+   "per_fwd": 30.471195,
    "eps_fwd": 3.9283,
    "earnings": {
     "annual": [
@@ -4614,7 +4614,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4628,7 +4628,7 @@
    "target_price_high": 210.0,
    "target_price_low": 158.0,
    "analyst_count": 14,
-   "per_fwd": 12.014146,
+   "per_fwd": 11.908065,
    "eps_fwd": 12.25472,
    "earnings": {
     "annual": [
@@ -4724,7 +4724,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4738,8 +4738,8 @@
    "target_price_high": 110.0,
    "target_price_low": 68.0,
    "analyst_count": 15,
-   "per_fwd": 14.47019,
-   "eps_fwd": 5.97988,
+   "per_fwd": 14.372546,
+   "eps_fwd": 5.98363,
    "earnings": {
     "annual": [
      {
@@ -4834,7 +4834,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4848,8 +4848,8 @@
    "target_price_high": 32.0,
    "target_price_low": 23.0,
    "analyst_count": 13,
-   "per_fwd": 14.111576,
-   "eps_fwd": 1.67026,
+   "per_fwd": 14.086443,
+   "eps_fwd": 1.67324,
    "earnings": {
     "annual": [
      {
@@ -4944,7 +4944,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -4958,7 +4958,7 @@
    "target_price_high": 24.0,
    "target_price_low": 16.5,
    "analyst_count": 3,
-   "per_fwd": 18.85577,
+   "per_fwd": 18.865387,
    "eps_fwd": 1.04,
    "earnings": {
     "annual": [
@@ -5054,7 +5054,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5068,7 +5068,7 @@
    "target_price_high": 14.0,
    "target_price_low": 8.0,
    "analyst_count": 15,
-   "per_fwd": 6.506252,
+   "per_fwd": 6.543836,
    "eps_fwd": 1.19731,
    "earnings": {
     "annual": [
@@ -5164,7 +5164,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5178,7 +5178,7 @@
    "target_price_high": 118.0,
    "target_price_low": 92.22,
    "analyst_count": 10,
-   "per_fwd": 23.105413,
+   "per_fwd": 23.162748,
    "eps_fwd": 3.48836,
    "earnings": {
     "annual": [
@@ -5242,7 +5242,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5256,7 +5256,7 @@
    "target_price_high": 10.0,
    "target_price_low": 10.0,
    "analyst_count": 1,
-   "per_fwd": 6.345794,
+   "per_fwd": 6.289719,
    "eps_fwd": 1.07,
    "earnings": {
     "annual": [
@@ -5320,7 +5320,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5438,7 +5438,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5556,7 +5556,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5642,7 +5642,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5706,7 +5706,7 @@
       "revenue_eok": 2137.5,
       "operating_income_eok": 313.5,
       "net_income_eok": 293.5,
-      "eps": 2188
+      "eps": 2293
      },
      {
       "period": "2028.12",
@@ -5714,7 +5714,7 @@
       "revenue_eok": 2460.0,
       "operating_income_eok": 340.0,
       "net_income_eok": 320.0,
-      "eps": 2385
+      "eps": 2504
      }
     ],
     "quarterly": [
@@ -5760,7 +5760,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5846,7 +5846,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -5856,11 +5856,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.64706,
-   "target_price": 216.20627,
-   "target_price_high": 277.4496,
-   "target_price_low": 141.38185,
+   "target_price": 217.07118,
+   "target_price_high": 278.5595,
+   "target_price_low": 141.94745,
    "analyst_count": 17,
-   "per_fwd": 33.484303,
+   "per_fwd": 33.46617,
    "eps_fwd": 5.514524,
    "earnings": {
     "annual": [
@@ -5924,7 +5924,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6058,7 +6058,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6072,7 +6072,7 @@
    "target_price_high": 105.0,
    "target_price_low": 90.0,
    "analyst_count": 10,
-   "per_fwd": -299.04547,
+   "per_fwd": -297.0909,
    "eps_fwd": -0.22,
    "earnings": {
     "annual": [
@@ -6168,7 +6168,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6302,7 +6302,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6316,7 +6316,7 @@
    "target_price_high": 22.0,
    "target_price_low": 19.0,
    "analyst_count": 4,
-   "per_fwd": 20.694426,
+   "per_fwd": 21.045946,
    "eps_fwd": 0.88188,
    "earnings": {
     "annual": [
@@ -6412,7 +6412,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6546,7 +6546,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6664,7 +6664,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6678,7 +6678,7 @@
    "target_price_high": 14.0,
    "target_price_low": 13.0,
    "analyst_count": 3,
-   "per_fwd": 8.998528,
+   "per_fwd": 8.94698,
    "eps_fwd": 1.358,
    "earnings": {
     "annual": [
@@ -6774,7 +6774,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6892,7 +6892,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -6906,7 +6906,7 @@
    "target_price_high": 20.0,
    "target_price_low": 12.0,
    "analyst_count": 5,
-   "per_fwd": 26.12174,
+   "per_fwd": 25.634783,
    "eps_fwd": 0.2875,
    "earnings": {
     "annual": [
@@ -7002,7 +7002,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7080,7 +7080,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7214,7 +7214,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7300,7 +7300,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7434,7 +7434,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7448,7 +7448,7 @@
    "target_price_high": 2.0,
    "target_price_low": 1.0,
    "analyst_count": 3,
-   "per_fwd": -6.922308,
+   "per_fwd": -6.7430773,
    "eps_fwd": -0.13,
    "earnings": {
     "annual": [
@@ -7544,7 +7544,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7630,7 +7630,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7640,11 +7640,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 4.4983807,
-   "target_price_high": 4.4983807,
-   "target_price_low": 4.4983807,
+   "target_price": 4.4994254,
+   "target_price_high": 4.4994254,
+   "target_price_low": 4.4994254,
    "analyst_count": 1,
-   "per_fwd": 2.384861,
+   "per_fwd": 2.3252392,
    "eps_fwd": 0.6708987,
    "earnings": {
     "annual": [
@@ -7708,7 +7708,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7826,7 +7826,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7912,7 +7912,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -7926,7 +7926,7 @@
    "target_price_high": 24.0,
    "target_price_low": 5.0,
    "analyst_count": 7,
-   "per_fwd": 2.8794641,
+   "per_fwd": 2.9017856,
    "eps_fwd": 4.48,
    "earnings": {
     "annual": [
@@ -8022,7 +8022,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8124,7 +8124,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8258,7 +8258,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8344,7 +8344,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8358,8 +8358,8 @@
    "target_price_high": 520.0,
    "target_price_low": 390.0,
    "analyst_count": 23,
-   "per_fwd": 29.741697,
-   "eps_fwd": 15.33201,
+   "per_fwd": 29.687082,
+   "eps_fwd": 15.37369,
    "earnings": {
     "annual": [
      {
@@ -8422,7 +8422,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8436,7 +8436,7 @@
    "target_price_high": 145.0,
    "target_price_low": 70.0,
    "analyst_count": 29,
-   "per_fwd": 25.486862,
+   "per_fwd": 25.053389,
    "eps_fwd": 4.08328,
    "earnings": {
     "annual": [
@@ -8532,7 +8532,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8546,8 +8546,8 @@
    "target_price_high": 766.0,
    "target_price_low": 520.0,
    "analyst_count": 25,
-   "per_fwd": 19.056248,
-   "eps_fwd": 32.13959,
+   "per_fwd": 18.632555,
+   "eps_fwd": 32.41799,
    "earnings": {
     "annual": [
      {
@@ -8642,7 +8642,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8776,7 +8776,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8910,7 +8910,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -8924,7 +8924,7 @@
    "target_price_high": 140.0,
    "target_price_low": 110.0,
    "analyst_count": 16,
-   "per_fwd": 22.915682,
+   "per_fwd": 22.99434,
    "eps_fwd": 4.19538,
    "earnings": {
     "annual": [
@@ -9020,7 +9020,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9154,7 +9154,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9288,7 +9288,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9422,7 +9422,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9540,7 +9540,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9554,7 +9554,7 @@
    "target_price_high": 988.72,
    "target_price_low": 988.72,
    "analyst_count": 1,
-   "per_fwd": 21.046728,
+   "per_fwd": 20.261683,
    "eps_fwd": 26.75,
    "earnings": {
     "annual": [
@@ -9650,7 +9650,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9664,7 +9664,7 @@
    "target_price_high": 12.48,
    "target_price_low": 12.48,
    "analyst_count": 1,
-   "per_fwd": 4.60177,
+   "per_fwd": 4.5929203,
    "eps_fwd": 1.13,
    "earnings": {
     "annual": [
@@ -9760,7 +9760,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9870,7 +9870,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -9980,7 +9980,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10090,7 +10090,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10200,7 +10200,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10318,7 +10318,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10404,7 +10404,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10418,7 +10418,7 @@
    "target_price_high": 55.0,
    "target_price_low": 39.0,
    "analyst_count": 18,
-   "per_fwd": 17.623524,
+   "per_fwd": 17.726898,
    "eps_fwd": 2.61185,
    "earnings": {
     "annual": [
@@ -10514,7 +10514,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10528,7 +10528,7 @@
    "target_price_high": 5700.0,
    "target_price_low": 4300.0,
    "analyst_count": 10,
-   "per_fwd": 13.920384,
+   "per_fwd": 13.727276,
    "eps_fwd": 362.49,
    "earnings": {
     "annual": [
@@ -10624,7 +10624,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10638,7 +10638,7 @@
    "target_price_high": 100.43,
    "target_price_low": 75.0,
    "analyst_count": 23,
-   "per_fwd": 14.4903,
+   "per_fwd": 14.630419,
    "eps_fwd": 5.4954,
    "earnings": {
     "annual": [
@@ -10734,7 +10734,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10748,7 +10748,7 @@
    "target_price_high": 300.0,
    "target_price_low": 207.0,
    "analyst_count": 15,
-   "per_fwd": 23.238867,
+   "per_fwd": 23.260563,
    "eps_fwd": 7.83515,
    "earnings": {
     "annual": [
@@ -10844,7 +10844,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10858,7 +10858,7 @@
    "target_price_high": 915.0,
    "target_price_low": 648.0,
    "analyst_count": 13,
-   "per_fwd": 24.069946,
+   "per_fwd": 24.050108,
    "eps_fwd": 27.72129,
    "earnings": {
     "annual": [
@@ -10954,7 +10954,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -10968,7 +10968,7 @@
    "target_price_high": 5000.0,
    "target_price_low": 3500.0,
    "analyst_count": 12,
-   "per_fwd": 14.272031,
+   "per_fwd": 14.355747,
    "eps_fwd": 298.62604,
    "earnings": {
     "annual": [
@@ -11064,7 +11064,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11078,8 +11078,8 @@
    "target_price_high": 41.0,
    "target_price_low": 25.0,
    "analyst_count": 5,
-   "per_fwd": 14.779422,
-   "eps_fwd": 1.97572,
+   "per_fwd": 14.838228,
+   "eps_fwd": 1.96789,
    "earnings": {
     "annual": [
      {
@@ -11174,7 +11174,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11188,7 +11188,7 @@
    "target_price_high": 180.0,
    "target_price_low": 135.0,
    "analyst_count": 14,
-   "per_fwd": 33.227074,
+   "per_fwd": 32.51212,
    "eps_fwd": 3.56667,
    "earnings": {
     "annual": [
@@ -11284,7 +11284,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11298,7 +11298,7 @@
    "target_price_high": 6700.0,
    "target_price_low": 4000.0,
    "analyst_count": 11,
-   "per_fwd": 24.106436,
+   "per_fwd": 24.358078,
    "eps_fwd": 214.59,
    "earnings": {
     "annual": [
@@ -11379,22 +11379,22 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 161205081510.0,
+      "revenue": 161573800060.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 51.3521
+      "eps": 52.93701
      },
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 184698775770.0,
+      "revenue": 184330057220.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 62.09554
+      "eps": 64.03564
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11408,7 +11408,7 @@
    "target_price_high": 115.0,
    "target_price_low": 102.5,
    "analyst_count": 6,
-   "per_fwd": 15.397332,
+   "per_fwd": 15.40635,
    "eps_fwd": 6.65375,
    "earnings": {
     "annual": [
@@ -11504,7 +11504,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11518,7 +11518,7 @@
    "target_price_high": 105.0,
    "target_price_low": 83.0,
    "analyst_count": 8,
-   "per_fwd": 66.96809,
+   "per_fwd": 66.12766,
    "eps_fwd": 0.94,
    "earnings": {
     "annual": [
@@ -11614,7 +11614,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11628,7 +11628,7 @@
    "target_price_high": 15.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -87.38461,
+   "per_fwd": -77.07693,
    "eps_fwd": -0.065,
    "earnings": {
     "annual": [
@@ -11724,7 +11724,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11738,7 +11738,7 @@
    "target_price_high": 700.0,
    "target_price_low": 550.0,
    "analyst_count": 6,
-   "per_fwd": 12.398255,
+   "per_fwd": 12.570599,
    "eps_fwd": 48.16,
    "earnings": {
     "annual": [
@@ -11834,7 +11834,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -11848,7 +11848,7 @@
    "target_price_high": 18.9,
    "target_price_low": 18.9,
    "analyst_count": 2,
-   "per_fwd": 17.121494,
+   "per_fwd": 17.112148,
    "eps_fwd": 1.07,
    "earnings": {
     "annual": [
@@ -11944,7 +11944,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12062,7 +12062,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12076,7 +12076,7 @@
    "target_price_high": 0.6,
    "target_price_low": 0.4,
    "analyst_count": 2,
-   "per_fwd": 8.872799,
+   "per_fwd": 8.801817,
    "eps_fwd": 0.03522,
    "earnings": {
     "annual": [
@@ -12172,7 +12172,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12186,7 +12186,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": -0.5064,
+   "per_fwd": -0.4328,
    "eps_fwd": -0.25,
    "earnings": {
     "annual": [
@@ -12282,7 +12282,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12296,7 +12296,7 @@
    "target_price_high": 1795.0,
    "target_price_low": 960.0,
    "analyst_count": 30,
-   "per_fwd": 26.524265,
+   "per_fwd": 26.454113,
    "eps_fwd": 50.88963,
    "earnings": {
     "annual": [
@@ -12392,7 +12392,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12402,12 +12402,12 @@
    "source": "yfinance",
    "opinion": "hold",
    "opinion_score": 2.85714,
-   "target_price": 45.041264,
-   "target_price_high": 62.388527,
-   "target_price_low": 38.392918,
+   "target_price": 44.90864,
+   "target_price_high": 62.204823,
+   "target_price_low": 38.27987,
    "analyst_count": 13,
-   "per_fwd": 11.277059,
-   "eps_fwd": 3.512441,
+   "per_fwd": 11.62631,
+   "eps_fwd": 3.487779,
    "earnings": {
     "annual": [
      {
@@ -12502,7 +12502,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12516,7 +12516,7 @@
    "target_price_high": 115.0,
    "target_price_low": 78.0,
    "analyst_count": 27,
-   "per_fwd": 25.986597,
+   "per_fwd": 26.03117,
    "eps_fwd": 3.14085,
    "earnings": {
     "annual": [
@@ -12612,7 +12612,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12626,8 +12626,8 @@
    "target_price_high": 200.0,
    "target_price_low": 110.0,
    "analyst_count": 25,
-   "per_fwd": 18.166943,
-   "eps_fwd": 7.92098,
+   "per_fwd": 18.201141,
+   "eps_fwd": 7.9039,
    "earnings": {
     "annual": [
      {
@@ -12722,7 +12722,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12736,7 +12736,7 @@
    "target_price_high": 24.0,
    "target_price_low": 23.12,
    "analyst_count": 3,
-   "per_fwd": 19.152544,
+   "per_fwd": 19.242939,
    "eps_fwd": 0.885,
    "earnings": {
     "annual": [
@@ -12832,7 +12832,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12846,7 +12846,7 @@
    "target_price_high": 50.0,
    "target_price_low": 18.0,
    "analyst_count": 21,
-   "per_fwd": 202.45981,
+   "per_fwd": 202.10501,
    "eps_fwd": 0.08456,
    "earnings": {
     "annual": [
@@ -12942,7 +12942,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -12956,7 +12956,7 @@
    "target_price_high": 30.4,
    "target_price_low": 18.0,
    "analyst_count": 14,
-   "per_fwd": -11.824325,
+   "per_fwd": -11.6081085,
    "eps_fwd": -2.22,
    "earnings": {
     "annual": [
@@ -13052,7 +13052,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13066,7 +13066,7 @@
    "target_price_high": 20.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -6.0309005,
+   "per_fwd": -5.55674,
    "eps_fwd": -1.877,
    "earnings": {
     "annual": [
@@ -13162,7 +13162,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13176,7 +13176,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": 10.991958,
+   "per_fwd": 10.857909,
    "eps_fwd": 11.19,
    "earnings": {
     "annual": [
@@ -13240,7 +13240,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13250,11 +13250,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 10.5672,
-   "target_price_high": 12.265269,
-   "target_price_low": 8.869131,
+   "target_price": 10.579815,
+   "target_price_high": 12.279912,
+   "target_price_low": 8.879719,
    "analyst_count": 2,
-   "per_fwd": 18.879707,
+   "per_fwd": 18.681124,
    "eps_fwd": 0.35249487,
    "earnings": {
     "annual": [
@@ -13318,7 +13318,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13404,7 +13404,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13538,7 +13538,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13552,7 +13552,7 @@
    "target_price_high": 320.0,
    "target_price_low": 220.0,
    "analyst_count": 22,
-   "per_fwd": 22.921984,
+   "per_fwd": 23.043816,
    "eps_fwd": 11.2451,
    "earnings": {
     "annual": [
@@ -13648,7 +13648,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13662,8 +13662,8 @@
    "target_price_high": 280.0,
    "target_price_low": 139.0,
    "analyst_count": 23,
-   "per_fwd": 20.485907,
-   "eps_fwd": 7.74923,
+   "per_fwd": 20.133068,
+   "eps_fwd": 7.88007,
    "earnings": {
     "annual": [
      {
@@ -13726,7 +13726,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13736,11 +13736,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.47059,
-   "target_price": 31082.354,
+   "target_price": 31141.176,
    "target_price_high": 40000.0,
    "target_price_low": 24000.0,
    "analyst_count": 17,
-   "per_fwd": 36.058784,
+   "per_fwd": 36.761368,
    "eps_fwd": 683.19,
    "earnings": {
     "annual": [
@@ -13771,18 +13771,18 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 1052913045010.0,
+      "revenue": 1052441689420.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 843.68616
+      "eps": 844.8543
      },
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 1152009907410.0,
+      "revenue": 1153176574080.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 973.4711
+      "eps": 976.0164
      }
     ],
     "quarterly": [
@@ -13836,7 +13836,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13850,7 +13850,7 @@
    "target_price_high": 103.0,
    "target_price_low": 59.0,
    "analyst_count": 17,
-   "per_fwd": 20.414505,
+   "per_fwd": 20.367891,
    "eps_fwd": 3.86147,
    "earnings": {
     "annual": [
@@ -13946,7 +13946,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -13960,7 +13960,7 @@
    "target_price_high": 79.0,
    "target_price_low": 59.0,
    "analyst_count": 15,
-   "per_fwd": 12.07457,
+   "per_fwd": 11.968276,
    "eps_fwd": 4.8921,
    "earnings": {
     "annual": [
@@ -14056,7 +14056,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14070,7 +14070,7 @@
    "target_price_high": 322.0,
    "target_price_low": 225.0,
    "analyst_count": 13,
-   "per_fwd": 198.12955,
+   "per_fwd": 197.5193,
    "eps_fwd": 1.40928,
    "earnings": {
     "annual": [
@@ -14166,7 +14166,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14180,8 +14180,8 @@
    "target_price_high": 35.0,
    "target_price_low": 18.1,
    "analyst_count": 16,
-   "per_fwd": 18.248938,
-   "eps_fwd": 1.82038,
+   "per_fwd": 18.565039,
+   "eps_fwd": 1.82709,
    "earnings": {
     "annual": [
      {
@@ -14276,7 +14276,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14290,7 +14290,7 @@
    "target_price_high": 10.0,
    "target_price_low": 7.0,
    "analyst_count": 5,
-   "per_fwd": 1.9986215,
+   "per_fwd": 1.977946,
    "eps_fwd": 4.353,
    "earnings": {
     "annual": [
@@ -14386,7 +14386,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14400,7 +14400,7 @@
    "target_price_high": 37.0,
    "target_price_low": 19.0,
    "analyst_count": 9,
-   "per_fwd": 22.154524,
+   "per_fwd": 22.251656,
    "eps_fwd": 1.1325,
    "earnings": {
     "annual": [
@@ -14496,7 +14496,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14510,7 +14510,7 @@
    "target_price_high": 14.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -40.732178,
+   "per_fwd": -41.76302,
    "eps_fwd": -0.35893,
    "earnings": {
     "annual": [
@@ -14606,7 +14606,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14740,7 +14740,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14826,7 +14826,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14840,8 +14840,8 @@
    "target_price_high": 121.0,
    "target_price_low": 95.0,
    "analyst_count": 28,
-   "per_fwd": 14.946223,
-   "eps_fwd": 6.30661,
+   "per_fwd": 14.824227,
+   "eps_fwd": 6.31129,
    "earnings": {
     "annual": [
      {
@@ -14936,7 +14936,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -14950,7 +14950,7 @@
    "target_price_high": 60.0,
    "target_price_low": 41.0,
    "analyst_count": 29,
-   "per_fwd": 15.023932,
+   "per_fwd": 15.0207405,
    "eps_fwd": 3.13167,
    "earnings": {
     "annual": [
@@ -15016,8 +15016,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 5442000000.0,
-      "operating_income": 1246000000.0,
-      "net_income": 907000000.0,
+      "operating_income": null,
+      "net_income": null,
       "eps": 0.61
      },
      {
@@ -15046,7 +15046,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15060,7 +15060,7 @@
    "target_price_high": 135.0,
    "target_price_low": 84.0,
    "analyst_count": 28,
-   "per_fwd": 31.176828,
+   "per_fwd": 30.962362,
    "eps_fwd": 3.40381,
    "earnings": {
     "annual": [
@@ -15126,8 +15126,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 1741000000.0,
-      "operating_income": 519500000.0,
-      "net_income": 241900000.0,
+      "operating_income": null,
+      "net_income": null,
       "eps": 0.42
      },
      {
@@ -15156,7 +15156,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15170,7 +15170,7 @@
    "target_price_high": 252.0,
    "target_price_low": 195.0,
    "analyst_count": 16,
-   "per_fwd": 14.869641,
+   "per_fwd": 14.914444,
    "eps_fwd": 14.28481,
    "earnings": {
     "annual": [
@@ -15266,7 +15266,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15280,7 +15280,7 @@
    "target_price_high": 67.0,
    "target_price_low": 54.0,
    "analyst_count": 14,
-   "per_fwd": 13.881639,
+   "per_fwd": 13.926916,
    "eps_fwd": 3.7546,
    "earnings": {
     "annual": [
@@ -15376,7 +15376,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15390,7 +15390,7 @@
    "target_price_high": 3400.0,
    "target_price_low": 2600.0,
    "analyst_count": 12,
-   "per_fwd": 27.192379,
+   "per_fwd": 27.103996,
    "eps_fwd": 101.83,
    "earnings": {
     "annual": [
@@ -15486,7 +15486,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15500,7 +15500,7 @@
    "target_price_high": 115.0,
    "target_price_low": 75.0,
    "analyst_count": 14,
-   "per_fwd": 11.910829,
+   "per_fwd": 11.778823,
    "eps_fwd": 7.57546,
    "earnings": {
     "annual": [
@@ -15596,7 +15596,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15610,7 +15610,7 @@
    "target_price_high": 2500.0,
    "target_price_low": 1800.0,
    "analyst_count": 12,
-   "per_fwd": 15.838905,
+   "per_fwd": 15.822987,
    "eps_fwd": 125.64,
    "earnings": {
     "annual": [
@@ -15706,7 +15706,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15720,7 +15720,7 @@
    "target_price_high": 40.0,
    "target_price_low": 23.0,
    "analyst_count": 13,
-   "per_fwd": 12.89111,
+   "per_fwd": 12.827703,
    "eps_fwd": 2.05025,
    "earnings": {
     "annual": [
@@ -15816,7 +15816,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15830,7 +15830,7 @@
    "target_price_high": 5800.0,
    "target_price_low": 4000.0,
    "analyst_count": 13,
-   "per_fwd": 52.3133,
+   "per_fwd": 52.451595,
    "eps_fwd": 79.54,
    "earnings": {
     "annual": [
@@ -15926,7 +15926,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -15940,7 +15940,7 @@
    "target_price_high": 190.0,
    "target_price_low": 158.0,
    "analyst_count": 11,
-   "per_fwd": 15.039174,
+   "per_fwd": 14.896623,
    "eps_fwd": 10.94342,
    "earnings": {
     "annual": [
@@ -16036,7 +16036,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16050,7 +16050,7 @@
    "target_price_high": 120.0,
    "target_price_low": 75.0,
    "analyst_count": 11,
-   "per_fwd": 20.181643,
+   "per_fwd": 20.20686,
    "eps_fwd": 4.75878,
    "earnings": {
     "annual": [
@@ -16146,7 +16146,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16226,8 +16226,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 464110000.0,
-      "operating_income": 44613000.0,
-      "net_income": 23605000.0,
+      "operating_income": null,
+      "net_income": null,
       "eps": 0.69
      },
      {
@@ -16256,7 +16256,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16270,7 +16270,7 @@
    "target_price_high": 77.0,
    "target_price_low": 60.0,
    "analyst_count": 5,
-   "per_fwd": -37.175,
+   "per_fwd": -35.441666,
    "eps_fwd": -1.2,
    "earnings": {
     "annual": [
@@ -16366,7 +16366,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16380,7 +16380,7 @@
    "target_price_high": 24.0,
    "target_price_low": 11.9,
    "analyst_count": 3,
-   "per_fwd": 16.055555,
+   "per_fwd": 16.138887,
    "eps_fwd": 0.72,
    "earnings": {
     "annual": [
@@ -16476,7 +16476,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16486,11 +16486,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.55556,
-   "target_price": 4.8988137,
-   "target_price_high": 7.2379045,
-   "target_price_low": 3.7667124,
+   "target_price": 4.904662,
+   "target_price_high": 7.2465453,
+   "target_price_low": 3.7712092,
    "analyst_count": 8,
-   "per_fwd": 8.674024,
+   "per_fwd": 8.990327,
    "eps_fwd": 0.41099727,
    "earnings": {
     "annual": [
@@ -16554,7 +16554,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16568,7 +16568,7 @@
    "target_price_high": 2590.0,
    "target_price_low": 1400.0,
    "analyst_count": 4,
-   "per_fwd": 15.085595,
+   "per_fwd": 14.972098,
    "eps_fwd": 105.73,
    "earnings": {
     "annual": [
@@ -16664,7 +16664,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16674,9 +16674,9 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.71429,
-   "target_price": 14.10732,
-   "target_price_high": 18.010345,
-   "target_price_low": 9.843775,
+   "target_price": 14.109354,
+   "target_price_high": 18.012943,
+   "target_price_low": 9.845194,
    "analyst_count": 7,
    "per_fwd": 23.270334,
    "eps_fwd": 0.261062,
@@ -16742,7 +16742,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16756,7 +16756,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": 17.163767,
+   "per_fwd": 15.80338,
    "eps_fwd": 1.5730813,
    "earnings": {
     "annual": [
@@ -16787,7 +16787,7 @@
     ],
     "quarterly": []
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16832,7 +16832,7 @@
     ],
     "quarterly": []
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16842,11 +16842,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.25,
-   "target_price": 9.839833,
-   "target_price_high": 10.748969,
-   "target_price_low": 8.638109,
+   "target_price": 9.85158,
+   "target_price_high": 10.761802,
+   "target_price_low": 8.648421,
    "analyst_count": 4,
-   "per_fwd": 25.106749,
+   "per_fwd": 24.772394,
    "eps_fwd": 0.16449761,
    "earnings": {
     "annual": [
@@ -16910,7 +16910,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -16924,7 +16924,7 @@
    "target_price_high": 12.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -10.523505,
+   "per_fwd": -10.476385,
    "eps_fwd": -0.63667,
    "earnings": {
     "annual": [
@@ -17020,7 +17020,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17030,9 +17030,9 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 6.8878536,
-   "target_price_high": 7.587369,
-   "target_price_low": 6.1883383,
+   "target_price": 6.8960767,
+   "target_price_high": 7.596427,
+   "target_price_low": 6.195726,
    "analyst_count": 2,
    "per_fwd": 37.886024,
    "eps_fwd": 0.033785544,
@@ -17098,7 +17098,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17216,7 +17216,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17302,7 +17302,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17316,7 +17316,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": 8.006558,
+   "per_fwd": 6.872296,
    "eps_fwd": 0.074938565,
    "earnings": {
     "annual": [
@@ -17347,7 +17347,7 @@
     ],
     "quarterly": []
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17361,7 +17361,7 @@
    "target_price_high": 10.0,
    "target_price_low": 6.0,
    "analyst_count": 3,
-   "per_fwd": -1.2104481,
+   "per_fwd": -1.1712611,
    "eps_fwd": -2.29667,
    "earnings": {
     "annual": [
@@ -17457,7 +17457,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17466,13 +17466,13 @@
    "market": "US",
    "source": "yfinance",
    "opinion": "buy",
-   "opinion_score": 1.96774,
-   "target_price": 339.86447,
+   "opinion_score": 1.90323,
+   "target_price": 339.86517,
    "target_price_high": 410.0,
    "target_price_low": 265.0,
    "analyst_count": 29,
-   "per_fwd": 18.367483,
-   "eps_fwd": 16.27768,
+   "per_fwd": 18.389217,
+   "eps_fwd": 16.27258,
    "earnings": {
     "annual": [
      {
@@ -17502,7 +17502,7 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 26811476580.0,
+      "revenue": 26809228840.0,
       "operating_income": null,
       "net_income": null,
       "eps": 14.83567
@@ -17510,7 +17510,7 @@
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 28694034420.0,
+      "revenue": 28665979770.0,
       "operating_income": null,
       "net_income": null,
       "eps": 16.27258
@@ -17567,7 +17567,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17581,8 +17581,8 @@
    "target_price_high": 140.0,
    "target_price_low": 95.0,
    "analyst_count": 23,
-   "per_fwd": 11.897416,
-   "eps_fwd": 8.96245,
+   "per_fwd": 11.823636,
+   "eps_fwd": 8.96763,
    "earnings": {
     "annual": [
      {
@@ -17677,7 +17677,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17691,7 +17691,7 @@
    "target_price_high": 110.0,
    "target_price_low": 75.0,
    "analyst_count": 14,
-   "per_fwd": 15.060304,
+   "per_fwd": 15.127923,
    "eps_fwd": 5.32393,
    "earnings": {
     "annual": [
@@ -17787,7 +17787,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17801,7 +17801,7 @@
    "target_price_high": 38.0,
    "target_price_low": 30.9,
    "analyst_count": 5,
-   "per_fwd": 13.647508,
+   "per_fwd": 13.53799,
    "eps_fwd": 2.37406,
    "earnings": {
     "annual": [
@@ -17865,7 +17865,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17879,8 +17879,8 @@
    "target_price_high": 23.0,
    "target_price_low": 13.0,
    "analyst_count": 9,
-   "per_fwd": 6.0158105,
-   "eps_fwd": 2.35546,
+   "per_fwd": 5.9081054,
+   "eps_fwd": 2.3527,
    "earnings": {
     "annual": [
      {
@@ -17975,7 +17975,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -17985,11 +17985,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 7.748029,
-   "target_price_high": 8.459858,
-   "target_price_low": 6.577675,
+   "target_price": 7.757279,
+   "target_price_high": 8.469958,
+   "target_price_low": 6.5855274,
    "analyst_count": 5,
-   "per_fwd": 10.345417,
+   "per_fwd": 10.110989,
    "eps_fwd": 0.49055538,
    "earnings": {
     "annual": [
@@ -18053,7 +18053,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18067,7 +18067,7 @@
    "target_price_high": 10.0,
    "target_price_low": 9.0,
    "analyst_count": 4,
-   "per_fwd": 34.22222,
+   "per_fwd": 34.61111,
    "eps_fwd": 0.18,
    "earnings": {
     "annual": [
@@ -18163,7 +18163,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18177,8 +18177,8 @@
    "target_price_high": 685.0,
    "target_price_low": 324.0,
    "analyst_count": 32,
-   "per_fwd": 35.12968,
-   "eps_fwd": 12.47606,
+   "per_fwd": 35.00124,
+   "eps_fwd": 12.46813,
    "earnings": {
     "annual": [
      {
@@ -18273,7 +18273,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18283,9 +18283,9 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 35.77216,
-   "target_price_high": 41.900574,
-   "target_price_low": 24.692371,
+   "target_price": 35.814865,
+   "target_price_high": 41.950592,
+   "target_price_low": 24.72185,
    "analyst_count": 10,
    "per_fwd": 70.63953,
    "eps_fwd": 0.29983214,
@@ -18351,7 +18351,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18361,11 +18361,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 51.713024,
-   "target_price_high": 60.22401,
-   "target_price_low": 36.916595,
+   "target_price": 51.77476,
+   "target_price_high": 60.295906,
+   "target_price_low": 36.96067,
    "analyst_count": 5,
-   "per_fwd": 42.831135,
+   "per_fwd": 39.201958,
    "eps_fwd": 0.5841545,
    "earnings": {
     "annual": [
@@ -18429,7 +18429,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18563,7 +18563,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18577,7 +18577,7 @@
    "target_price_high": 26.0,
    "target_price_low": 17.1,
    "analyst_count": 2,
-   "per_fwd": 1109.0,
+   "per_fwd": 1131.0001,
    "eps_fwd": 0.01,
    "earnings": {
     "annual": [
@@ -18673,7 +18673,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18687,7 +18687,7 @@
    "target_price_high": 36.0,
    "target_price_low": 16.0,
    "analyst_count": 12,
-   "per_fwd": -24.929834,
+   "per_fwd": -24.471447,
    "eps_fwd": -1.24349,
    "earnings": {
     "annual": [
@@ -18783,7 +18783,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18917,7 +18917,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -18931,7 +18931,7 @@
    "target_price_high": 2.0,
    "target_price_low": 2.0,
    "analyst_count": 1,
-   "per_fwd": -10.071428,
+   "per_fwd": -9.071428,
    "eps_fwd": -0.14,
    "earnings": {
     "annual": [
@@ -19027,7 +19027,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19113,7 +19113,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19127,8 +19127,8 @@
    "target_price_high": 3.0,
    "target_price_low": 2.0,
    "analyst_count": 4,
-   "per_fwd": -4.852941,
-   "eps_fwd": -0.17,
+   "per_fwd": -4.418262,
+   "eps_fwd": -0.18333,
    "earnings": {
     "annual": [
      {
@@ -19223,7 +19223,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19237,7 +19237,7 @@
    "target_price_high": 12.0,
    "target_price_low": 2.0,
    "analyst_count": 5,
-   "per_fwd": -2.115407,
+   "per_fwd": -2.1319766,
    "eps_fwd": -0.344,
    "earnings": {
     "annual": [
@@ -19333,7 +19333,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19419,7 +19419,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19433,7 +19433,7 @@
    "target_price_high": 15.0,
    "target_price_low": 11.0,
    "analyst_count": 4,
-   "per_fwd": -23.609037,
+   "per_fwd": -20.965248,
    "eps_fwd": -0.75649,
    "earnings": {
     "annual": [
@@ -19489,7 +19489,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19499,11 +19499,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 133.99121,
-   "target_price_high": 172.50534,
-   "target_price_low": 76.77433,
+   "target_price": 134.15118,
+   "target_price_high": 172.71129,
+   "target_price_low": 76.86598,
    "analyst_count": 11,
-   "per_fwd": 635.0955,
+   "per_fwd": 590.9359,
    "eps_fwd": 0.12454819,
    "earnings": {
     "annual": [
@@ -19567,7 +19567,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19581,8 +19581,8 @@
    "target_price_high": 1060.0,
    "target_price_low": 60.0,
    "analyst_count": 10,
-   "per_fwd": 268.01736,
-   "eps_fwd": 2.57446,
+   "per_fwd": 261.5015,
+   "eps_fwd": 2.62075,
    "earnings": {
     "annual": [
      {
@@ -19677,7 +19677,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19811,7 +19811,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -19929,7 +19929,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20047,7 +20047,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20061,7 +20061,7 @@
    "target_price_high": 320.0,
    "target_price_low": 210.0,
    "analyst_count": 17,
-   "per_fwd": 18.359892,
+   "per_fwd": 18.211178,
    "eps_fwd": 13.24681,
    "earnings": {
     "annual": [
@@ -20157,7 +20157,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20167,12 +20167,12 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.29412,
-   "target_price": 61.567562,
-   "target_price_high": 96.10512,
-   "target_price_low": 44.84991,
+   "target_price": 61.641064,
+   "target_price_high": 96.21985,
+   "target_price_low": 44.903454,
    "analyst_count": 16,
-   "per_fwd": 12.868012,
-   "eps_fwd": 2.8924437,
+   "per_fwd": 12.846667,
+   "eps_fwd": 2.8972495,
    "earnings": {
     "annual": [
      {
@@ -20235,7 +20235,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20252,7 +20252,7 @@
    "per_fwd": null,
    "eps_fwd": null,
    "earnings": null,
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": "no consensus data found"
   },
   {
@@ -20266,7 +20266,7 @@
    "target_price_high": 2570.0,
    "target_price_low": 1680.0,
    "analyst_count": 10,
-   "per_fwd": 22.763433,
+   "per_fwd": 23.20307,
    "eps_fwd": 71.65,
    "earnings": {
     "annual": [
@@ -20362,7 +20362,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20376,7 +20376,7 @@
    "target_price_high": 151.0,
    "target_price_low": 110.0,
    "analyst_count": 16,
-   "per_fwd": 40.123123,
+   "per_fwd": 39.970287,
    "eps_fwd": 3.27143,
    "earnings": {
     "annual": [
@@ -20472,7 +20472,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20486,7 +20486,7 @@
    "target_price_high": 32.0,
    "target_price_low": 14.0,
    "analyst_count": 13,
-   "per_fwd": 44.2,
+   "per_fwd": 42.766666,
    "eps_fwd": 0.3,
    "earnings": {
     "annual": [
@@ -20582,7 +20582,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20596,7 +20596,7 @@
    "target_price_high": 32.0,
    "target_price_low": 18.0,
    "analyst_count": 16,
-   "per_fwd": 19.02554,
+   "per_fwd": 18.629942,
    "eps_fwd": 1.08696,
    "earnings": {
     "annual": [
@@ -20692,7 +20692,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20702,11 +20702,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 2.0625,
-   "target_price": 4.0396585,
-   "target_price_high": 8.001332,
-   "target_price_low": 2.4931602,
+   "target_price": 4.0444813,
+   "target_price_high": 8.010884,
+   "target_price_low": 2.4961367,
    "analyst_count": 16,
-   "per_fwd": 16.481697,
+   "per_fwd": 15.925477,
    "eps_fwd": 0.17079552,
    "earnings": {
     "annual": [
@@ -20770,7 +20770,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20784,8 +20784,8 @@
    "target_price_high": 41.0,
    "target_price_low": 18.0,
    "analyst_count": 18,
-   "per_fwd": 19.737352,
-   "eps_fwd": 1.55036,
+   "per_fwd": 19.298347,
+   "eps_fwd": 1.55661,
    "earnings": {
     "annual": [
      {
@@ -20880,7 +20880,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -20894,7 +20894,7 @@
    "target_price_high": 72.0,
    "target_price_low": 55.0,
    "analyst_count": 8,
-   "per_fwd": -166.76724,
+   "per_fwd": -163.86333,
    "eps_fwd": -0.26516,
    "earnings": {
     "annual": [
@@ -20990,7 +20990,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21004,8 +21004,8 @@
    "target_price_high": 206.0,
    "target_price_low": 120.0,
    "analyst_count": 15,
-   "per_fwd": 79.133224,
-   "eps_fwd": 1.5575,
+   "per_fwd": 78.62456,
+   "eps_fwd": 1.53667,
    "earnings": {
     "annual": [
      {
@@ -21100,7 +21100,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21114,7 +21114,7 @@
    "target_price_high": 85.0,
    "target_price_low": 45.0,
    "analyst_count": 15,
-   "per_fwd": 36.503277,
+   "per_fwd": 35.769577,
    "eps_fwd": 1.48562,
    "earnings": {
     "annual": [
@@ -21210,7 +21210,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21220,11 +21220,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 2.26667,
-   "target_price": 9.8204365,
-   "target_price_high": 14.464082,
-   "target_price_low": 5.99367,
+   "target_price": 9.832161,
+   "target_price_high": 14.48135,
+   "target_price_low": 6.0008254,
    "analyst_count": 14,
-   "per_fwd": 20.979227,
+   "per_fwd": 20.41222,
    "eps_fwd": 0.22927442,
    "earnings": {
     "annual": [
@@ -21288,7 +21288,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21302,7 +21302,7 @@
    "target_price_high": 35.0,
    "target_price_low": 13.0,
    "analyst_count": 12,
-   "per_fwd": 16.28358,
+   "per_fwd": 15.994095,
    "eps_fwd": 0.69088,
    "earnings": {
     "annual": [
@@ -21398,7 +21398,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21412,7 +21412,7 @@
    "target_price_high": 3.5,
    "target_price_low": 1.75,
    "analyst_count": 11,
-   "per_fwd": 7.0431767,
+   "per_fwd": 6.8138633,
    "eps_fwd": 0.30526,
    "earnings": {
     "annual": [
@@ -21508,7 +21508,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21522,7 +21522,7 @@
    "target_price_high": 11.5,
    "target_price_low": 6.0,
    "analyst_count": 18,
-   "per_fwd": -15.397111,
+   "per_fwd": -14.765343,
    "eps_fwd": -0.554,
    "earnings": {
     "annual": [
@@ -21618,7 +21618,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21736,7 +21736,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21744,13 +21744,13 @@
    "name": "프리시아",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.05882,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 14.1,
    "target_price_high": 19.0,
    "target_price_low": 10.0,
    "analyst_count": 15,
-   "per_fwd": 7.503995,
+   "per_fwd": 7.375894,
    "eps_fwd": 1.48321,
    "earnings": {
     "annual": [
@@ -21846,7 +21846,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -21964,7 +21964,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22082,7 +22082,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22168,7 +22168,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22182,7 +22182,7 @@
    "target_price_high": 18.0,
    "target_price_low": 12.0,
    "analyst_count": 5,
-   "per_fwd": -11.954128,
+   "per_fwd": -11.532109,
    "eps_fwd": -1.09,
    "earnings": {
     "annual": [
@@ -22278,7 +22278,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22292,7 +22292,7 @@
    "target_price_high": 2.0,
    "target_price_low": 1.4,
    "analyst_count": 3,
-   "per_fwd": -45.81818,
+   "per_fwd": -47.63636,
    "eps_fwd": -0.0275,
    "earnings": {
     "annual": [
@@ -22388,7 +22388,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22402,7 +22402,7 @@
    "target_price_high": 1.5,
    "target_price_low": 1.0,
    "analyst_count": 4,
-   "per_fwd": 6.020657,
+   "per_fwd": 5.9168525,
    "eps_fwd": 0.19267,
    "earnings": {
     "annual": [
@@ -22498,7 +22498,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22584,7 +22584,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22670,7 +22670,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22756,7 +22756,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22842,7 +22842,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -22856,7 +22856,7 @@
    "target_price_high": 200.0,
    "target_price_low": 122.0,
    "analyst_count": 16,
-   "per_fwd": 26.562817,
+   "per_fwd": 26.484074,
    "eps_fwd": 5.96887,
    "earnings": {
     "annual": [
@@ -22952,7 +22952,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23070,7 +23070,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23180,7 +23180,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23298,7 +23298,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23312,7 +23312,7 @@
    "target_price_high": 175.0,
    "target_price_low": 45.0,
    "analyst_count": 13,
-   "per_fwd": 1869.4321,
+   "per_fwd": 1858.2582,
    "eps_fwd": 0.06533,
    "earnings": {
     "annual": [
@@ -23408,7 +23408,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23418,11 +23418,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.30435,
-   "target_price": 237.43553,
-   "target_price_high": 276.6212,
-   "target_price_low": 214.76007,
+   "target_price": 237.71898,
+   "target_price_high": 276.95142,
+   "target_price_low": 215.01646,
    "analyst_count": 21,
-   "per_fwd": 17.52289,
+   "per_fwd": 17.713167,
    "eps_fwd": 11.56202,
    "earnings": {
     "annual": [
@@ -23518,7 +23518,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23532,7 +23532,7 @@
    "target_price_high": 200.0,
    "target_price_low": 140.0,
    "analyst_count": 15,
-   "per_fwd": 16.943474,
+   "per_fwd": 17.185131,
    "eps_fwd": 9.1038,
    "earnings": {
     "annual": [
@@ -23628,7 +23628,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23762,7 +23762,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23776,8 +23776,8 @@
    "target_price_high": 900.0,
    "target_price_low": 550.0,
    "analyst_count": 23,
-   "per_fwd": 31.115881,
-   "eps_fwd": 22.97862,
+   "per_fwd": 31.626104,
+   "eps_fwd": 22.75968,
    "earnings": {
     "annual": [
      {
@@ -23840,7 +23840,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23854,7 +23854,7 @@
    "target_price_high": 350.0,
    "target_price_low": 268.0,
    "analyst_count": 20,
-   "per_fwd": 19.591835,
+   "per_fwd": 19.5019,
    "eps_fwd": 14.1217,
    "earnings": {
     "annual": [
@@ -23950,7 +23950,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -23960,11 +23960,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.53846,
-   "target_price": 61.265476,
-   "target_price_high": 79.479744,
-   "target_price_low": 50.01331,
+   "target_price": 61.344883,
+   "target_price_high": 79.57463,
+   "target_price_low": 50.073017,
    "analyst_count": 23,
-   "per_fwd": 23.631126,
+   "per_fwd": 23.676138,
    "eps_fwd": 2.221646,
    "earnings": {
     "annual": [
@@ -24028,7 +24028,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24042,7 +24042,7 @@
    "target_price_high": 445.0,
    "target_price_low": 68.75,
    "analyst_count": 8,
-   "per_fwd": 36.70605,
+   "per_fwd": 36.781734,
    "eps_fwd": 6.60654,
    "earnings": {
     "annual": [
@@ -24138,7 +24138,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24152,7 +24152,7 @@
    "target_price_high": 730.0,
    "target_price_low": 370.0,
    "analyst_count": 13,
-   "per_fwd": 32.839607,
+   "per_fwd": 32.601467,
    "eps_fwd": 19.82058,
    "earnings": {
     "annual": [
@@ -24248,7 +24248,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24262,7 +24262,7 @@
    "target_price_high": 420.0,
    "target_price_low": 145.0,
    "analyst_count": 15,
-   "per_fwd": 27.778828,
+   "per_fwd": 27.865183,
    "eps_fwd": 12.96959,
    "earnings": {
     "annual": [
@@ -24358,7 +24358,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24372,7 +24372,7 @@
    "target_price_high": 268.0,
    "target_price_low": 180.0,
    "analyst_count": 18,
-   "per_fwd": 18.588158,
+   "per_fwd": 18.619234,
    "eps_fwd": 11.58372,
    "earnings": {
     "annual": [
@@ -24468,7 +24468,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24478,11 +24478,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 45.399876,
-   "target_price_high": 87.897224,
-   "target_price_low": 29.970484,
+   "target_price": 45.40584,
+   "target_price_high": 87.908775,
+   "target_price_low": 29.974422,
    "analyst_count": 6,
-   "per_fwd": 97.36492,
+   "per_fwd": 96.19247,
    "eps_fwd": 0.39233842,
    "earnings": {
     "annual": [
@@ -24546,7 +24546,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24556,11 +24556,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.45455,
-   "target_price": 53.082478,
-   "target_price_high": 72.75079,
-   "target_price_low": 43.77572,
+   "target_price": 53.145847,
+   "target_price_high": 72.83765,
+   "target_price_low": 43.82798,
    "analyst_count": 11,
-   "per_fwd": 23.529753,
+   "per_fwd": 23.367783,
    "eps_fwd": 1.3582803,
    "earnings": {
     "annual": [
@@ -24656,7 +24656,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24670,7 +24670,7 @@
    "target_price_high": 531.0,
    "target_price_low": 354.03,
    "analyst_count": 26,
-   "per_fwd": 14.82387,
+   "per_fwd": 15.029504,
    "eps_fwd": 23.63418,
    "earnings": {
     "annual": [
@@ -24766,7 +24766,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24780,7 +24780,7 @@
    "target_price_high": 146.0,
    "target_price_low": 86.0,
    "analyst_count": 26,
-   "per_fwd": 9.219501,
+   "per_fwd": 9.1690645,
    "eps_fwd": 8.7239,
    "earnings": {
     "annual": [
@@ -24876,7 +24876,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -24890,7 +24890,7 @@
    "target_price_high": 523.0,
    "target_price_low": 406.0,
    "analyst_count": 21,
-   "per_fwd": 12.795453,
+   "per_fwd": 12.881631,
    "eps_fwd": 30.28654,
    "earnings": {
     "annual": [
@@ -24986,7 +24986,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25000,7 +25000,7 @@
    "target_price_high": 400.0,
    "target_price_low": 304.0,
    "analyst_count": 25,
-   "per_fwd": 7.959524,
+   "per_fwd": 7.9817758,
    "eps_fwd": 33.25701,
    "earnings": {
     "annual": [
@@ -25096,7 +25096,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25110,7 +25110,7 @@
    "target_price_high": 621.0,
    "target_price_low": 400.0,
    "analyst_count": 25,
-   "per_fwd": 21.151064,
+   "per_fwd": 21.384398,
    "eps_fwd": 20.57154,
    "earnings": {
     "annual": [
@@ -25206,7 +25206,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25316,7 +25316,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25330,8 +25330,8 @@
    "target_price_high": 266.0,
    "target_price_low": 163.0,
    "analyst_count": 17,
-   "per_fwd": 23.693575,
-   "eps_fwd": 9.65958,
+   "per_fwd": 23.930426,
+   "eps_fwd": 9.64379,
    "earnings": {
     "annual": [
      {
@@ -25426,7 +25426,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25440,7 +25440,7 @@
    "target_price_high": 142.0,
    "target_price_low": 108.0,
    "analyst_count": 15,
-   "per_fwd": 18.33057,
+   "per_fwd": 18.366058,
    "eps_fwd": 5.63594,
    "earnings": {
     "annual": [
@@ -25536,7 +25536,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25550,7 +25550,7 @@
    "target_price_high": 6.0,
    "target_price_low": 5.0,
    "analyst_count": 5,
-   "per_fwd": 22.0,
+   "per_fwd": 22.027777,
    "eps_fwd": 0.18,
    "earnings": {
     "annual": [
@@ -25646,7 +25646,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25660,7 +25660,7 @@
    "target_price_high": 42.0,
    "target_price_low": 35.0,
    "analyst_count": 12,
-   "per_fwd": 15.96562,
+   "per_fwd": 15.957291,
    "eps_fwd": 2.40141,
    "earnings": {
     "annual": [
@@ -25756,7 +25756,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25770,7 +25770,7 @@
    "target_price_high": 585.0,
    "target_price_low": 401.0,
    "analyst_count": 22,
-   "per_fwd": 16.497885,
+   "per_fwd": 16.445076,
    "eps_fwd": 31.24461,
    "earnings": {
     "annual": [
@@ -25866,7 +25866,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25880,7 +25880,7 @@
    "target_price_high": 342.0,
    "target_price_low": 285.0,
    "analyst_count": 22,
-   "per_fwd": 15.3638315,
+   "per_fwd": 15.373227,
    "eps_fwd": 20.22282,
    "earnings": {
     "annual": [
@@ -25976,7 +25976,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -25990,7 +25990,7 @@
    "target_price_high": 177.0,
    "target_price_low": 142.0,
    "analyst_count": 12,
-   "per_fwd": 18.428255,
+   "per_fwd": 18.505209,
    "eps_fwd": 6.88725,
    "earnings": {
     "annual": [
@@ -26086,7 +26086,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26100,8 +26100,8 @@
    "target_price_high": 250.0,
    "target_price_low": 168.0,
    "analyst_count": 17,
-   "per_fwd": 8.68317,
-   "eps_fwd": 22.80849,
+   "per_fwd": 8.622507,
+   "eps_fwd": 23.01071,
    "earnings": {
     "annual": [
      {
@@ -26196,7 +26196,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26210,7 +26210,7 @@
    "target_price_high": 240.0,
    "target_price_low": 210.0,
    "analyst_count": 5,
-   "per_fwd": 22.999893,
+   "per_fwd": 22.893862,
    "eps_fwd": 8.77091,
    "earnings": {
     "annual": [
@@ -26306,7 +26306,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26320,7 +26320,7 @@
    "target_price_high": 20.0,
    "target_price_low": 12.0,
    "analyst_count": 10,
-   "per_fwd": 33.177685,
+   "per_fwd": 32.440403,
    "eps_fwd": 0.44759,
    "earnings": {
     "annual": [
@@ -26416,7 +26416,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26430,7 +26430,7 @@
    "target_price_high": 20.0,
    "target_price_low": 12.0,
    "analyst_count": 6,
-   "per_fwd": 90.166664,
+   "per_fwd": 88.833336,
    "eps_fwd": 0.12,
    "earnings": {
     "annual": [
@@ -26526,7 +26526,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26540,7 +26540,7 @@
    "target_price_high": 46.0,
    "target_price_low": 19.0,
    "analyst_count": 14,
-   "per_fwd": 18.063345,
+   "per_fwd": 18.043615,
    "eps_fwd": 2.02731,
    "earnings": {
     "annual": [
@@ -26636,7 +26636,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26650,7 +26650,7 @@
    "target_price_high": 39.0,
    "target_price_low": 24.0,
    "analyst_count": 17,
-   "per_fwd": 25.12234,
+   "per_fwd": 24.923182,
    "eps_fwd": 1.05444,
    "earnings": {
     "annual": [
@@ -26681,7 +26681,7 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 2572999970.0,
+      "revenue": 2578839880.0,
       "operating_income": null,
       "net_income": null,
       "eps": 0.90667
@@ -26731,7 +26731,7 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 679601620.0,
+      "revenue": 685453220.0,
       "operating_income": null,
       "net_income": null,
       "eps": 0.31625
@@ -26746,7 +26746,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26760,7 +26760,7 @@
    "target_price_high": 33.5,
    "target_price_low": 28.0,
    "analyst_count": 6,
-   "per_fwd": 11.320137,
+   "per_fwd": 11.048996,
    "eps_fwd": 2.50792,
    "earnings": {
     "annual": [
@@ -26856,7 +26856,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26870,7 +26870,7 @@
    "target_price_high": 25.0,
    "target_price_low": 23.5,
    "analyst_count": 5,
-   "per_fwd": 91.596245,
+   "per_fwd": 90.87008,
    "eps_fwd": 0.30296,
    "earnings": {
     "annual": [
@@ -26966,7 +26966,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -26980,7 +26980,7 @@
    "target_price_high": 170.0,
    "target_price_low": 105.0,
    "analyst_count": 12,
-   "per_fwd": 18.168861,
+   "per_fwd": 17.634829,
    "eps_fwd": 5.09333,
    "earnings": {
     "annual": [
@@ -27076,7 +27076,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27090,7 +27090,7 @@
    "target_price_high": 3.5,
    "target_price_low": 1.0,
    "analyst_count": 8,
-   "per_fwd": -1.5568182,
+   "per_fwd": -1.5113637,
    "eps_fwd": -0.88,
    "earnings": {
     "annual": [
@@ -27186,7 +27186,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27200,7 +27200,7 @@
    "target_price_high": 11.5,
    "target_price_low": 4.0,
    "analyst_count": 2,
-   "per_fwd": -7.952381,
+   "per_fwd": -6.7619047,
    "eps_fwd": -0.21,
    "earnings": {
     "annual": [
@@ -27296,7 +27296,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27310,7 +27310,7 @@
    "target_price_high": 30.0,
    "target_price_low": 14.0,
    "analyst_count": 13,
-   "per_fwd": -15.772061,
+   "per_fwd": -15.886145,
    "eps_fwd": -0.70124,
    "earnings": {
     "annual": [
@@ -27406,7 +27406,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27420,7 +27420,7 @@
    "target_price_high": 53.0,
    "target_price_low": 26.0,
    "analyst_count": 12,
-   "per_fwd": -16.595102,
+   "per_fwd": -16.2534,
    "eps_fwd": -1.55106,
    "earnings": {
     "annual": [
@@ -27516,7 +27516,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27530,7 +27530,7 @@
    "target_price_high": 36.0,
    "target_price_low": 29.0,
    "analyst_count": 7,
-   "per_fwd": -20.057852,
+   "per_fwd": -20.033056,
    "eps_fwd": -1.21,
    "earnings": {
     "annual": [
@@ -27626,7 +27626,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27640,8 +27640,8 @@
    "target_price_high": 10.0,
    "target_price_low": 4.0,
    "analyst_count": 8,
-   "per_fwd": -3.7017918,
-   "eps_fwd": -0.79421,
+   "per_fwd": -3.603195,
+   "eps_fwd": -0.79374,
    "earnings": {
     "annual": [
      {
@@ -27736,7 +27736,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27746,11 +27746,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 74.77292,
-   "target_price_high": 99.918755,
-   "target_price_low": 49.95546,
+   "target_price": 74.7857,
+   "target_price_high": 99.93584,
+   "target_price_low": 49.964,
    "analyst_count": 11,
-   "per_fwd": 15.741259,
+   "per_fwd": 15.38507,
    "eps_fwd": 1.7406486,
    "earnings": {
     "annual": [
@@ -27814,7 +27814,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -27828,7 +27828,7 @@
    "target_price_high": 16.0,
    "target_price_low": 9.0,
    "analyst_count": 4,
-   "per_fwd": -146.66667,
+   "per_fwd": -141.33333,
    "eps_fwd": -0.015,
    "earnings": {
     "annual": [
@@ -27924,7 +27924,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -28042,7 +28042,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -28056,7 +28056,7 @@
    "target_price_high": 90.0,
    "target_price_low": 35.0,
    "analyst_count": 15,
-   "per_fwd": 12.443299,
+   "per_fwd": 12.494845,
    "eps_fwd": 4.85,
    "earnings": {
     "annual": [
@@ -28152,7 +28152,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -28166,7 +28166,7 @@
    "target_price_high": 52.0,
    "target_price_low": 12.0,
    "analyst_count": 7,
-   "per_fwd": -17.839811,
+   "per_fwd": -17.962845,
    "eps_fwd": -0.73151,
    "earnings": {
     "annual": [
@@ -28262,7 +28262,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -28276,7 +28276,7 @@
    "target_price_high": 30.0,
    "target_price_low": 17.0,
    "analyst_count": 5,
-   "per_fwd": -23.48781,
+   "per_fwd": -24.66034,
    "eps_fwd": -0.5373,
    "earnings": {
     "annual": [
@@ -28372,7 +28372,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   },
   {
@@ -28386,7 +28386,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": -29.875002,
+   "per_fwd": -25.729168,
    "eps_fwd": -0.24,
    "earnings": {
     "annual": [
@@ -28450,7 +28450,7 @@
      }
     ]
    },
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "error": null
   }
  ]
