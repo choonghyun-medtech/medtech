@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:30:50Z",
+ "updated": "2027-01-01T01:48:28Z",
  "count": 271,
  "ok_count": 270,
  "stocks": [
@@ -8,14 +8,14 @@
    "name": "로슈 홀딩",
    "market": "CH",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.36364,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 406.60333,
    "target_price_high": 500.0,
    "target_price_low": 250.0,
    "analyst_count": 21,
-   "per_fwd": 18.415386,
-   "eps_fwd": 22.21512,
+   "per_fwd": 18.415096,
+   "eps_fwd": 22.21547,
    "earnings": {
     "annual": [
      {
@@ -78,7 +78,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -92,8 +92,8 @@
    "target_price_high": 850.0,
    "target_price_low": 590.0,
    "analyst_count": 28,
-   "per_fwd": 26.087395,
-   "eps_fwd": 27.78315,
+   "per_fwd": 25.924837,
+   "eps_fwd": 27.78648,
    "earnings": {
     "annual": [
      {
@@ -188,7 +188,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -202,7 +202,7 @@
    "target_price_high": 130.0,
    "target_price_low": 100.0,
    "analyst_count": 27,
-   "per_fwd": 18.788115,
+   "per_fwd": 18.547024,
    "eps_fwd": 5.93141,
    "earnings": {
     "annual": [
@@ -298,7 +298,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -312,7 +312,7 @@
    "target_price_high": 310.0,
    "target_price_low": 220.0,
    "analyst_count": 23,
-   "per_fwd": 25.464546,
+   "per_fwd": 25.367939,
    "eps_fwd": 9.31609,
    "earnings": {
     "annual": [
@@ -408,7 +408,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -418,12 +418,12 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 2.11111,
-   "target_price": 268.3125,
+   "target_price": 270.8125,
    "target_price_high": 310.0,
    "target_price_low": 235.0,
    "analyst_count": 16,
-   "per_fwd": 22.830963,
-   "eps_fwd": 11.98504,
+   "per_fwd": 22.828562,
+   "eps_fwd": 11.98411,
    "earnings": {
     "annual": [
      {
@@ -461,10 +461,10 @@
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 12631286160.0,
+      "revenue": 12636873660.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 12.00263
+      "eps": 12.03792
      }
     ],
     "quarterly": [
@@ -511,14 +511,14 @@
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 3025487500.0,
+      "revenue": 3028137500.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 2.70855
+      "eps": 2.72218
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -528,12 +528,12 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.55556,
-   "target_price": 401.0,
+   "target_price": 402.88235,
    "target_price_high": 450.0,
    "target_price_low": 347.0,
    "analyst_count": 17,
-   "per_fwd": 19.473965,
-   "eps_fwd": 19.60361,
+   "per_fwd": 19.4504,
+   "eps_fwd": 19.59857,
    "earnings": {
     "annual": [
      {
@@ -571,10 +571,10 @@
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 15646956800.0,
+      "revenue": 15652545030.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 19.60361
+      "eps": 19.65571
      }
     ],
     "quarterly": [
@@ -616,19 +616,19 @@
       "revenue": 3757392930.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 4.52183
+      "eps": 4.52112
      },
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 3731693380.0,
+      "revenue": 3734655880.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 4.54527
+      "eps": 4.56709
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -642,7 +642,7 @@
    "target_price_high": 450.0,
    "target_price_low": 280.0,
    "analyst_count": 4,
-   "per_fwd": 34.190807,
+   "per_fwd": 34.2086,
    "eps_fwd": 10.115,
    "earnings": {
     "annual": [
@@ -738,7 +738,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -752,8 +752,8 @@
    "target_price_high": 106.0,
    "target_price_low": 84.0,
    "analyst_count": 13,
-   "per_fwd": 20.882431,
-   "eps_fwd": 4.63787,
+   "per_fwd": 20.89892,
+   "eps_fwd": 4.67249,
    "earnings": {
     "annual": [
      {
@@ -816,7 +816,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -830,7 +830,7 @@
    "target_price_high": 53.0,
    "target_price_low": 40.0,
    "analyst_count": 11,
-   "per_fwd": 18.093904,
+   "per_fwd": 18.05645,
    "eps_fwd": 2.66996,
    "earnings": {
     "annual": [
@@ -926,7 +926,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1036,7 +1036,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1122,7 +1122,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1136,7 +1136,7 @@
    "target_price_high": 8.5,
    "target_price_low": 2.25,
    "analyst_count": 5,
-   "per_fwd": -4.6567163,
+   "per_fwd": -4.716418,
    "eps_fwd": -0.335,
    "earnings": {
     "annual": [
@@ -1232,7 +1232,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1366,7 +1366,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1380,7 +1380,7 @@
    "target_price_high": 29.0,
    "target_price_low": 21.62,
    "analyst_count": 2,
-   "per_fwd": 12.573914,
+   "per_fwd": 12.939131,
    "eps_fwd": 1.15,
    "earnings": {
     "annual": [
@@ -1476,7 +1476,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1490,8 +1490,8 @@
    "target_price_high": 20.0,
    "target_price_low": 8.0,
    "analyst_count": 3,
-   "per_fwd": 10.757419,
-   "eps_fwd": 0.70463,
+   "per_fwd": 6.035728,
+   "eps_fwd": 1.3155,
    "earnings": {
     "annual": [
      {
@@ -1586,7 +1586,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1672,7 +1672,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1758,7 +1758,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1844,7 +1844,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -1930,7 +1930,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2016,7 +2016,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2102,7 +2102,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2116,8 +2116,8 @@
    "target_price_high": 480.0,
    "target_price_low": 280.0,
    "analyst_count": 23,
-   "per_fwd": -569.9905,
-   "eps_fwd": -0.54436,
+   "per_fwd": -647.44495,
+   "eps_fwd": -0.47533,
    "earnings": {
     "annual": [
      {
@@ -2212,7 +2212,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2226,7 +2226,7 @@
    "target_price_high": 225.0,
    "target_price_low": 167.0,
    "analyst_count": 21,
-   "per_fwd": 24.362007,
+   "per_fwd": 24.181656,
    "eps_fwd": 7.54084,
    "earnings": {
     "annual": [
@@ -2322,7 +2322,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2336,8 +2336,8 @@
    "target_price_high": 310.0,
    "target_price_low": 165.0,
    "analyst_count": 21,
-   "per_fwd": 37.727974,
-   "eps_fwd": 6.18268,
+   "per_fwd": 37.53166,
+   "eps_fwd": 6.19517,
    "earnings": {
     "annual": [
      {
@@ -2432,7 +2432,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2446,7 +2446,7 @@
    "target_price_high": 240.0,
    "target_price_low": 105.0,
    "analyst_count": 26,
-   "per_fwd": -562.6538,
+   "per_fwd": -564.5965,
    "eps_fwd": -0.30884,
    "earnings": {
     "annual": [
@@ -2542,7 +2542,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2556,7 +2556,7 @@
    "target_price_high": 120.0,
    "target_price_low": 63.0,
    "analyst_count": 19,
-   "per_fwd": 6962.3657,
+   "per_fwd": 6897.8496,
    "eps_fwd": 0.0093,
    "earnings": {
     "annual": [
@@ -2652,7 +2652,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2762,7 +2762,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2770,14 +2770,14 @@
    "name": "10X 제노믹스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.38889,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 65.53333,
    "target_price_high": 80.0,
    "target_price_low": 50.0,
    "analyst_count": 15,
-   "per_fwd": 830.04504,
-   "eps_fwd": 0.08667,
+   "per_fwd": 278.52997,
+   "eps_fwd": 0.25333,
    "earnings": {
     "annual": [
      {
@@ -2872,7 +2872,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2886,7 +2886,7 @@
    "target_price_high": 155.0,
    "target_price_low": 100.0,
    "analyst_count": 9,
-   "per_fwd": -10.460091,
+   "per_fwd": -10.310146,
    "eps_fwd": -8.06972,
    "earnings": {
     "annual": [
@@ -2982,7 +2982,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -2996,7 +2996,7 @@
    "target_price_high": 36.0,
    "target_price_low": 30.0,
    "analyst_count": 7,
-   "per_fwd": -674.52325,
+   "per_fwd": -665.52386,
    "eps_fwd": -0.04667,
    "earnings": {
     "annual": [
@@ -3092,7 +3092,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3106,8 +3106,8 @@
    "target_price_high": 60.0,
    "target_price_low": 27.0,
    "analyst_count": 10,
-   "per_fwd": 22.160242,
-   "eps_fwd": 1.50224,
+   "per_fwd": 21.291367,
+   "eps_fwd": 1.55556,
    "earnings": {
     "annual": [
      {
@@ -3202,7 +3202,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3216,7 +3216,7 @@
    "target_price_high": 90.0,
    "target_price_low": 65.0,
    "analyst_count": 7,
-   "per_fwd": 41.611816,
+   "per_fwd": 41.527428,
    "eps_fwd": 1.185,
    "earnings": {
     "annual": [
@@ -3312,7 +3312,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3326,8 +3326,8 @@
    "target_price_high": 110.0,
    "target_price_low": 90.0,
    "analyst_count": 9,
-   "per_fwd": 52.308952,
-   "eps_fwd": 1.55222,
+   "per_fwd": 52.292683,
+   "eps_fwd": 1.5375,
    "earnings": {
     "annual": [
      {
@@ -3422,7 +3422,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3436,7 +3436,7 @@
    "target_price_high": 51.14,
    "target_price_low": 51.14,
    "analyst_count": 1,
-   "per_fwd": 219.25002,
+   "per_fwd": 229.06252,
    "eps_fwd": 0.16,
    "earnings": {
     "annual": [
@@ -3532,7 +3532,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3546,7 +3546,7 @@
    "target_price_high": 35.0,
    "target_price_low": 20.0,
    "analyst_count": 12,
-   "per_fwd": 58.846302,
+   "per_fwd": 57.942955,
    "eps_fwd": 0.30996,
    "earnings": {
     "annual": [
@@ -3642,7 +3642,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3656,7 +3656,7 @@
    "target_price_high": 300.0,
    "target_price_low": 135.0,
    "analyst_count": 12,
-   "per_fwd": -30.728218,
+   "per_fwd": -31.064966,
    "eps_fwd": -0.07127,
    "earnings": {
     "annual": [
@@ -3720,7 +3720,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3734,7 +3734,7 @@
    "target_price_high": 21.0,
    "target_price_low": 17.0,
    "analyst_count": 5,
-   "per_fwd": -4.348,
+   "per_fwd": -4.256,
    "eps_fwd": -2.5,
    "earnings": {
     "annual": [
@@ -3814,7 +3814,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3828,7 +3828,7 @@
    "target_price_high": 60.0,
    "target_price_low": 40.0,
    "analyst_count": 10,
-   "per_fwd": -52.111416,
+   "per_fwd": -51.334766,
    "eps_fwd": -0.65667,
    "earnings": {
     "annual": [
@@ -3924,7 +3924,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -3932,14 +3932,14 @@
    "name": "퍼시픽 바이오사이언시스 오브",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.125,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 2.52857,
    "target_price_high": 3.0,
    "target_price_low": 1.5,
    "analyst_count": 7,
-   "per_fwd": -4.160542,
-   "eps_fwd": -0.40139,
+   "per_fwd": -4.055029,
+   "eps_fwd": -0.40197,
    "earnings": {
     "annual": [
      {
@@ -4034,7 +4034,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4048,8 +4048,8 @@
    "target_price_high": 8.0,
    "target_price_low": 4.25,
    "analyst_count": 8,
-   "per_fwd": -8.248823,
-   "eps_fwd": -0.69222,
+   "per_fwd": -8.277557,
+   "eps_fwd": -0.67532,
    "earnings": {
     "annual": [
      {
@@ -4114,8 +4114,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 190700000.0,
-      "operating_income": null,
-      "net_income": null,
+      "operating_income": -38900000.0,
+      "net_income": -43200000.0,
       "eps": -0.46
      },
      {
@@ -4144,7 +4144,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4230,7 +4230,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4244,7 +4244,7 @@
    "target_price_high": 4.0,
    "target_price_low": 3.0,
    "analyst_count": 3,
-   "per_fwd": -1.8382353,
+   "per_fwd": -1.8161764,
    "eps_fwd": -1.36,
    "earnings": {
     "annual": [
@@ -4340,7 +4340,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4442,7 +4442,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4528,7 +4528,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4606,7 +4606,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4615,13 +4615,13 @@
    "market": "US",
    "source": "yfinance",
    "opinion": "buy",
-   "opinion_score": 2.25,
-   "target_price": 184.7857,
+   "opinion_score": 2.13333,
+   "target_price": 186.6923,
    "target_price_high": 210.0,
    "target_price_low": 158.0,
-   "analyst_count": 14,
-   "per_fwd": 11.686926,
-   "eps_fwd": 12.25472,
+   "analyst_count": 13,
+   "per_fwd": 11.639113,
+   "eps_fwd": 12.25437,
    "earnings": {
     "annual": [
      {
@@ -4651,18 +4651,18 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 4124537550.0,
+      "revenue": 4124360790.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 11.13018
+      "eps": 11.13219
      },
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 4234124320.0,
+      "revenue": 4234411910.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 12.25472
+      "eps": 12.25437
      }
     ],
     "quarterly": [
@@ -4701,10 +4701,10 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 1014129820.0,
+      "revenue": 1013946600.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 3.04843
+      "eps": 3.0458
      },
      {
       "period": "차분기(+1Q)",
@@ -4716,7 +4716,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4730,8 +4730,8 @@
    "target_price_high": 110.0,
    "target_price_low": 68.0,
    "analyst_count": 15,
-   "per_fwd": 14.168656,
-   "eps_fwd": 5.98363,
+   "per_fwd": 14.005298,
+   "eps_fwd": 5.97988,
    "earnings": {
     "annual": [
      {
@@ -4826,7 +4826,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4840,8 +4840,8 @@
    "target_price_high": 32.0,
    "target_price_low": 23.0,
    "analyst_count": 13,
-   "per_fwd": 13.781646,
-   "eps_fwd": 1.67324,
+   "per_fwd": 13.746363,
+   "eps_fwd": 1.67026,
    "earnings": {
     "annual": [
      {
@@ -4936,7 +4936,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -4950,7 +4950,7 @@
    "target_price_high": 24.0,
    "target_price_low": 16.5,
    "analyst_count": 3,
-   "per_fwd": 18.865387,
+   "per_fwd": 18.336538,
    "eps_fwd": 1.04,
    "earnings": {
     "annual": [
@@ -5046,7 +5046,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5060,7 +5060,7 @@
    "target_price_high": 14.0,
    "target_price_low": 8.0,
    "analyst_count": 15,
-   "per_fwd": 6.247338,
+   "per_fwd": 6.272394,
    "eps_fwd": 1.19731,
    "earnings": {
     "annual": [
@@ -5156,7 +5156,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5164,13 +5164,13 @@
    "name": "Angelalign Technology Inc",
    "market": "HK",
    "source": "yfinance",
-   "opinion": "none",
-   "opinion_score": null,
+   "opinion": "strong_buy",
+   "opinion_score": 1.3,
    "target_price": 108.402,
    "target_price_high": 118.0,
    "target_price_low": 92.22,
    "analyst_count": 10,
-   "per_fwd": 23.377748,
+   "per_fwd": 24.10875,
    "eps_fwd": 3.48836,
    "earnings": {
     "annual": [
@@ -5234,7 +5234,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5248,7 +5248,7 @@
    "target_price_high": 10.0,
    "target_price_low": 10.0,
    "analyst_count": 1,
-   "per_fwd": 6.3598127,
+   "per_fwd": 6.453271,
    "eps_fwd": 1.07,
    "earnings": {
     "annual": [
@@ -5312,7 +5312,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5430,7 +5430,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5548,7 +5548,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5634,7 +5634,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5752,7 +5752,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5838,7 +5838,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -5848,9 +5848,9 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.64706,
-   "target_price": 217.89351,
-   "target_price_high": 279.61475,
-   "target_price_low": 142.48518,
+   "target_price": 219.10188,
+   "target_price_high": 281.16544,
+   "target_price_low": 143.27536,
    "analyst_count": 17,
    "per_fwd": 32.93122,
    "eps_fwd": 5.514524,
@@ -5916,7 +5916,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6050,7 +6050,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6064,7 +6064,7 @@
    "target_price_high": 105.0,
    "target_price_low": 90.0,
    "analyst_count": 10,
-   "per_fwd": -286.7273,
+   "per_fwd": -289.68182,
    "eps_fwd": -0.22,
    "earnings": {
     "annual": [
@@ -6160,7 +6160,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6294,7 +6294,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6404,7 +6404,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6538,7 +6538,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6656,7 +6656,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6670,7 +6670,7 @@
    "target_price_high": 14.0,
    "target_price_low": 13.0,
    "analyst_count": 3,
-   "per_fwd": 8.902798,
+   "per_fwd": 8.983799,
    "eps_fwd": 1.358,
    "earnings": {
     "annual": [
@@ -6766,7 +6766,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6884,7 +6884,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -6894,11 +6894,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.5,
-   "target_price": 15.4,
+   "target_price": 15.0,
    "target_price_high": 20.0,
    "target_price_low": 12.0,
-   "analyst_count": 5,
-   "per_fwd": 27.76699,
+   "analyst_count": 6,
+   "per_fwd": 25.902914,
    "eps_fwd": 0.2575,
    "earnings": {
     "annual": [
@@ -6929,7 +6929,7 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 334269500.0,
+      "revenue": 334131000.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.045
@@ -6937,10 +6937,10 @@
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 389211830.0,
+      "revenue": 389181570.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 0.2575
+      "eps": 0.236
      }
     ],
     "quarterly": [
@@ -6979,22 +6979,22 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 99116830.0,
+      "revenue": 98971570.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 0.0275
+      "eps": 0.03
      },
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 87780330.0,
+      "revenue": 87135250.0,
       "operating_income": null,
       "net_income": null,
       "eps": 0.01
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7072,7 +7072,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7206,7 +7206,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7292,7 +7292,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7426,7 +7426,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7440,7 +7440,7 @@
    "target_price_high": 2.0,
    "target_price_low": 1.0,
    "analyst_count": 3,
-   "per_fwd": -6.734616,
+   "per_fwd": -6.7630773,
    "eps_fwd": -0.13,
    "earnings": {
     "annual": [
@@ -7536,7 +7536,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7622,7 +7622,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7632,9 +7632,9 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 4.501423,
-   "target_price_high": 4.501423,
-   "target_price_low": 4.501423,
+   "target_price": 4.5019393,
+   "target_price_high": 4.5019393,
+   "target_price_low": 4.5019393,
    "analyst_count": 1,
    "per_fwd": 2.310334,
    "eps_fwd": 0.6708987,
@@ -7700,7 +7700,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7818,7 +7818,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7904,7 +7904,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -7912,13 +7912,13 @@
    "name": "스킨헬스 시스템스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "hold",
-   "opinion_score": 3.0,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 13.14286,
    "target_price_high": 24.0,
    "target_price_low": 5.0,
    "analyst_count": 7,
-   "per_fwd": 2.799107,
+   "per_fwd": 2.939732,
    "eps_fwd": 4.48,
    "earnings": {
     "annual": [
@@ -8014,7 +8014,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8116,7 +8116,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8250,7 +8250,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8336,7 +8336,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8350,7 +8350,7 @@
    "target_price_high": 520.0,
    "target_price_low": 390.0,
    "analyst_count": 23,
-   "per_fwd": 29.49845,
+   "per_fwd": 29.433403,
    "eps_fwd": 15.37369,
    "earnings": {
     "annual": [
@@ -8414,7 +8414,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8428,7 +8428,7 @@
    "target_price_high": 145.0,
    "target_price_low": 70.0,
    "analyst_count": 29,
-   "per_fwd": 24.766853,
+   "per_fwd": 24.683588,
    "eps_fwd": 4.08328,
    "earnings": {
     "annual": [
@@ -8524,7 +8524,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8538,8 +8538,8 @@
    "target_price_high": 766.0,
    "target_price_low": 520.0,
    "analyst_count": 25,
-   "per_fwd": 18.210875,
-   "eps_fwd": 32.41799,
+   "per_fwd": 18.156422,
+   "eps_fwd": 32.13959,
    "earnings": {
     "annual": [
      {
@@ -8634,7 +8634,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8768,7 +8768,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8902,7 +8902,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -8916,7 +8916,7 @@
    "target_price_high": 140.0,
    "target_price_low": 110.0,
    "analyst_count": 16,
-   "per_fwd": 22.944286,
+   "per_fwd": 22.870394,
    "eps_fwd": 4.19538,
    "earnings": {
     "annual": [
@@ -9012,7 +9012,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9146,7 +9146,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9280,7 +9280,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9414,7 +9414,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9532,7 +9532,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9642,7 +9642,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9656,7 +9656,7 @@
    "target_price_high": 12.48,
    "target_price_low": 12.48,
    "analyst_count": 1,
-   "per_fwd": 4.5752215,
+   "per_fwd": 4.5663714,
    "eps_fwd": 1.13,
    "earnings": {
     "annual": [
@@ -9752,7 +9752,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9862,7 +9862,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -9972,7 +9972,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10082,7 +10082,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10192,7 +10192,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10310,7 +10310,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10396,7 +10396,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10506,7 +10506,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10616,7 +10616,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10624,13 +10624,13 @@
    "name": "GE 헬스케어 테크놀로지스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.0,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 90.0187,
    "target_price_high": 100.43,
    "target_price_low": 75.0,
    "analyst_count": 23,
-   "per_fwd": 14.424791,
+   "per_fwd": 14.388397,
    "eps_fwd": 5.4954,
    "earnings": {
     "annual": [
@@ -10726,7 +10726,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10740,7 +10740,7 @@
    "target_price_high": 300.0,
    "target_price_low": 207.0,
    "analyst_count": 15,
-   "per_fwd": 23.646008,
+   "per_fwd": 23.723862,
    "eps_fwd": 7.83515,
    "earnings": {
     "annual": [
@@ -10774,7 +10774,7 @@
       "revenue": 35559299780.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 6.738
+      "eps": 6.90675
      },
      {
       "period": "차년도(+1Y)",
@@ -10836,7 +10836,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -10850,7 +10850,7 @@
    "target_price_high": 915.0,
    "target_price_low": 648.0,
    "analyst_count": 13,
-   "per_fwd": 23.93756,
+   "per_fwd": 23.57069,
    "eps_fwd": 27.72129,
    "earnings": {
     "annual": [
@@ -10946,7 +10946,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11056,7 +11056,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11070,7 +11070,7 @@
    "target_price_high": 41.0,
    "target_price_low": 25.0,
    "analyst_count": 5,
-   "per_fwd": 14.538414,
+   "per_fwd": 14.457109,
    "eps_fwd": 1.96789,
    "earnings": {
     "annual": [
@@ -11166,7 +11166,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11180,7 +11180,7 @@
    "target_price_high": 180.0,
    "target_price_low": 135.0,
    "analyst_count": 14,
-   "per_fwd": 32.43081,
+   "per_fwd": 33.19623,
    "eps_fwd": 3.56667,
    "earnings": {
     "annual": [
@@ -11276,7 +11276,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11386,7 +11386,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11400,7 +11400,7 @@
    "target_price_high": 115.0,
    "target_price_low": 102.5,
    "analyst_count": 6,
-   "per_fwd": 15.394326,
+   "per_fwd": 15.382303,
    "eps_fwd": 6.65375,
    "earnings": {
     "annual": [
@@ -11496,7 +11496,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11510,7 +11510,7 @@
    "target_price_high": 105.0,
    "target_price_low": 83.0,
    "analyst_count": 8,
-   "per_fwd": 62.861702,
+   "per_fwd": 61.882977,
    "eps_fwd": 0.94,
    "earnings": {
     "annual": [
@@ -11606,7 +11606,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11620,7 +11620,7 @@
    "target_price_high": 15.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -74.30769,
+   "per_fwd": -78.61539,
    "eps_fwd": -0.065,
    "earnings": {
     "annual": [
@@ -11716,7 +11716,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11826,7 +11826,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -11840,7 +11840,7 @@
    "target_price_high": 18.9,
    "target_price_low": 18.9,
    "analyst_count": 2,
-   "per_fwd": 17.19626,
+   "per_fwd": 17.186914,
    "eps_fwd": 1.07,
    "earnings": {
     "annual": [
@@ -11871,10 +11871,10 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 868200000.0,
+      "revenue": 879000000.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 1.14
+      "eps": 1.04667
      },
      {
       "period": "차년도(+1Y)",
@@ -11936,7 +11936,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12054,7 +12054,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12068,7 +12068,7 @@
    "target_price_high": 0.6,
    "target_price_low": 0.4,
    "analyst_count": 2,
-   "per_fwd": 8.816013,
+   "per_fwd": 8.745031,
    "eps_fwd": 0.03522,
    "earnings": {
     "annual": [
@@ -12164,7 +12164,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12178,7 +12178,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": -0.4476,
+   "per_fwd": -0.5188,
    "eps_fwd": -0.25,
    "earnings": {
     "annual": [
@@ -12274,7 +12274,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12288,7 +12288,7 @@
    "target_price_high": 1795.0,
    "target_price_low": 960.0,
    "analyst_count": 30,
-   "per_fwd": 26.316757,
+   "per_fwd": 26.070734,
    "eps_fwd": 50.88963,
    "earnings": {
     "annual": [
@@ -12384,7 +12384,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12394,12 +12394,12 @@
    "source": "yfinance",
    "opinion": "hold",
    "opinion_score": 2.85714,
-   "target_price": 44.605858,
-   "target_price_high": 61.785427,
-   "target_price_low": 38.02178,
+   "target_price": 44.40363,
+   "target_price_high": 61.465717,
+   "target_price_low": 37.825035,
    "analyst_count": 13,
-   "per_fwd": 11.419876,
-   "eps_fwd": 3.487779,
+   "per_fwd": 11.302681,
+   "eps_fwd": 3.512441,
    "earnings": {
     "annual": [
      {
@@ -12432,7 +12432,7 @@
       "revenue": 311455960230.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 23.7593
+      "eps": 23.7613
      },
      {
       "period": "차년도(+1Y)",
@@ -12440,7 +12440,7 @@
       "revenue": 316769839230.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 23.209
+      "eps": 23.21445
      }
     ],
     "quarterly": [
@@ -12482,7 +12482,7 @@
       "revenue": 80436498060.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 4.90825
+      "eps": 4.91325
      },
      {
       "period": "차분기(+1Q)",
@@ -12490,11 +12490,11 @@
       "revenue": 77184819500.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 5.675
+      "eps": 5.685
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12508,7 +12508,7 @@
    "target_price_high": 115.0,
    "target_price_low": 78.0,
    "analyst_count": 27,
-   "per_fwd": 26.110765,
+   "per_fwd": 26.075745,
    "eps_fwd": 3.14085,
    "earnings": {
     "annual": [
@@ -12604,7 +12604,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12618,8 +12618,8 @@
    "target_price_high": 200.0,
    "target_price_low": 110.0,
    "analyst_count": 25,
-   "per_fwd": 17.571074,
-   "eps_fwd": 7.9039,
+   "per_fwd": 17.568533,
+   "eps_fwd": 7.92098,
    "earnings": {
     "annual": [
      {
@@ -12714,7 +12714,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12728,7 +12728,7 @@
    "target_price_high": 24.0,
    "target_price_low": 23.12,
    "analyst_count": 3,
-   "per_fwd": 19.367231,
+   "per_fwd": 19.593222,
    "eps_fwd": 0.885,
    "earnings": {
     "annual": [
@@ -12824,7 +12824,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12838,7 +12838,7 @@
    "target_price_high": 50.0,
    "target_price_low": 18.0,
    "analyst_count": 21,
-   "per_fwd": 196.19206,
+   "per_fwd": 198.55725,
    "eps_fwd": 0.08456,
    "earnings": {
     "annual": [
@@ -12934,7 +12934,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -12942,13 +12942,13 @@
    "name": "베타 바이오닉스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 1.66667,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 25.24286,
    "target_price_high": 30.4,
    "target_price_low": 18.0,
    "analyst_count": 14,
-   "per_fwd": -11.531531,
+   "per_fwd": -11.504505,
    "eps_fwd": -2.22,
    "earnings": {
     "annual": [
@@ -13044,7 +13044,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13058,7 +13058,7 @@
    "target_price_high": 20.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -5.55674,
+   "per_fwd": -5.5141187,
    "eps_fwd": -1.877,
    "earnings": {
     "annual": [
@@ -13154,7 +13154,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13168,7 +13168,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": 10.813227,
+   "per_fwd": 11.438785,
    "eps_fwd": 11.19,
    "earnings": {
     "annual": [
@@ -13232,7 +13232,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13242,9 +13242,9 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 10.595133,
-   "target_price_high": 12.297691,
-   "target_price_low": 8.892575,
+   "target_price": 10.5978365,
+   "target_price_high": 12.30083,
+   "target_price_low": 8.894845,
    "analyst_count": 2,
    "per_fwd": 18.865522,
    "eps_fwd": 0.35249487,
@@ -13310,7 +13310,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13396,7 +13396,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13530,7 +13530,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13544,7 +13544,7 @@
    "target_price_high": 320.0,
    "target_price_low": 220.0,
    "analyst_count": 22,
-   "per_fwd": 22.937101,
+   "per_fwd": 22.862402,
    "eps_fwd": 11.2451,
    "earnings": {
     "annual": [
@@ -13640,7 +13640,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13654,8 +13654,8 @@
    "target_price_high": 280.0,
    "target_price_low": 139.0,
    "analyst_count": 23,
-   "per_fwd": 20.006166,
-   "eps_fwd": 7.88007,
+   "per_fwd": 20.240723,
+   "eps_fwd": 7.74923,
    "earnings": {
     "annual": [
      {
@@ -13718,7 +13718,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13828,7 +13828,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13842,7 +13842,7 @@
    "target_price_high": 103.0,
    "target_price_low": 59.0,
    "analyst_count": 17,
-   "per_fwd": 20.013103,
+   "per_fwd": 19.847364,
    "eps_fwd": 3.86147,
    "earnings": {
     "annual": [
@@ -13938,7 +13938,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -13952,7 +13952,7 @@
    "target_price_high": 79.0,
    "target_price_low": 59.0,
    "analyst_count": 15,
-   "per_fwd": 11.921261,
+   "per_fwd": 11.880379,
    "eps_fwd": 4.8921,
    "earnings": {
     "annual": [
@@ -14048,7 +14048,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14062,7 +14062,7 @@
    "target_price_high": 322.0,
    "target_price_low": 225.0,
    "analyst_count": 13,
-   "per_fwd": 194.73065,
+   "per_fwd": 193.84367,
    "eps_fwd": 1.40928,
    "earnings": {
     "annual": [
@@ -14158,7 +14158,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14268,7 +14268,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14276,13 +14276,13 @@
    "name": "바슈 헬스 컴퍼니스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "hold",
-   "opinion_score": 3.0,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 8.8,
    "target_price_high": 10.0,
    "target_price_low": 7.0,
    "analyst_count": 5,
-   "per_fwd": 1.9618653,
+   "per_fwd": 1.9274064,
    "eps_fwd": 4.353,
    "earnings": {
     "annual": [
@@ -14378,7 +14378,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14392,7 +14392,7 @@
    "target_price_high": 37.0,
    "target_price_low": 19.0,
    "analyst_count": 9,
-   "per_fwd": 21.342163,
+   "per_fwd": 21.245031,
    "eps_fwd": 1.1325,
    "earnings": {
     "annual": [
@@ -14488,7 +14488,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14502,7 +14502,7 @@
    "target_price_high": 14.0,
    "target_price_low": 10.0,
    "analyst_count": 6,
-   "per_fwd": -43.128185,
+   "per_fwd": -43.18391,
    "eps_fwd": -0.35893,
    "earnings": {
     "annual": [
@@ -14598,7 +14598,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14732,7 +14732,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14818,7 +14818,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14832,8 +14832,8 @@
    "target_price_high": 121.0,
    "target_price_low": 95.0,
    "analyst_count": 28,
-   "per_fwd": 14.733913,
-   "eps_fwd": 6.31129,
+   "per_fwd": 14.683006,
+   "eps_fwd": 6.30661,
    "earnings": {
     "annual": [
      {
@@ -14928,7 +14928,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -14942,7 +14942,7 @@
    "target_price_high": 60.0,
    "target_price_low": 41.0,
    "analyst_count": 29,
-   "per_fwd": 14.474706,
+   "per_fwd": 14.656717,
    "eps_fwd": 3.13167,
    "earnings": {
     "annual": [
@@ -15008,8 +15008,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 5442000000.0,
-      "operating_income": null,
-      "net_income": null,
+      "operating_income": 1246000000.0,
+      "net_income": 907000000.0,
       "eps": 0.61
      },
      {
@@ -15038,7 +15038,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15052,7 +15052,7 @@
    "target_price_high": 135.0,
    "target_price_low": 84.0,
    "analyst_count": 28,
-   "per_fwd": 30.630383,
+   "per_fwd": 30.445293,
    "eps_fwd": 3.40381,
    "earnings": {
     "annual": [
@@ -15118,8 +15118,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 1741000000.0,
-      "operating_income": null,
-      "net_income": null,
+      "operating_income": 519500000.0,
+      "net_income": 241900000.0,
       "eps": 0.42
      },
      {
@@ -15148,7 +15148,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15162,7 +15162,7 @@
    "target_price_high": 252.0,
    "target_price_low": 195.0,
    "analyst_count": 16,
-   "per_fwd": 14.962748,
+   "per_fwd": 14.784936,
    "eps_fwd": 14.28481,
    "earnings": {
     "annual": [
@@ -15258,7 +15258,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15368,7 +15368,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15478,7 +15478,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15492,7 +15492,7 @@
    "target_price_high": 115.0,
    "target_price_low": 75.0,
    "analyst_count": 14,
-   "per_fwd": 11.644177,
+   "per_fwd": 11.662658,
    "eps_fwd": 7.57546,
    "earnings": {
     "annual": [
@@ -15588,7 +15588,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15698,7 +15698,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15712,7 +15712,7 @@
    "target_price_high": 40.0,
    "target_price_low": 23.0,
    "analyst_count": 13,
-   "per_fwd": 12.583831,
+   "per_fwd": 12.4277525,
    "eps_fwd": 2.05025,
    "earnings": {
     "annual": [
@@ -15808,7 +15808,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15853,10 +15853,10 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 166514564660.0,
+      "revenue": 166517201020.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 151.27283
+      "eps": 151.27249
      },
      {
       "period": "차년도(+1Y)",
@@ -15864,7 +15864,7 @@
       "revenue": 181555715720.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 167.44579
+      "eps": 167.44582
      }
     ],
     "quarterly": [
@@ -15918,7 +15918,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -15932,7 +15932,7 @@
    "target_price_high": 190.0,
    "target_price_low": 158.0,
    "analyst_count": 11,
-   "per_fwd": 14.621571,
+   "per_fwd": 14.511003,
    "eps_fwd": 10.94342,
    "earnings": {
     "annual": [
@@ -16028,7 +16028,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16042,7 +16042,7 @@
    "target_price_high": 120.0,
    "target_price_low": 75.0,
    "analyst_count": 11,
-   "per_fwd": 19.85803,
+   "per_fwd": 19.942087,
    "eps_fwd": 4.75878,
    "earnings": {
     "annual": [
@@ -16138,7 +16138,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16218,8 +16218,8 @@
       "period": "2026-06-30",
       "is_estimate": false,
       "revenue": 464110000.0,
-      "operating_income": null,
-      "net_income": null,
+      "operating_income": 44613000.0,
+      "net_income": 23605000.0,
       "eps": 0.69
      },
      {
@@ -16248,7 +16248,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16256,13 +16256,13 @@
    "name": "펄스 바이오사이언시스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "none",
-   "opinion_score": null,
+   "opinion": "strong_buy",
+   "opinion_score": 1.2,
    "target_price": 67.2,
    "target_price_high": 77.0,
    "target_price_low": 60.0,
    "analyst_count": 5,
-   "per_fwd": -35.183334,
+   "per_fwd": -34.708332,
    "eps_fwd": -1.2,
    "earnings": {
     "annual": [
@@ -16293,7 +16293,7 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 1772000.0,
+      "revenue": 1707000.0,
       "operating_income": null,
       "net_income": null,
       "eps": -1.04667
@@ -16301,7 +16301,7 @@
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 4670000.0,
+      "revenue": 3962500.0,
       "operating_income": null,
       "net_income": null,
       "eps": -1.2
@@ -16343,7 +16343,7 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 560000.0,
+      "revenue": 495000.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.27667
@@ -16351,14 +16351,14 @@
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 743330.0,
+      "revenue": 551670.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.3
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16372,7 +16372,7 @@
    "target_price_high": 24.0,
    "target_price_low": 11.9,
    "analyst_count": 3,
-   "per_fwd": 15.833332,
+   "per_fwd": 16.041666,
    "eps_fwd": 0.72,
    "earnings": {
     "annual": [
@@ -16468,7 +16468,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16478,11 +16478,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.55556,
-   "target_price": 4.911763,
-   "target_price_high": 7.257037,
-   "target_price_low": 3.7766693,
+   "target_price": 4.913017,
+   "target_price_high": 7.258889,
+   "target_price_low": 3.7776332,
    "analyst_count": 8,
-   "per_fwd": 8.832175,
+   "per_fwd": 8.856506,
    "eps_fwd": 0.41099727,
    "earnings": {
     "annual": [
@@ -16546,7 +16546,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16656,7 +16656,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16664,11 +16664,11 @@
    "name": "웨이창 의료과학",
    "market": "HK",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 1.71429,
-   "target_price": 14.116265,
-   "target_price_high": 18.021767,
-   "target_price_low": 9.850018,
+   "opinion": "none",
+   "opinion_score": null,
+   "target_price": 14.117579,
+   "target_price_high": 18.023445,
+   "target_price_low": 9.850934,
    "analyst_count": 7,
    "per_fwd": 23.270334,
    "eps_fwd": 0.261062,
@@ -16734,7 +16734,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16748,7 +16748,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": 15.981374,
+   "per_fwd": 17.049341,
    "eps_fwd": 1.5730813,
    "earnings": {
     "annual": [
@@ -16779,7 +16779,7 @@
     ],
     "quarterly": []
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16824,7 +16824,7 @@
     ],
     "quarterly": []
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -16834,11 +16834,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.25,
-   "target_price": 9.865844,
-   "target_price_high": 10.777383,
-   "target_price_low": 8.660943,
+   "target_price": 9.868361,
+   "target_price_high": 10.780133,
+   "target_price_low": 8.663153,
    "analyst_count": 4,
-   "per_fwd": 22.796682,
+   "per_fwd": 23.10064,
    "eps_fwd": 0.16449761,
    "earnings": {
     "annual": [
@@ -16902,7 +16902,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17012,7 +17012,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17022,9 +17022,9 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 6.906061,
-   "target_price_high": 7.6074257,
-   "target_price_low": 6.204696,
+   "target_price": 6.907823,
+   "target_price_high": 7.609367,
+   "target_price_low": 6.2062798,
    "analyst_count": 2,
    "per_fwd": 37.886024,
    "eps_fwd": 0.033785544,
@@ -17090,7 +17090,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17208,7 +17208,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17294,7 +17294,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17308,7 +17308,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": 7.3393455,
+   "per_fwd": 7.0724597,
    "eps_fwd": 0.074938565,
    "earnings": {
     "annual": [
@@ -17339,7 +17339,7 @@
     ],
     "quarterly": []
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17353,7 +17353,7 @@
    "target_price_high": 10.0,
    "target_price_low": 6.0,
    "analyst_count": 3,
-   "per_fwd": -1.1146573,
+   "per_fwd": -1.2191564,
    "eps_fwd": -2.29667,
    "earnings": {
     "annual": [
@@ -17449,7 +17449,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17463,8 +17463,8 @@
    "target_price_high": 410.0,
    "target_price_low": 265.0,
    "analyst_count": 29,
-   "per_fwd": 17.970108,
-   "eps_fwd": 16.27258,
+   "per_fwd": 17.791847,
+   "eps_fwd": 16.27768,
    "earnings": {
     "annual": [
      {
@@ -17559,7 +17559,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17573,8 +17573,8 @@
    "target_price_high": 140.0,
    "target_price_low": 95.0,
    "analyst_count": 23,
-   "per_fwd": 11.657483,
-   "eps_fwd": 8.96763,
+   "per_fwd": 11.506898,
+   "eps_fwd": 8.96245,
    "earnings": {
     "annual": [
      {
@@ -17607,7 +17607,7 @@
       "revenue": 8615845030.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 8.55693
+      "eps": 8.55765
      },
      {
       "period": "차년도(+1Y)",
@@ -17669,7 +17669,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17683,7 +17683,7 @@
    "target_price_high": 110.0,
    "target_price_low": 75.0,
    "analyst_count": 14,
-   "per_fwd": 14.910038,
+   "per_fwd": 14.778557,
    "eps_fwd": 5.32393,
    "earnings": {
     "annual": [
@@ -17779,7 +17779,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17793,7 +17793,7 @@
    "target_price_high": 38.0,
    "target_price_low": 30.9,
    "analyst_count": 5,
-   "per_fwd": 13.356866,
+   "per_fwd": 13.281047,
    "eps_fwd": 2.37406,
    "earnings": {
     "annual": [
@@ -17857,7 +17857,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17865,14 +17865,14 @@
    "name": "인테그라 라이프사이언시스 홀딩스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "hold",
-   "opinion_score": 2.75,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 15.55556,
    "target_price_high": 23.0,
    "target_price_low": 13.0,
    "analyst_count": 9,
-   "per_fwd": 5.7550898,
-   "eps_fwd": 2.3527,
+   "per_fwd": 5.714383,
+   "eps_fwd": 2.35546,
    "earnings": {
     "annual": [
      {
@@ -17967,7 +17967,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -17977,11 +17977,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 7.7685103,
-   "target_price_high": 8.482222,
-   "target_price_low": 6.5950623,
+   "target_price": 7.7704926,
+   "target_price_high": 8.4843855,
+   "target_price_low": 6.596745,
    "analyst_count": 5,
-   "per_fwd": 10.202722,
+   "per_fwd": 10.406572,
    "eps_fwd": 0.49055538,
    "earnings": {
     "annual": [
@@ -18045,7 +18045,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18059,7 +18059,7 @@
    "target_price_high": 10.0,
    "target_price_low": 9.0,
    "analyst_count": 4,
-   "per_fwd": 32.77778,
+   "per_fwd": 31.722221,
    "eps_fwd": 0.18,
    "earnings": {
     "annual": [
@@ -18155,7 +18155,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18169,8 +18169,8 @@
    "target_price_high": 685.0,
    "target_price_low": 324.0,
    "analyst_count": 32,
-   "per_fwd": 34.46868,
-   "eps_fwd": 12.46813,
+   "per_fwd": 34.501278,
+   "eps_fwd": 12.47606,
    "earnings": {
     "annual": [
      {
@@ -18265,7 +18265,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18275,9 +18275,9 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 35.866722,
-   "target_price_high": 42.011333,
-   "target_price_low": 24.757645,
+   "target_price": 35.875874,
+   "target_price_high": 42.022053,
+   "target_price_low": 24.763962,
    "analyst_count": 10,
    "per_fwd": 70.63953,
    "eps_fwd": 0.29983214,
@@ -18343,7 +18343,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18353,11 +18353,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 51.849724,
-   "target_price_high": 60.383205,
-   "target_price_low": 37.014183,
+   "target_price": 51.862953,
+   "target_price_high": 60.398617,
+   "target_price_low": 37.02363,
    "analyst_count": 5,
-   "per_fwd": 37.695507,
+   "per_fwd": 37.38737,
    "eps_fwd": 0.5841545,
    "earnings": {
     "annual": [
@@ -18421,7 +18421,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18555,7 +18555,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18569,7 +18569,7 @@
    "target_price_high": 26.0,
    "target_price_low": 17.1,
    "analyst_count": 2,
-   "per_fwd": 1103.0,
+   "per_fwd": 1142.0,
    "eps_fwd": 0.01,
    "earnings": {
     "annual": [
@@ -18665,7 +18665,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18679,7 +18679,7 @@
    "target_price_high": 36.0,
    "target_price_low": 16.0,
    "analyst_count": 12,
-   "per_fwd": -23.900473,
+   "per_fwd": -24.23019,
    "eps_fwd": -1.24349,
    "earnings": {
     "annual": [
@@ -18775,7 +18775,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18909,7 +18909,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -18923,7 +18923,7 @@
    "target_price_high": 2.0,
    "target_price_low": 2.0,
    "analyst_count": 1,
-   "per_fwd": -9.428572,
+   "per_fwd": -12.857142,
    "eps_fwd": -0.14,
    "earnings": {
     "annual": [
@@ -19019,7 +19019,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19105,7 +19105,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19119,8 +19119,8 @@
    "target_price_high": 3.0,
    "target_price_low": 2.0,
    "analyst_count": 4,
-   "per_fwd": -4.260623,
-   "eps_fwd": -0.18333,
+   "per_fwd": -4.700588,
+   "eps_fwd": -0.17,
    "earnings": {
     "annual": [
      {
@@ -19215,7 +19215,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19229,7 +19229,7 @@
    "target_price_high": 12.0,
    "target_price_low": 2.0,
    "analyst_count": 5,
-   "per_fwd": -2.2813952,
+   "per_fwd": -2.0590115,
    "eps_fwd": -0.344,
    "earnings": {
     "annual": [
@@ -19325,7 +19325,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19411,7 +19411,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19421,11 +19421,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.5,
-   "target_price": 12.5,
-   "target_price_high": 15.0,
+   "target_price": 14.0,
+   "target_price_high": 18.0,
    "target_price_low": 11.0,
    "analyst_count": 4,
-   "per_fwd": -17.581198,
+   "per_fwd": -18.466867,
    "eps_fwd": -0.75649,
    "earnings": {
     "annual": [
@@ -19448,7 +19448,7 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 579210.0,
+      "revenue": 580550.0,
       "operating_income": null,
       "net_income": null,
       "eps": -1.31829
@@ -19466,7 +19466,7 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 208320.0,
+      "revenue": 210320.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.26088
@@ -19474,14 +19474,14 @@
      {
       "period": "차분기(+1Q)",
       "is_estimate": true,
-      "revenue": 218880.0,
+      "revenue": 217880.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.1935
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19491,11 +19491,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 134.34541,
-   "target_price_high": 172.96135,
-   "target_price_low": 76.97727,
+   "target_price": 134.37968,
+   "target_price_high": 173.0055,
+   "target_price_low": 76.99692,
    "analyst_count": 11,
-   "per_fwd": 546.3749,
+   "per_fwd": 548.78357,
    "eps_fwd": 0.12454819,
    "earnings": {
     "annual": [
@@ -19559,7 +19559,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19573,7 +19573,7 @@
    "target_price_high": 1060.0,
    "target_price_low": 60.0,
    "analyst_count": 10,
-   "per_fwd": 253.30534,
+   "per_fwd": 258.16275,
    "eps_fwd": 2.62075,
    "earnings": {
     "annual": [
@@ -19669,7 +19669,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19803,7 +19803,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -19921,7 +19921,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20039,7 +20039,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20053,7 +20053,7 @@
    "target_price_high": 320.0,
    "target_price_low": 210.0,
    "analyst_count": 17,
-   "per_fwd": 17.950737,
+   "per_fwd": 17.924316,
    "eps_fwd": 13.24681,
    "earnings": {
     "annual": [
@@ -20149,7 +20149,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20159,11 +20159,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.29412,
-   "target_price": 61.73031,
-   "target_price_high": 96.35916,
-   "target_price_low": 44.968468,
+   "target_price": 61.746063,
+   "target_price_high": 96.38375,
+   "target_price_low": 44.979942,
    "analyst_count": 16,
-   "per_fwd": 12.598344,
+   "per_fwd": 12.861097,
    "eps_fwd": 2.8924437,
    "earnings": {
     "annual": [
@@ -20227,7 +20227,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20244,7 +20244,7 @@
    "per_fwd": null,
    "eps_fwd": null,
    "earnings": null,
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": "no consensus data found"
   },
   {
@@ -20354,7 +20354,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20368,7 +20368,7 @@
    "target_price_high": 151.0,
    "target_price_low": 110.0,
    "analyst_count": 16,
-   "per_fwd": 40.447147,
+   "per_fwd": 40.010025,
    "eps_fwd": 3.27143,
    "earnings": {
     "annual": [
@@ -20464,7 +20464,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20472,13 +20472,13 @@
    "name": "힘스 앤드 허스 헬스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "hold",
-   "opinion_score": 2.73333,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 22.5,
    "target_price_high": 32.0,
    "target_price_low": 14.0,
    "analyst_count": 13,
-   "per_fwd": 40.966663,
+   "per_fwd": 40.0,
    "eps_fwd": 0.3,
    "earnings": {
     "annual": [
@@ -20574,7 +20574,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20588,7 +20588,7 @@
    "target_price_high": 32.0,
    "target_price_low": 18.0,
    "analyst_count": 16,
-   "per_fwd": 18.335543,
+   "per_fwd": 18.068743,
    "eps_fwd": 1.08696,
    "earnings": {
     "annual": [
@@ -20684,7 +20684,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20694,9 +20694,9 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 2.0625,
-   "target_price": 4.050337,
-   "target_price_high": 8.022483,
-   "target_price_low": 2.4997506,
+   "target_price": 4.0513706,
+   "target_price_high": 8.02453,
+   "target_price_low": 2.5003886,
    "analyst_count": 16,
    "per_fwd": 15.808378,
    "eps_fwd": 0.17079552,
@@ -20762,7 +20762,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20770,13 +20770,13 @@
    "name": "Doximity Inc",
    "market": "US",
    "source": "yfinance",
-   "opinion": "hold",
-   "opinion_score": 2.61905,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 32.16667,
    "target_price_high": 41.0,
    "target_price_low": 18.0,
    "analyst_count": 18,
-   "per_fwd": 19.690224,
+   "per_fwd": 19.59386,
    "eps_fwd": 1.55661,
    "earnings": {
     "annual": [
@@ -20872,7 +20872,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20880,13 +20880,13 @@
    "name": "하트플로우",
    "market": "US",
    "source": "yfinance",
-   "opinion": "strong_buy",
-   "opinion_score": 1.44444,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 63.125,
    "target_price_high": 72.0,
    "target_price_low": 55.0,
    "analyst_count": 8,
-   "per_fwd": -162.84508,
+   "per_fwd": -162.73195,
    "eps_fwd": -0.26516,
    "earnings": {
     "annual": [
@@ -20982,7 +20982,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -20996,8 +20996,8 @@
    "target_price_high": 206.0,
    "target_price_low": 120.0,
    "analyst_count": 15,
-   "per_fwd": 78.19506,
-   "eps_fwd": 1.53667,
+   "per_fwd": 77.222404,
+   "eps_fwd": 1.5625,
    "earnings": {
     "annual": [
      {
@@ -21092,7 +21092,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21106,7 +21106,7 @@
    "target_price_high": 85.0,
    "target_price_low": 45.0,
    "analyst_count": 15,
-   "per_fwd": 37.36487,
+   "per_fwd": 37.304287,
    "eps_fwd": 1.48562,
    "earnings": {
     "annual": [
@@ -21202,7 +21202,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21212,11 +21212,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 2.26667,
-   "target_price": 9.846396,
-   "target_price_high": 14.502316,
-   "target_price_low": 6.009514,
+   "target_price": 9.848909,
+   "target_price_high": 14.506017,
+   "target_price_low": 6.0110474,
    "analyst_count": 14,
-   "per_fwd": 20.237757,
+   "per_fwd": 20.717531,
    "eps_fwd": 0.22927442,
    "earnings": {
     "annual": [
@@ -21280,7 +21280,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21294,7 +21294,7 @@
    "target_price_high": 35.0,
    "target_price_low": 13.0,
    "analyst_count": 12,
-   "per_fwd": 15.805929,
+   "per_fwd": 15.603288,
    "eps_fwd": 0.69088,
    "earnings": {
     "annual": [
@@ -21390,7 +21390,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21404,7 +21404,7 @@
    "target_price_high": 3.5,
    "target_price_low": 1.75,
    "analyst_count": 11,
-   "per_fwd": 6.6173096,
+   "per_fwd": 6.6500688,
    "eps_fwd": 0.30526,
    "earnings": {
     "annual": [
@@ -21500,7 +21500,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21514,7 +21514,7 @@
    "target_price_high": 11.5,
    "target_price_low": 6.0,
    "analyst_count": 18,
-   "per_fwd": -14.205775,
+   "per_fwd": -13.935018,
    "eps_fwd": -0.554,
    "earnings": {
     "annual": [
@@ -21610,7 +21610,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21728,7 +21728,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21742,7 +21742,7 @@
    "target_price_high": 19.0,
    "target_price_low": 10.0,
    "analyst_count": 15,
-   "per_fwd": 7.3893785,
+   "per_fwd": 7.416347,
    "eps_fwd": 1.48321,
    "earnings": {
     "annual": [
@@ -21838,7 +21838,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -21956,7 +21956,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22074,7 +22074,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22160,7 +22160,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22174,7 +22174,7 @@
    "target_price_high": 18.0,
    "target_price_low": 12.0,
    "analyst_count": 5,
-   "per_fwd": -10.715596,
+   "per_fwd": -10.266054,
    "eps_fwd": -1.09,
    "earnings": {
     "annual": [
@@ -22270,7 +22270,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22284,7 +22284,7 @@
    "target_price_high": 2.0,
    "target_price_low": 1.4,
    "analyst_count": 3,
-   "per_fwd": -47.272724,
+   "per_fwd": -46.90909,
    "eps_fwd": -0.0275,
    "earnings": {
     "annual": [
@@ -22380,7 +22380,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22394,7 +22394,7 @@
    "target_price_high": 1.5,
    "target_price_low": 1.0,
    "analyst_count": 4,
-   "per_fwd": 5.968755,
+   "per_fwd": 5.9428034,
    "eps_fwd": 0.19267,
    "earnings": {
     "annual": [
@@ -22490,7 +22490,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22576,7 +22576,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22662,7 +22662,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22748,7 +22748,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22834,7 +22834,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -22842,13 +22842,13 @@
    "name": "레비티",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.42105,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 168.4375,
    "target_price_high": 200.0,
    "target_price_low": 122.0,
    "analyst_count": 16,
-   "per_fwd": 26.155703,
+   "per_fwd": 26.187534,
    "eps_fwd": 5.96887,
    "earnings": {
     "annual": [
@@ -22944,7 +22944,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23062,7 +23062,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23172,7 +23172,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23290,7 +23290,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23298,13 +23298,13 @@
    "name": "트위스트 바이오사이언스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.0,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 128.59232,
    "target_price_high": 175.0,
    "target_price_low": 45.0,
    "analyst_count": 13,
-   "per_fwd": 1839.8898,
+   "per_fwd": 1813.868,
    "eps_fwd": 0.06533,
    "earnings": {
     "annual": [
@@ -23400,7 +23400,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23410,11 +23410,11 @@
    "source": "yfinance",
    "opinion": "none",
    "opinion_score": null,
-   "target_price": 238.06316,
-   "target_price_high": 277.35242,
-   "target_price_low": 215.32777,
+   "target_price": 238.12392,
+   "target_price_high": 277.4232,
+   "target_price_low": 215.38272,
    "analyst_count": 21,
-   "per_fwd": 17.730465,
+   "per_fwd": 18.197512,
    "eps_fwd": 11.56202,
    "earnings": {
     "annual": [
@@ -23510,7 +23510,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23620,7 +23620,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23754,7 +23754,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23768,8 +23768,8 @@
    "target_price_high": 900.0,
    "target_price_low": 550.0,
    "analyst_count": 23,
-   "per_fwd": 31.67004,
-   "eps_fwd": 22.75968,
+   "per_fwd": 31.368288,
+   "eps_fwd": 22.97862,
    "earnings": {
     "annual": [
      {
@@ -23832,7 +23832,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23840,13 +23840,13 @@
    "name": "아이큐비아 홀딩스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "strong_buy",
-   "opinion_score": 1.43478,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 311.45,
    "target_price_high": 350.0,
    "target_price_low": 268.0,
    "analyst_count": 20,
-   "per_fwd": 19.404179,
+   "per_fwd": 19.329117,
    "eps_fwd": 14.1217,
    "earnings": {
     "annual": [
@@ -23942,7 +23942,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -23952,11 +23952,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.53846,
-   "target_price": 61.41597,
-   "target_price_high": 79.68984,
-   "target_price_low": 50.145515,
+   "target_price": 61.43164,
+   "target_price_high": 79.71018,
+   "target_price_low": 50.158314,
    "analyst_count": 23,
-   "per_fwd": 24.756418,
+   "per_fwd": 24.598879,
    "eps_fwd": 2.221646,
    "earnings": {
     "annual": [
@@ -24020,7 +24020,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24028,8 +24028,8 @@
    "name": "싸토리우스",
    "market": "DE",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 1.75,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 277.46875,
    "target_price_high": 445.0,
    "target_price_low": 68.75,
@@ -24130,7 +24130,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24138,13 +24138,13 @@
    "name": "메드페이스 홀딩스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "hold",
-   "opinion_score": 2.92857,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 651.46155,
    "target_price_high": 730.0,
    "target_price_low": 370.0,
    "analyst_count": 13,
-   "per_fwd": 32.621147,
+   "per_fwd": 32.608532,
    "eps_fwd": 19.82058,
    "earnings": {
     "annual": [
@@ -24240,7 +24240,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24248,14 +24248,14 @@
    "name": "찰스 리버 래버러토리스 인터내셔널",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 1.61111,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 359.6,
    "target_price_high": 420.0,
    "target_price_low": 145.0,
    "analyst_count": 15,
-   "per_fwd": 27.798103,
-   "eps_fwd": 12.96959,
+   "per_fwd": 27.608608,
+   "eps_fwd": 12.98834,
    "earnings": {
     "annual": [
      {
@@ -24288,7 +24288,7 @@
       "revenue": 3952809700.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 11.47233
+      "eps": 11.47396
      },
      {
       "period": "차년도(+1Y)",
@@ -24296,7 +24296,7 @@
       "revenue": 4064116140.0,
       "operating_income": null,
       "net_income": null,
-      "eps": 12.96959
+      "eps": 12.98834
      }
     ],
     "quarterly": [
@@ -24350,7 +24350,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24364,7 +24364,7 @@
    "target_price_high": 268.0,
    "target_price_low": 180.0,
    "analyst_count": 18,
-   "per_fwd": 18.248024,
+   "per_fwd": 18.273922,
    "eps_fwd": 11.58372,
    "earnings": {
     "annual": [
@@ -24460,7 +24460,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24470,11 +24470,11 @@
    "source": "yfinance",
    "opinion": "strong_buy",
    "opinion_score": 1.25,
-   "target_price": 45.43147,
-   "target_price_high": 87.94579,
-   "target_price_low": 29.987043,
+   "target_price": 45.439,
+   "target_price_high": 87.960365,
+   "target_price_low": 29.992014,
    "analyst_count": 6,
-   "per_fwd": 95.73368,
+   "per_fwd": 97.92566,
    "eps_fwd": 0.39233842,
    "earnings": {
     "annual": [
@@ -24538,7 +24538,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24546,13 +24546,13 @@
    "name": "항저우 타이거 의약과기",
    "market": "HK",
    "source": "yfinance",
-   "opinion": "strong_buy",
-   "opinion_score": 1.45455,
-   "target_price": 53.222797,
-   "target_price_high": 72.9431,
-   "target_price_low": 43.891434,
+   "opinion": "none",
+   "opinion_score": null,
+   "target_price": 53.236378,
+   "target_price_high": 72.961716,
+   "target_price_low": 43.902637,
    "analyst_count": 11,
-   "per_fwd": 21.365252,
+   "per_fwd": 23.176365,
    "eps_fwd": 1.3582803,
    "earnings": {
     "annual": [
@@ -24648,7 +24648,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24662,7 +24662,7 @@
    "target_price_high": 531.0,
    "target_price_low": 354.03,
    "analyst_count": 26,
-   "per_fwd": 14.787905,
+   "per_fwd": 14.813292,
    "eps_fwd": 23.63418,
    "earnings": {
     "annual": [
@@ -24758,7 +24758,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24772,7 +24772,7 @@
    "target_price_high": 146.0,
    "target_price_low": 86.0,
    "analyst_count": 26,
-   "per_fwd": 9.134676,
+   "per_fwd": 9.127798,
    "eps_fwd": 8.7239,
    "earnings": {
     "annual": [
@@ -24868,7 +24868,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24882,7 +24882,7 @@
    "target_price_high": 523.0,
    "target_price_low": 406.0,
    "analyst_count": 21,
-   "per_fwd": 12.945355,
+   "per_fwd": 12.912337,
    "eps_fwd": 30.28654,
    "earnings": {
     "annual": [
@@ -24978,7 +24978,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -24992,7 +24992,7 @@
    "target_price_high": 400.0,
    "target_price_low": 304.0,
    "analyst_count": 25,
-   "per_fwd": 7.945693,
+   "per_fwd": 7.942085,
    "eps_fwd": 33.25701,
    "earnings": {
     "annual": [
@@ -25088,7 +25088,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25102,7 +25102,7 @@
    "target_price_high": 621.0,
    "target_price_low": 400.0,
    "analyst_count": 25,
-   "per_fwd": 21.497175,
+   "per_fwd": 21.369328,
    "eps_fwd": 20.57154,
    "earnings": {
     "annual": [
@@ -25198,7 +25198,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25212,7 +25212,7 @@
    "target_price_high": 90.0,
    "target_price_low": 62.0,
    "analyst_count": 18,
-   "per_fwd": 11.527967,
+   "per_fwd": 11.549508,
    "eps_fwd": 5.5708,
    "earnings": {
     "annual": [
@@ -25308,7 +25308,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25322,8 +25322,8 @@
    "target_price_high": 266.0,
    "target_price_low": 163.0,
    "analyst_count": 17,
-   "per_fwd": 24.108778,
-   "eps_fwd": 9.64379,
+   "per_fwd": 23.867496,
+   "eps_fwd": 9.65958,
    "earnings": {
     "annual": [
      {
@@ -25418,7 +25418,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25432,7 +25432,7 @@
    "target_price_high": 142.0,
    "target_price_low": 108.0,
    "analyst_count": 15,
-   "per_fwd": 18.282665,
+   "per_fwd": 18.337667,
    "eps_fwd": 5.63594,
    "earnings": {
     "annual": [
@@ -25528,7 +25528,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25542,7 +25542,7 @@
    "target_price_high": 6.0,
    "target_price_low": 5.0,
    "analyst_count": 5,
-   "per_fwd": 21.833332,
+   "per_fwd": 21.333332,
    "eps_fwd": 0.18,
    "earnings": {
     "annual": [
@@ -25638,7 +25638,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25652,7 +25652,7 @@
    "target_price_high": 42.0,
    "target_price_low": 35.0,
    "analyst_count": 12,
-   "per_fwd": 16.073889,
+   "per_fwd": 16.003098,
    "eps_fwd": 2.40141,
    "earnings": {
     "annual": [
@@ -25748,7 +25748,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25758,11 +25758,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 2.15385,
-   "target_price": 489.13635,
+   "target_price": 490.81818,
    "target_price_high": 585.0,
    "target_price_low": 401.0,
    "analyst_count": 22,
-   "per_fwd": 16.392908,
+   "per_fwd": 16.283129,
    "eps_fwd": 31.24461,
    "earnings": {
     "annual": [
@@ -25793,7 +25793,7 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 79182686900.0,
+      "revenue": 79182664630.0,
       "operating_income": null,
       "net_income": null,
       "eps": 30.0761
@@ -25858,7 +25858,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25868,11 +25868,11 @@
    "source": "yfinance",
    "opinion": "buy",
    "opinion_score": 1.56522,
-   "target_price": 313.86365,
+   "target_price": 315.13635,
    "target_price_high": 342.0,
    "target_price_low": 285.0,
    "analyst_count": 22,
-   "per_fwd": 15.15664,
+   "per_fwd": 15.05428,
    "eps_fwd": 20.22282,
    "earnings": {
     "annual": [
@@ -25968,7 +25968,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -25982,7 +25982,7 @@
    "target_price_high": 177.0,
    "target_price_low": 142.0,
    "analyst_count": 12,
-   "per_fwd": 18.284512,
+   "per_fwd": 18.185778,
    "eps_fwd": 6.88725,
    "earnings": {
     "annual": [
@@ -26078,7 +26078,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26092,8 +26092,8 @@
    "target_price_high": 250.0,
    "target_price_low": 168.0,
    "analyst_count": 17,
-   "per_fwd": 8.48431,
-   "eps_fwd": 23.01071,
+   "per_fwd": 8.547694,
+   "eps_fwd": 22.80849,
    "earnings": {
     "annual": [
      {
@@ -26188,7 +26188,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26202,7 +26202,7 @@
    "target_price_high": 240.0,
    "target_price_low": 210.0,
    "analyst_count": 5,
-   "per_fwd": 22.684078,
+   "per_fwd": 22.418427,
    "eps_fwd": 8.77091,
    "earnings": {
     "annual": [
@@ -26298,7 +26298,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26312,7 +26312,7 @@
    "target_price_high": 20.0,
    "target_price_low": 12.0,
    "analyst_count": 10,
-   "per_fwd": 32.954266,
+   "per_fwd": 31.457361,
    "eps_fwd": 0.44759,
    "earnings": {
     "annual": [
@@ -26408,7 +26408,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26422,7 +26422,7 @@
    "target_price_high": 20.0,
    "target_price_low": 12.0,
    "analyst_count": 6,
-   "per_fwd": 88.583336,
+   "per_fwd": 87.583336,
    "eps_fwd": 0.12,
    "earnings": {
     "annual": [
@@ -26518,7 +26518,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26532,7 +26532,7 @@
    "target_price_high": 46.0,
    "target_price_low": 19.0,
    "analyst_count": 14,
-   "per_fwd": 17.841375,
+   "per_fwd": 17.372776,
    "eps_fwd": 2.02731,
    "earnings": {
     "annual": [
@@ -26628,7 +26628,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26642,7 +26642,7 @@
    "target_price_high": 39.0,
    "target_price_low": 24.0,
    "analyst_count": 17,
-   "per_fwd": 24.648153,
+   "per_fwd": 24.268806,
    "eps_fwd": 1.05444,
    "earnings": {
     "annual": [
@@ -26738,7 +26738,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26752,7 +26752,7 @@
    "target_price_high": 33.5,
    "target_price_low": 28.0,
    "analyst_count": 6,
-   "per_fwd": 11.096845,
+   "per_fwd": 10.96925,
    "eps_fwd": 2.50792,
    "earnings": {
     "annual": [
@@ -26848,7 +26848,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26862,7 +26862,7 @@
    "target_price_high": 25.0,
    "target_price_low": 23.5,
    "analyst_count": 5,
-   "per_fwd": 91.101135,
+   "per_fwd": 91.3982,
    "eps_fwd": 0.30296,
    "earnings": {
     "annual": [
@@ -26958,7 +26958,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -26966,13 +26966,13 @@
    "name": "애질론 헬스",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.4,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 125.0,
    "target_price_high": 170.0,
    "target_price_low": 105.0,
    "analyst_count": 12,
-   "per_fwd": 18.4025,
+   "per_fwd": 17.58182,
    "eps_fwd": 5.09333,
    "earnings": {
     "annual": [
@@ -27068,7 +27068,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27082,7 +27082,7 @@
    "target_price_high": 3.5,
    "target_price_low": 1.0,
    "analyst_count": 8,
-   "per_fwd": -1.5454546,
+   "per_fwd": -1.4772726,
    "eps_fwd": -0.88,
    "earnings": {
     "annual": [
@@ -27178,7 +27178,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27192,7 +27192,7 @@
    "target_price_high": 11.5,
    "target_price_low": 4.0,
    "analyst_count": 2,
-   "per_fwd": -7.714286,
+   "per_fwd": -7.952381,
    "eps_fwd": -0.21,
    "earnings": {
     "annual": [
@@ -27288,7 +27288,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27302,7 +27302,7 @@
    "target_price_high": 30.0,
    "target_price_low": 14.0,
    "analyst_count": 13,
-   "per_fwd": -15.572414,
+   "per_fwd": -15.42981,
    "eps_fwd": -0.70124,
    "earnings": {
     "annual": [
@@ -27398,7 +27398,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27412,7 +27412,7 @@
    "target_price_high": 53.0,
    "target_price_low": 26.0,
    "analyst_count": 12,
-   "per_fwd": -16.034197,
+   "per_fwd": -15.937488,
    "eps_fwd": -1.55106,
    "earnings": {
     "annual": [
@@ -27508,7 +27508,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27522,7 +27522,7 @@
    "target_price_high": 36.0,
    "target_price_low": 29.0,
    "analyst_count": 7,
-   "per_fwd": -20.140495,
+   "per_fwd": -19.884296,
    "eps_fwd": -1.21,
    "earnings": {
     "annual": [
@@ -27618,7 +27618,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27632,8 +27632,8 @@
    "target_price_high": 10.0,
    "target_price_low": 4.0,
    "analyst_count": 8,
-   "per_fwd": -3.6913853,
-   "eps_fwd": -0.79374,
+   "per_fwd": -3.6199493,
+   "eps_fwd": -0.79421,
    "earnings": {
     "annual": [
      {
@@ -27728,7 +27728,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27736,13 +27736,13 @@
    "name": "Insillico Medicine",
    "market": "HK",
    "source": "yfinance",
-   "opinion": "none",
-   "opinion_score": null,
-   "target_price": 74.820526,
-   "target_price_high": 99.982376,
-   "target_price_low": 49.987267,
+   "opinion": "strong_buy",
+   "opinion_score": 1.23077,
+   "target_price": 74.83533,
+   "target_price_high": 99.99168,
+   "target_price_low": 49.99192,
    "analyst_count": 11,
-   "per_fwd": 15.08633,
+   "per_fwd": 16.740885,
    "eps_fwd": 1.7406486,
    "earnings": {
     "annual": [
@@ -27806,7 +27806,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -27820,7 +27820,7 @@
    "target_price_high": 16.0,
    "target_price_low": 9.0,
    "analyst_count": 4,
-   "per_fwd": -130.0,
+   "per_fwd": -129.33334,
    "eps_fwd": -0.015,
    "earnings": {
     "annual": [
@@ -27916,7 +27916,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -28034,7 +28034,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -28144,7 +28144,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -28152,13 +28152,13 @@
    "name": "노보큐어",
    "market": "US",
    "source": "yfinance",
-   "opinion": "buy",
-   "opinion_score": 2.0,
+   "opinion": "none",
+   "opinion_score": null,
    "target_price": 25.14286,
    "target_price_high": 52.0,
    "target_price_low": 12.0,
    "analyst_count": 7,
-   "per_fwd": -17.224646,
+   "per_fwd": -17.265657,
    "eps_fwd": -0.73151,
    "earnings": {
     "annual": [
@@ -28254,7 +28254,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -28268,7 +28268,7 @@
    "target_price_high": 30.0,
    "target_price_low": 17.0,
    "analyst_count": 5,
-   "per_fwd": -23.320305,
+   "per_fwd": -22.78057,
    "eps_fwd": -0.5373,
    "earnings": {
     "annual": [
@@ -28299,15 +28299,15 @@
      {
       "period": "이번연도(0Y)",
       "is_estimate": true,
-      "revenue": 0.0,
+      "revenue": 173330.0,
       "operating_income": null,
       "net_income": null,
-      "eps": -1.23944
+      "eps": -1.10175
      },
      {
       "period": "차년도(+1Y)",
       "is_estimate": true,
-      "revenue": 4193230.0,
+      "revenue": 9849920.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.5293
@@ -28349,7 +28349,7 @@
      {
       "period": "이번분기(0Q)",
       "is_estimate": true,
-      "revenue": 0.0,
+      "revenue": 166670.0,
       "operating_income": null,
       "net_income": null,
       "eps": -0.14993
@@ -28364,7 +28364,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   },
   {
@@ -28378,7 +28378,7 @@
    "target_price_high": null,
    "target_price_low": null,
    "analyst_count": null,
-   "per_fwd": -28.666668,
+   "per_fwd": -24.583334,
    "eps_fwd": -0.24,
    "earnings": {
     "annual": [
@@ -28442,7 +28442,7 @@
      }
     ]
    },
-   "as_of": "2026-12-31",
+   "as_of": "2027-01-01",
    "error": null
   }
  ]
